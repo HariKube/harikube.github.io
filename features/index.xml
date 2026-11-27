@@ -1,4 +1,27 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Features on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</title><link>/features/</link><description>Recent content in Features on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</description><generator>Hugo</generator><language>en-us</language><atom:link href="/features/index.xml" rel="self" type="application/rss+xml"/><item><title>Fine-Grained Data Isolation for Security and Compliance</title><link>/features/data-isolation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/data-isolation/</guid><description>&lt;script type="application/ld+json"&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Features on HariKube</title><link>https://harikube.info/features/</link><description>Recent content in Features on HariKube</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://harikube.info/features/index.xml" rel="self" type="application/rss+xml"/><item><title>Event Streaming and Shared State</title><link>https://harikube.info/features/event-streaming/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/event-streaming/</guid><description>&lt;script type="application/ld+json"&gt;
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Event Streaming and Shared State",
+ "description": "Connect shared Kubernetes resource state with asynchronous event streams through HariKube\u0027s Kafka integration.",
+ "url": "https://harikube.info\/features\/event-streaming\/",
+ "dateModified": "2025-04-04",
+ "author": {
+ "@type": "Organization",
+ "name": "HariKube"
+ },
+ "publisher": {
+ "@type": "Organization",
+ "name": "HariKube",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "https://harikube.info/images/harikube-logo.png"
+ }
+ }
+}
+&lt;/script&gt;
+&lt;h2 id="experimental-integration"&gt;🧪 Experimental Integration&lt;/h2&gt;
+&lt;p&gt;HariKube&amp;rsquo;s Kafka integration is experimental. The &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;architecture article&lt;/a&gt; describes the proposed connector model and links to a development build. Do not assume that those connectors are included in every stable release or ready for production use. Verify availability and behavior for the version you evaluate.&lt;/p&gt;</description></item><item><title>Fine-Grained Data Isolation for Security and Compliance</title><link>https://harikube.info/features/data-isolation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/data-isolation/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -20,7 +43,7 @@
  }
 }
 &lt;/script&gt;
-&lt;p&gt;In today’s multi-tenant, cloud-native environments, maintaining strict data boundaries is not just a best practice-it’s a compliance requirement. However, traditional Kubernetes deployments store all data in a shared ETCD store, making it difficult to enforce clear separation between teams, services, or environments.&lt;/p&gt;</description></item><item><title>Flexible Kubernetes-Native Stack</title><link>/features/flexible-stack/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/flexible-stack/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;In today’s multi-tenant, cloud-native environments, maintaining strict data boundaries is not just a best practice-it’s a compliance requirement. However, traditional Kubernetes deployments store all data in a shared ETCD store, making it difficult to enforce clear separation between teams, services, or environments.&lt;/p&gt;</description></item><item><title>Flexible Kubernetes-Native Stack</title><link>https://harikube.info/features/flexible-stack/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/flexible-stack/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -43,12 +66,12 @@
 }
 &lt;/script&gt;
 &lt;p&gt;Modern cloud-native platforms demand dynamic infrastructure, interoperable systems, and resilient data routing at scale. As Kubernetes environments grow in complexity, teams must evolve infrastructure independently from application logic-without disrupting developers or compromising control.
-HariKube meets this challenge with a flexible, composable architecture that integrates cleanly into existing Kubernetes workflows and adapts to real-world production needs.&lt;/p&gt;</description></item><item><title>High-Performance Data Management</title><link>/features/performance/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/performance/</guid><description>&lt;script type="application/ld+json"&gt;
+HariKube meets this challenge with a flexible, composable architecture that integrates cleanly into existing Kubernetes workflows and adapts to real-world production needs.&lt;/p&gt;</description></item><item><title>High-Performance Data Management</title><link>https://harikube.info/features/performance/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/performance/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "High-Performance Data Management",
- "description": "HariKube delivers exceptional performance through data distribution and optimized database routing. By offloading resource-intensive workloads from ETCD, it ensures consistent responsiveness and operational efficiency at scale.",
+ "description": "Explore HariKube performance benchmarks and database routing, and see how distributing Kubernetes storage workloads changes throughput and latency.",
  "url": "https://harikube.info\/features\/performance\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -65,13 +88,12 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  }
 }
 &lt;/script&gt;
-&lt;p&gt;Kubernetes has become the de facto standard for orchestrating containerized applications due to its flexibility, extensibility, and ability to automate deployment, scaling, and operations. It enables teams to adopt microservices architectures, build scalable cloud-native platforms, and maintain service reliability even under dynamic workloads.&lt;/p&gt;</description></item><item><title>Streamlined Cloud-Native Development</title><link>/features/developer-experience/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/developer-experience/</guid><description>&lt;p&gt;Kubernetes has become the backbone of modern cloud-native development, offering a consistent and declarative way to manage infrastructure and application lifecycles. But as platforms evolve and microservices scale, infrastructure complexity often seeps into the developer workflow-slowing teams down and introducing friction.&lt;/p&gt;
-&lt;p&gt;While Kubernetes has enabled a powerful cloud-native development workflow, it remains fundamentally limited when it comes to handling data-intensive applications. This is because the underlying data store-ETCD-is optimized for configuration and state management, not high-throughput or large-scale operational data. As a result, cloud-native workflows are often confined to infrastructure automation, while application-level data handling must rely on external systems, breaking the end-to-end cloud-native paradigm.&lt;/p&gt;</description></item><item><title>Strict Consistency &amp; Direct Storage Architecture</title><link>/features/consistency/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/consistency/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;Kubernetes has become the de facto standard for orchestrating containerized applications due to its flexibility, extensibility, and ability to automate deployment, scaling, and operations. It enables teams to adopt microservices architectures, build scalable cloud-native platforms, and maintain service reliability even under dynamic workloads.&lt;/p&gt;</description></item><item><title>Storage Access, Caching and Consistency</title><link>https://harikube.info/features/consistency/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/consistency/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
- "headline": "Strict Consistency \u0026 Direct Storage Architecture",
- "description": "Eliminating the \u0027Stale Read\u0027 problem. HariKube bypasses the traditional watch cache to deliver real-time data accuracy through high-performance storage-level filtering.",
+ "headline": "Storage Access, Caching and Consistency",
+ "description": "Understand HariKube\u0027s storage-side filtering, cache tradeoffs, and consistency considerations for controllers, database replicas, and event streams.",
  "url": "https://harikube.info\/features\/consistency\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -88,4 +110,5 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  }
 }
 &lt;/script&gt;
-&lt;p&gt;Traditional Kubernetes architecture makes a trade-off: it uses an in-memory Watch Cache to protect the database, but this introduces eventual consistency. In high-traffic clusters, this leads to &amp;ldquo;ghost&amp;rdquo; resources, stale list views, and race conditions that plague platform engineers and developers alike.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;HariKube routes supported Kubernetes resources to database backends and can push selection logic into storage. This architecture can reduce cache-related memory pressure, but cache configuration and consistency guarantees are separate concerns.&lt;/p&gt;</description></item><item><title>Streamlined Cloud-Native Development</title><link>https://harikube.info/features/developer-experience/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/developer-experience/</guid><description>&lt;p&gt;Kubernetes has become the backbone of modern cloud-native development, offering a consistent and declarative way to manage infrastructure and application lifecycles. But as platforms evolve and microservices scale, infrastructure complexity often seeps into the developer workflow-slowing teams down and introducing friction.&lt;/p&gt;
+&lt;p&gt;While Kubernetes has enabled a powerful cloud-native development workflow, it remains fundamentally limited when it comes to handling data-intensive applications. This is because the underlying data store-ETCD-is optimized for configuration and state management, not high-throughput or large-scale operational data. As a result, cloud-native workflows are often confined to infrastructure automation, while application-level data handling must rely on external systems, breaking the end-to-end cloud-native paradigm.&lt;/p&gt;</description></item></channel></rss>

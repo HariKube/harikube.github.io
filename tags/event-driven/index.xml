@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Event-Driven on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</title><link>/tags/event-driven/</link><description>Recent content in Event-Driven on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 20 Oct 2026 16:01:06 +0200</lastBuildDate><atom:link href="/tags/event-driven/index.xml" rel="self" type="application/rss+xml"/><item><title>Introducing Serverless Kube Watch Trigger: Declarative Event Triggers for Kubernetes</title><link>/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</link><pubDate>Sat, 18 Oct 2025 00:00:00 +0000</pubDate><guid>/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</guid><description>&lt;style&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Event-Driven on HariKube</title><link>https://harikube.info/tags/event-driven/</link><description>Recent content in Event-Driven on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 27 Nov 2026 13:25:18 +0100</lastBuildDate><atom:link href="https://harikube.info/tags/event-driven/index.xml" rel="self" type="application/rss+xml"/><item><title>Introducing Serverless Kube Watch Trigger: Declarative Event Triggers for Kubernetes</title><link>https://harikube.info/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</link><pubDate>Sat, 18 Oct 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -18,6 +18,7 @@
 &lt;/nav&gt;
  
 &lt;/div&gt;
+
 
 &lt;p&gt;Today we’re releasing something small, simple, open-source, and surprisingly powerful: &lt;a href="https://github.com/HariKube/serverless-kube-watch-trigger"&gt;serverless-kube-watch-trigger&lt;/a&gt;, a Kubernetes Custom Resource Definition that turns cluster events into HTTP calls - directly and declaratively.&lt;/p&gt;
 &lt;p&gt;No glue scripts. No extra brokers. No complex controllers. Just YAML.&lt;/p&gt;</description></item></channel></rss>

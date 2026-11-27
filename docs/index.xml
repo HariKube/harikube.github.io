@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Docs on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</title><link>/docs/</link><description>Recent content in Docs on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</description><generator>Hugo</generator><language>en-us</language><atom:link href="/docs/index.xml" rel="self" type="application/rss+xml"/><item><title>Advanced Tools Custom Resources</title><link>/docs/details/advanced-tools-custom-resources/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/advanced-tools-custom-resources/</guid><description>&lt;h3 id="admission-webhook"&gt;Admission webhook&lt;/h3&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Docs on HariKube</title><link>https://harikube.info/docs/</link><description>Recent content in Docs on HariKube</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://harikube.info/docs/index.xml" rel="self" type="application/rss+xml"/><item><title>Advanced Tools Custom Resources</title><link>https://harikube.info/docs/details/advanced-tools-custom-resources/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/advanced-tools-custom-resources/</guid><description>&lt;h3 id="admission-webhook"&gt;Admission webhook&lt;/h3&gt;
 &lt;p&gt;Kubernetes API has a declarative validation and mutation webhook system.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;If you only need a declarative policy to simply validate resources the &lt;code&gt;ValidatingAdmissionPolicy&lt;/code&gt; is a more effective choice. For complete and detailed information, please refer to the following the link: &lt;a href="https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy"&gt;Validating Admission Policy&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;If you only need a declarative policy to ensure a label on each resources the &lt;code&gt;MutatingAdmissionPolicy&lt;/code&gt; is a simpler and more effective choice. We&amp;rsquo;ve provided a simple example on the &lt;a href="/docs/custom-resource/"&gt;Custom Resource &amp;ndash;&amp;gt;&lt;/a&gt; page, but for complete and detailed information, please refer to the following the link: &lt;a href="https://kubernetes.io/docs/reference/access-authn-authz/mutating-admission-policy"&gt;Mutating Admission Policy&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;If you only need a declarative policy to ensure a label on each resources the &lt;code&gt;MutatingAdmissionPolicy&lt;/code&gt; is a simpler and more effective choice. We&amp;rsquo;ve provided a simple example on the &lt;a href="https://harikube.info/docs/custom-resource/"&gt;Custom Resource &amp;ndash;&amp;gt;&lt;/a&gt; page, but for complete and detailed information, please refer to the following the link: &lt;a href="https://kubernetes.io/docs/reference/access-authn-authz/mutating-admission-policy"&gt;Mutating Admission Policy&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id="list-in-chunks"&gt;List in chunks&lt;/h3&gt;
-&lt;p&gt;Kubernetes API has a built in solution to fetch items in chunks.&lt;/p&gt;</description></item><item><title>Automation</title><link>/docs/automation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/automation/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;Kubernetes API has a built in solution to fetch items in chunks.&lt;/p&gt;</description></item><item><title>Automation</title><link>https://harikube.info/docs/automation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/automation/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "Automation",
- "description": "Configuring a dynamic database topology under Kubernetes is boring and painful. HariKube makes it easy by automating Kubernetes configuration. This documentation provides step-by-step guidance to help you leverage HariKube for seamless, scalable, and reliable database operations in your Kubernetes environment.",
+ "description": "Configure HariKube database topology with its Kubernetes operator. Follow the setup steps and custom resource examples for automated database routing.",
  "url": "https://harikube.info\/docs\/automation\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -27,17 +27,9 @@
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/custom-resource/"&gt;&amp;lt;-- Custom Resource&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-configure-kubernetes-with-harikube"&gt;🔧 Configure Kubernetes with HariKube&lt;/a&gt;&lt;/li&gt;
@@ -45,19 +37,17 @@
  &lt;li&gt;&lt;a href="#-create-your-first-routing-configuration"&gt;🗂️ Create your first routing configuration&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/monitoring/"&gt;Monitoring --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;blockquote&gt;
-&lt;p&gt;There are multiple ways to update topology config on the go. You can store configurations in a file and update it&amp;rsquo;s content, or you can use a webserver as a source of the configurations. An other option is using Kubernetes secret as a source of truth. This documentation is focusing on using HariKube operator to merge multiple configuration sources into the final tree of topology configs.&lt;/p&gt;</description></item><item><title>Building OCI Container Images</title><link>/docs/details/building-oci-container-images/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/building-oci-container-images/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;There are multiple ways to update topology config on the go. You can store configurations in a file and update it&amp;rsquo;s content, or you can use a webserver as a source of the configurations. An other option is using Kubernetes secret as a source of truth. This documentation is focusing on using HariKube operator to merge multiple configuration sources into the final tree of topology configs.&lt;/p&gt;</description></item><item><title>Building OCI Container Images</title><link>https://harikube.info/docs/details/building-oci-container-images/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/building-oci-container-images/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('37131ff54da3403e2bcdd7c5d4689c7c')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('37131ff54da3403e2bcdd7c5d4689c7c')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-37131ff54da3403e2bcdd7c5d4689c7c" style="display: none;"&gt;export KUBE_FASTBUILD=true # false for cross compiling
 export KUBE_GIT_TREE_STATE=clean
 export KUBE_GIT_VERSION=v1.36.2
@@ -94,13 +84,13 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 
-&lt;p&gt;Find the baked images at the local registry:&lt;/p&gt;</description></item><item><title>Building Stand-alone Binaries</title><link>/docs/details/building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;Find the baked images at the local registry:&lt;/p&gt;</description></item><item><title>Building Stand-alone Binaries</title><link>https://harikube.info/docs/details/building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('10cc03983e00f676e3e064d5603a0c61')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('10cc03983e00f676e3e064d5603a0c61')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-10cc03983e00f676e3e064d5603a0c61" style="display: none;"&gt;export KUBE_FASTBUILD=true # false for cross compiling
 export KUBE_GIT_TREE_STATE=clean
 export KUBE_GIT_VERSION=v1.36.2
@@ -137,13 +127,13 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 
-&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/local/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-bbolt/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-bbolt/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/local/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-bbolt/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-bbolt/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('2d2a10b6ce2d658743cf7d0478d18d91')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('2d2a10b6ce2d658743cf7d0478d18d91')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-2d2a10b6ce2d658743cf7d0478d18d91" style="display: none;"&gt;# TYPE kine_mapper_bbolt_free_alloc gauge
 kine_mapper_bbolt_free_alloc{db=&amp;#34;bolt://db/gen_to_orig.db&amp;#34;} 8192
 kine_mapper_bbolt_free_alloc{db=&amp;#34;bolt://db/lease.db&amp;#34;} 8192
@@ -400,13 +390,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-etcd/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-etcd/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-etcd/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-etcd/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('266b09c30e67eec106157f9108f89497')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('266b09c30e67eec106157f9108f89497')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-266b09c30e67eec106157f9108f89497" style="display: none;"&gt;# HELP grpc_client_handled_total Total number of RPCs completed by the client, regardless of success or failure.
 # TYPE grpc_client_handled_total counter
 grpc_client_handled_total{db=&amp;#34;http://127.0.0.1:2479&amp;#34;,grpc_code=&amp;#34;OK&amp;#34;,grpc_method=&amp;#34;Range&amp;#34;,grpc_service=&amp;#34;etcdserverpb.KV&amp;#34;,grpc_type=&amp;#34;unary&amp;#34;} 1
@@ -501,13 +491,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-golang/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-golang/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-golang/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-golang/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('3e4275ca8dc76f69a98afd5bc199dbe3')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('3e4275ca8dc76f69a98afd5bc199dbe3')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-3e4275ca8dc76f69a98afd5bc199dbe3" style="display: none;"&gt;# HELP go_gc_duration_seconds A summary of the wall-time pause (stop-the-world) duration in garbage collection cycles.
 # TYPE go_gc_duration_seconds summary
 go_gc_duration_seconds{quantile=&amp;#34;0&amp;#34;} 1.5808e-05
@@ -878,13 +868,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-grpc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-grpc/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-grpc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-grpc/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('f53227bbfd5fa6c2b48b397603989b7f')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('f53227bbfd5fa6c2b48b397603989b7f')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-f53227bbfd5fa6c2b48b397603989b7f" style="display: none;"&gt;# HELP grpc_server_handled_total Total number of RPCs completed on the server, regardless of success or failure.
 # TYPE grpc_server_handled_total counter
 grpc_server_handled_total{grpc_code=&amp;#34;Aborted&amp;#34;,grpc_method=&amp;#34;Alarm&amp;#34;,grpc_service=&amp;#34;etcdserverpb.Maintenance&amp;#34;,grpc_type=&amp;#34;unary&amp;#34;} 0
@@ -3790,13 +3780,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-mapper/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-mapper/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('8115a2f9a8fe03a6f8a260aaf5e9918a')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('8115a2f9a8fe03a6f8a260aaf5e9918a')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-8115a2f9a8fe03a6f8a260aaf5e9918a" style="display: none;"&gt;# HELP kine_mapper_cache_hits_total Total number of cache hits
 # TYPE kine_mapper_cache_hits_total counter
 kine_mapper_cache_hits_total{cache_name=&amp;#34;local-mapper-cache&amp;#34;} 2876
@@ -3834,13 +3824,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-sql/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-sql/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-sql/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-sql/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('56d0829050ab928c6ea8d9ca5abbb859')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('56d0829050ab928c6ea8d9ca5abbb859')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-56d0829050ab928c6ea8d9ca5abbb859" style="display: none;"&gt;# HELP go_sql_idle_connections The number of idle connections.
 # TYPE go_sql_idle_connections gauge
 go_sql_idle_connections{db_name=&amp;#34;kine&amp;#34;} 2
@@ -4199,7 +4189,7 @@ function copyContentToClipboard(id) {
 &lt;/script&gt;
 
 &lt;blockquote&gt;
-&lt;p&gt;📘 These metrics are supported across all HariKube-compatible SQL backends (MySQL, PostgreSQL, SQLite).&lt;/p&gt;</description></item><item><title>Compact Related Settings</title><link>/docs/details/compact-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/compact-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;📘 These metrics are supported across all HariKube-compatible SQL backends (MySQL, PostgreSQL, SQLite).&lt;/p&gt;</description></item><item><title>Compact Related Settings</title><link>https://harikube.info/docs/details/compact-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/compact-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -4207,7 +4197,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('8e0640deaa4f97c3865c23b03734071c')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('8e0640deaa4f97c3865c23b03734071c')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-8e0640deaa4f97c3865c23b03734071c" style="display: none;"&gt;backends:
 - name: kube-system
  endpoint: mysql://root:passwd@tcp(172.17.0.1:3306)/kube_system
@@ -4257,7 +4247,7 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Configuration Options</title><link>/docs/details/middleware-flags/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/middleware-flags/</guid><description>&lt;ul&gt;
+&lt;/script&gt;</description></item><item><title>Configuration Options</title><link>https://harikube.info/docs/details/middleware-flags/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/middleware-flags/</guid><description>&lt;ul&gt;
 &lt;li&gt;&lt;code&gt;--listen-address&lt;/code&gt;: Listen address of service. Default: &lt;code&gt;unix://kine.sock&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;--endpoint&lt;/code&gt;: Defines the default fallback database used to store any data not explicitly routed by the topology configuration&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;--ca-file&lt;/code&gt;: Path to the Certificate Authority (CA) file used to establish trust for the default database connection&lt;/li&gt;
@@ -4286,7 +4276,7 @@ function copyContentToClipboard(id) {
 &lt;li&gt;&lt;code&gt;--poll-batch-size&lt;/code&gt;: Number of revisions to poll in a single batch. Default is 500&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;--debug&lt;/code&gt;: Enable debug logging&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Environment variables:&lt;/p&gt;</description></item><item><title>Configuring BBolt Metadata Store</title><link>/docs/details/bbolt-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/bbolt-mapper/</guid><description>&lt;p&gt;The BBolt Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. Under the hood it leverages BBolt’s memory‑mapped, ACID‑compliant key/value store, while keeping an in‑memory cache of the latest revision data and batching writes to the BBolt’s file asynchronously. This means the mapper always reflects the current logical state in your application, even if the on‑disk BBolt’s file may briefly lag behind during high‑throughput writes.&lt;/p&gt;</description></item><item><title>Configuring SQLite Metadata Store</title><link>/docs/details/sqlite-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/sqlite-mapper/</guid><description>&lt;p&gt;The SQLite Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. The SQLite Mapper maintains an in-memory cache of the latest revision data and writes to the SQLite database asynchronously. This means the mapper is always aware of the current logical state, but the on-disk database may temporarily lag behind.&lt;/p&gt;
+&lt;p&gt;Environment variables:&lt;/p&gt;</description></item><item><title>Configuring BBolt Metadata Store</title><link>https://harikube.info/docs/details/bbolt-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/bbolt-mapper/</guid><description>&lt;p&gt;The BBolt Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. Under the hood it leverages BBolt’s memory‑mapped, ACID‑compliant key/value store, while keeping an in‑memory cache of the latest revision data and batching writes to the BBolt’s file asynchronously. This means the mapper always reflects the current logical state in your application, even if the on‑disk BBolt’s file may briefly lag behind during high‑throughput writes.&lt;/p&gt;</description></item><item><title>Configuring SQLite Metadata Store</title><link>https://harikube.info/docs/details/sqlite-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/sqlite-mapper/</guid><description>&lt;p&gt;The SQLite Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. The SQLite Mapper maintains an in-memory cache of the latest revision data and writes to the SQLite database asynchronously. This means the mapper is always aware of the current logical state, but the on-disk database may temporarily lag behind.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;REVISION_MAPPER=sqlite&lt;/code&gt;: Type of metdata store&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;REVISION_MAPPER_SQLITE_O2G_PATHS&lt;/code&gt;: Comma separated list of paths to the original-to-generated revision database directories. Default &lt;code&gt;./db&lt;/code&gt;&lt;/li&gt;
@@ -4297,7 +4287,7 @@ function copyContentToClipboard(id) {
 &lt;li&gt;&lt;code&gt;REVISION_MAPPER_SQLITE_MAX_CONNECTIONS&lt;/code&gt;: Number of max connections to the database. Default &lt;code&gt;1&lt;/code&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Changing of database directories doesn&amp;rsquo;t supported at the moment.&lt;/p&gt;</description></item><item><title>Connection Pool Configuration Per Routing</title><link>/docs/details/connection-pool-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/connection-pool-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;Changing of database directories doesn&amp;rsquo;t supported at the moment.&lt;/p&gt;</description></item><item><title>Connection Pool Configuration Per Routing</title><link>https://harikube.info/docs/details/connection-pool-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/connection-pool-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -4305,7 +4295,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('170c87c36ecd3dd87ad4d6b377c11f3a')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('170c87c36ecd3dd87ad4d6b377c11f3a')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-170c87c36ecd3dd87ad4d6b377c11f3a" style="display: none;"&gt;backends:
 - name: kube-system
  endpoint: mysql://root:passwd@tcp(172.17.0.1:3306)/kube_system
@@ -4355,7 +4345,7 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Create Your First Custom Resource</title><link>/docs/custom-resource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/custom-resource/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;/script&gt;</description></item><item><title>Create Your First Custom Resource</title><link>https://harikube.info/docs/custom-resource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/custom-resource/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -4377,27 +4367,17 @@ function copyContentToClipboard(id) {
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/installation/"&gt;&amp;lt;-- Installation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-create-your-first-custom-resource-definition"&gt;📦 Create Your First Custom Resource Definition&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-create-your-first-custom-resources"&gt;👕 Create Your First Custom Resources&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/automation/"&gt;Automation --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-create-your-first-custom-resource-definition"&gt;📦 Create Your First Custom Resource Definition&lt;/h2&gt;
 
@@ -4414,7 +4394,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('c49195a1884c54b41535a9293c31c3d4')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('c49195a1884c54b41535a9293c31c3d4')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-c49195a1884c54b41535a9293c31c3d4" style="display: none;"&gt;kubectl apply -f https://raw.githubusercontent.com/kubernetes/website/main/content/en/examples/customresourcedefinition/shirt-resource-definition.yaml
 &lt;/textarea&gt;
  &lt;/div&gt;
@@ -4440,20 +4420,20 @@ function copyContentToClipboard(id) {
 &lt;/script&gt;
 
 &lt;p&gt;By default, the Kubernetes Controller Manager caches every resource to support background operations, which might you don&amp;rsquo;t need for custom resources.
-To reduce memory usage and improve performance in high-volume environments, you can label specific resources with &lt;code&gt;skip-controller-manager-metadata-caching&lt;/code&gt; to exclude them from being cached.&lt;/p&gt;</description></item><item><title>Developer Simplicity</title><link>/docs/details/developer-simplicity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/developer-simplicity/</guid><description>&lt;ul&gt;
+To reduce memory usage and improve performance in high-volume environments, you can label specific resources with &lt;code&gt;skip-controller-manager-metadata-caching&lt;/code&gt; to exclude them from being cached.&lt;/p&gt;</description></item><item><title>Developer Simplicity</title><link>https://harikube.info/docs/details/developer-simplicity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/developer-simplicity/</guid><description>&lt;ul&gt;
 &lt;li&gt;Developers focus only on data structure and business logic&lt;/li&gt;
 &lt;li&gt;It streamlines development by requiring no external libraries, resulting in a leaner, more secure codebase and reduced maintenance overhead&lt;/li&gt;
 &lt;li&gt;No requirement to run in a development environment; works seamlessly and transparently in production-grade Kubernetes clusters&lt;/li&gt;
 &lt;li&gt;Streamlines the development workflow by offering a true cloud-native experience&lt;/li&gt;
 &lt;li&gt;Reducing infrastructure overhead and enabling faster iteration&lt;/li&gt;
 &lt;li&gt;Leverages native Kubernetes capabilities such as RBAC, built-in eventing and messaging mechanisms, security policies, and admission webhooks to provide seamless integration with enterprise-grade infrastructure&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Docker Building Stand-alone Binaries</title><link>/docs/details/docker-building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/docker-building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/ul&gt;</description></item><item><title>Docker Building Stand-alone Binaries</title><link>https://harikube.info/docs/details/docker-building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/docker-building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('e80a3cf7b3b8d0fd2c24c89f8bfe4a23')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('e80a3cf7b3b8d0fd2c24c89f8bfe4a23')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-e80a3cf7b3b8d0fd2c24c89f8bfe4a23" style="display: none;"&gt;export KUBE_FASTBUILD=true # false for cross compiling
 export KUBE_GIT_TREE_STATE=clean
 export KUBE_GIT_VERSION=v1.36.2
@@ -4490,7 +4470,7 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 
-&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/dockerized/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Everything except built-ins</title><link>/docs/details/mutation-admission-policy-controller-manager-skip-all/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/mutation-admission-policy-controller-manager-skip-all/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/dockerized/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Everything except built-ins</title><link>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-all/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-all/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -4498,7 +4478,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('e403970a7f1b0be4f0089ac8894100d7')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('e403970a7f1b0be4f0089ac8894100d7')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-e403970a7f1b0be4f0089ac8894100d7" style="display: none;"&gt;apiVersion: admissionregistration.k8s.io/v1beta1
 kind: MutatingAdmissionPolicy
 metadata:
@@ -4767,7 +4747,7 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Shirts</title><link>/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Shirts</title><link>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -4775,7 +4755,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('aa9f234699037da53c48c5cdf2393f4c')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('aa9f234699037da53c48c5cdf2393f4c')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-aa9f234699037da53c48c5cdf2393f4c" style="display: none;"&gt;apiVersion: admissionregistration.k8s.io/v1beta1
 kind: MutatingAdmissionPolicy
 metadata:
@@ -4960,17 +4940,17 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Extensibility</title><link>/docs/details/extensibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/extensibility/</guid><description>&lt;ul&gt;
+&lt;/script&gt;</description></item><item><title>Extensibility</title><link>https://harikube.info/docs/details/extensibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/extensibility/</guid><description>&lt;ul&gt;
 &lt;li&gt;Easily extend support for additional databases through modular plug-ins and configuration&lt;/li&gt;
 &lt;li&gt;Add new resource types without infrastructure changes&lt;/li&gt;
 &lt;li&gt;Supports both flat (e.g., one database per resource or namespace)
 and hierarchical database layouts (e.g., multiple databases for the same resource type)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Future Plans</title><link>/docs/future-plans/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/future-plans/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;/ul&gt;</description></item><item><title>Future Plans</title><link>https://harikube.info/docs/future-plans/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/future-plans/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "Future Plans",
- "description": "The current version of the software represents an MVP (Minimum Valuable Product), designed to validate the core concept and demonstrate the potential of the architecture in real-world scenarios. While it delivers the essential functionality and shows promising performance, there is still significant room for improvement across various areas-including automation, observability, performance, security, and advanced scaling features. This foundation provides a solid starting point for iterative enhancements based on user feedback and evolving use cases.",
+ "description": "Explore HariKube\u0027s planned improvements in automation, observability, performance, security, and scaling, alongside current development priorities.",
  "url": "https://harikube.info\/docs\/future-plans\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -4987,30 +4967,22 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/monitoring/"&gt;&amp;lt;-- Monitoring&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#experimental-work-kafka-event-streaming"&gt;Experimental Work: Kafka Event Streaming&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-planned-improvements-and-enhancements"&gt;🔧 Planned Improvements and Enhancements&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
 
-&lt;h2 id="-planned-improvements-and-enhancements"&gt;🔧 Planned Improvements and Enhancements&lt;/h2&gt;
-&lt;h4 id="1-database-management"&gt;1. Database Management&lt;/h4&gt;
-&lt;p&gt;Implement robust tooling to deploy, manage, and back up multi-vendor databases (e.g., PostgreSQL, MySQL) across clusters and cloud providers. This includes automated provisioning, policy-driven lifecycle management, and seamless integration with existing infrastructure.&lt;/p&gt;</description></item><item><title>Help Us Improve by Enabling Telemetry</title><link>/docs/details/telemetry/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/telemetry/</guid><description>&lt;p&gt;To continuously improve our software and deliver the best possible experience, we kindly ask you to enable telemetry. When enabled, your application will periodically send anonymized usage data to our central telemetry collector. This data helps us understand how the software is used in real-world scenarios and allows us to detect bugs, optimize performance, and prioritize new features.&lt;/p&gt;
-&lt;p&gt;We &lt;strong&gt;do not collect any sensitive or personally identifiable information&lt;/strong&gt;. All collected data is strictly anonymized and used solely for diagnostic and analytical purposes. Examples include feature usage frequency, error events, and environment metadata like OS type or version.&lt;/p&gt;</description></item><item><title>Hierarchical Topology</title><link>/docs/details/hierarchical-topology/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/hierarchical-topology/</guid><description>&lt;p&gt;You can deploy multiple instances of the middleware, where each instance can be configured to delegate to another middleware as its backend. This enables the construction of a multi-layered, hierarchical topology, where data access requests can propagate through multiple layers of the middleware.&lt;/p&gt;
-&lt;p&gt;Initialize your primary middleware instance to act as the entry point for Kubernetes by launching it with the following configuration. This instance will serve as the top-level interface for Kubernetes API server requests, abstracting the underlying data storage layer while maintaining full compatibility with the etcd API.&lt;/p&gt;</description></item><item><title>Kubernetes Helm Install</title><link>/docs/details/install-helm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/install-helm/</guid><description>&lt;p&gt;The recommended, most effective, and simple architectural approach for deploying services within a HariKube environment is by leveraging virtual clusters. This strategy uses tools like &lt;a href="https://www.vcluster.com"&gt;vCluster&lt;/a&gt; to create lightweight, isolated Kubernetes environments that operate inside a larger, physical host cluster.&lt;/p&gt;
+
+&lt;h2 id="experimental-work-kafka-event-streaming"&gt;Experimental Work: Kafka Event Streaming&lt;/h2&gt;
+&lt;p&gt;The Kafka connector design explores connecting shared resource state with asynchronous event streams. This is separate from the planned improvements below and should not be assumed available in every stable release. Read the &lt;a href="https://harikube.info/features/event-streaming/"&gt;streaming architecture, status, and evaluation guidance&lt;/a&gt; before depending on connector behavior.&lt;/p&gt;</description></item><item><title>Help Us Improve by Enabling Telemetry</title><link>https://harikube.info/docs/details/telemetry/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/telemetry/</guid><description>&lt;p&gt;To continuously improve our software and deliver the best possible experience, we kindly ask you to enable telemetry. When enabled, your application will periodically send anonymized usage data to our central telemetry collector. This data helps us understand how the software is used in real-world scenarios and allows us to detect bugs, optimize performance, and prioritize new features.&lt;/p&gt;
+&lt;p&gt;We &lt;strong&gt;do not collect any sensitive or personally identifiable information&lt;/strong&gt;. All collected data is strictly anonymized and used solely for diagnostic and analytical purposes. Examples include feature usage frequency, error events, and environment metadata like OS type or version.&lt;/p&gt;</description></item><item><title>Hierarchical Topology</title><link>https://harikube.info/docs/details/hierarchical-topology/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/hierarchical-topology/</guid><description>&lt;p&gt;You can deploy multiple instances of the middleware, where each instance can be configured to delegate to another middleware as its backend. This enables the construction of a multi-layered, hierarchical topology, where data access requests can propagate through multiple layers of the middleware.&lt;/p&gt;
+&lt;p&gt;Initialize your primary middleware instance to act as the entry point for Kubernetes by launching it with the following configuration. This instance will serve as the top-level interface for Kubernetes API server requests, abstracting the underlying data storage layer while maintaining full compatibility with the etcd API.&lt;/p&gt;</description></item><item><title>Kubernetes Helm Install</title><link>https://harikube.info/docs/details/install-helm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/install-helm/</guid><description>&lt;p&gt;The recommended, most effective, and simple architectural approach for deploying services within a HariKube environment is by leveraging virtual clusters. This strategy uses tools like &lt;a href="https://www.vcluster.com"&gt;vCluster&lt;/a&gt; to create lightweight, isolated Kubernetes environments that operate inside a larger, physical host cluster.&lt;/p&gt;
 &lt;p&gt;This model provides clear separation between services and the underlying infrastructure orchestration, delivering significant operational and security benefits.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Works Seamlessly on Cloud and Bare-metal&lt;/li&gt;
@@ -5019,7 +4991,7 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
 &lt;li&gt;Independent Scaling and Configuration&lt;/li&gt;
 &lt;li&gt;Fine-Grained Resource Synchronization between host and virtual clusters&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Start by bringing your favorite Kubernetes deployment.&lt;/p&gt;</description></item><item><title>Kubernetes Self Hosted Install</title><link>/docs/details/install-kubeadm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/install-kubeadm/</guid><description>&lt;p&gt;Kubernetes is compatible with &lt;code&gt;HariKube&lt;/code&gt; by default. However, due to architectural constraints in ETCD-its underlying storage system-it is not optimized for handling very large datasets. To enable support for high-volume data workloads, modifications to specific Kubernetes components (such as the API server) are required and shipped.&lt;/p&gt;
+&lt;p&gt;Start by bringing your favorite Kubernetes deployment.&lt;/p&gt;</description></item><item><title>Kubernetes Self Hosted Install</title><link>https://harikube.info/docs/details/install-kubeadm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/install-kubeadm/</guid><description>&lt;p&gt;Kubernetes is compatible with &lt;code&gt;HariKube&lt;/code&gt; by default. However, due to architectural constraints in ETCD-its underlying storage system-it is not optimized for handling very large datasets. To enable support for high-volume data workloads, modifications to specific Kubernetes components (such as the API server) are required and shipped.&lt;/p&gt;
 &lt;h2 id="-setup-and-start-kubernetes"&gt;🚀 Setup and start Kubernetes&lt;/h2&gt;
 &lt;h3 id="kubernetes-configuration"&gt;Kubernetes Configuration&lt;/h3&gt;
 &lt;p&gt;HariKube requires specific Kubernetes configuration to enable custom resource routing and external data store integration.&lt;/p&gt;
@@ -5095,7 +5067,7 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;Supported versions are:&lt;/p&gt;</description></item><item><title>Monitoring &amp; Health Checks</title><link>/docs/monitoring/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/monitoring/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;Supported versions are:&lt;/p&gt;</description></item><item><title>Monitoring &amp; Health Checks</title><link>https://harikube.info/docs/monitoring/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/monitoring/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -5117,17 +5089,9 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/automation/"&gt;&amp;lt;-- Automation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-metrics-exposure"&gt;📡 Metrics Exposure&lt;/a&gt;&lt;/li&gt;
@@ -5138,21 +5102,19 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  &lt;li&gt;&lt;a href="#-liveness-and-readiness-probes"&gt;🩺 Liveness and Readiness Probes&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/future-plans/"&gt;Future Plans --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-metrics-exposure"&gt;📡 Metrics Exposure&lt;/h2&gt;
-&lt;p&gt;HariKube exposes operational insights and health indicators through its middleware, enabling platform teams to track performance, detect issues early, and integrate seamlessly with existing monitoring stacks.&lt;/p&gt;</description></item><item><title>No vendor locking</title><link>/docs/details/no-vendor-locking/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/no-vendor-locking/</guid><description>&lt;ul&gt;
+&lt;p&gt;HariKube exposes operational insights and health indicators through its middleware, enabling platform teams to track performance, detect issues early, and integrate seamlessly with existing monitoring stacks.&lt;/p&gt;</description></item><item><title>No vendor locking</title><link>https://harikube.info/docs/details/no-vendor-locking/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/no-vendor-locking/</guid><description>&lt;ul&gt;
 &lt;li&gt;It offers a clear, open infrastructure that provides full visibility into your deployment processes, eliminating &amp;ldquo;black box&amp;rdquo; complexities&lt;/li&gt;
 &lt;li&gt;Designed for maximum flexibility, it ensures you retain complete control over your stack and can migrate between providers without being tied to a specific vendor&amp;rsquo;s ecosystem&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Overview</title><link>/docs/overview/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/overview/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;/ul&gt;</description></item><item><title>Overview</title><link>https://harikube.info/docs/overview/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/overview/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "Overview",
- "description": "Explore HariKube’s mission, leadership, and the vision driving our Kubernetes-native platform.",
+ "description": "Understand HariKube\u0027s architecture, supported databases, deployment model, limitations, and Kubernetes-native application use cases.",
  "url": "https://harikube.info\/docs\/overview\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -5169,15 +5131,9 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-overview"&gt;📖 Overview&lt;/a&gt;&lt;/li&gt;
@@ -5185,43 +5141,82 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  &lt;li&gt;&lt;a href="#-benefits-of-harikube-architecture"&gt;🌐 Benefits of HariKube Architecture&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-limitations"&gt;⚠️ Limitations&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-supported-databases"&gt;🛢️ Supported Databases&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#-common-use-cases"&gt;💼 Common Use Cases&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-common-use-cases"&gt;💼 What Teams Can Build&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-how-harikube-works"&gt;🧠 How HariKube Works&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/installation/"&gt;Installation --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-overview"&gt;📖 Overview&lt;/h2&gt;
 &lt;p&gt;HariKube is an advanced Kubernetes-native platform that enhances how
 microservices and custom resources are managed by distributing data
 across multiple databases. It addresses ETCD&amp;rsquo;s limitations by introducing
 a powerful multi-layer and vendor database topology. Bringing a cloud-native
-development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</description></item><item><title>Rancher Install</title><link>/docs/details/install-rancher/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/install-rancher/</guid><description>&lt;p&gt;You have two options. If you would like to let Rancher itself uses HariKube.&lt;/p&gt;
+development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</description></item><item><title>Quick Start: Create, Watch, and Update Shared State</title><link>https://harikube.info/docs/quick-start/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/quick-start/</guid><description>&lt;script type="application/ld+json"&gt;
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Quick Start: Create, Watch, and Update Shared State",
+ "description": "Deploy a disposable HariKube evaluation, create a custom resource, observe updates with Kubernetes watches, and clean up safely.",
+ "url": "https://harikube.info\/docs\/quick-start\/",
+ "dateModified": "2025-04-04",
+ "author": {
+ "@type": "Organization",
+ "name": "HariKube"
+ },
+ "publisher": {
+ "@type": "Organization",
+ "name": "HariKube",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "https://harikube.info/images/harikube-logo.png"
+ }
+ }
+}
+&lt;/script&gt;
+
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#choose-a-pattern"&gt;🧭 1. Choose a starting pattern&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-before-you-begin"&gt;✅ Before you begin&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#deploy-an-evaluation"&gt;🚀 2. Deploy a disposable evaluation&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#create-application-state"&gt;👕 3. Create and read application state&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#observe-a-change"&gt;👀 4. Observe a change&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-if-something-does-not-work"&gt;🛠️ If something does not work&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#clean-up"&gt;🧹 5. Clean up the evaluation&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-where-to-go-next"&gt;📚 Where to go next&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/details&gt;
+
+
+&lt;h2 id="choose-a-pattern"&gt;🧭 1. Choose a starting pattern&lt;/h2&gt;
+&lt;p&gt;Start with &lt;strong&gt;shared application state&lt;/strong&gt;: create a Shirt resource, read it through the Kubernetes API, and observe an update through a watch. The same resource-and-watch model can support services, controllers, and AI agents.&lt;/p&gt;</description></item><item><title>Rancher Install</title><link>https://harikube.info/docs/details/install-rancher/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/install-rancher/</guid><description>&lt;p&gt;You have two options. If you would like to let Rancher itself uses HariKube.&lt;/p&gt;
 &lt;h3 id="standalone-install"&gt;Standalone install&lt;/h3&gt;
 &lt;p&gt;In this setup you get a fully featured Rancher with HariKube control-plane to scale workloads but enjoying Rancher experience.&lt;/p&gt;
 &lt;p&gt;First run your HariKube instance:&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;⚠️ A valid license is required to proceed - at least free Starter Edition. We invite you to explore our various licensing tiers on our &lt;a href="/editions/"&gt;Editions&lt;/a&gt; page.&lt;/p&gt;
+&lt;p&gt;⚠️ A valid license is required to proceed - at least free Starter Edition. We invite you to explore our various licensing tiers on our &lt;a href="https://harikube.info/editions/"&gt;Editions&lt;/a&gt; page.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;Start by authenticating your local Docker client with the private registry at &lt;code&gt;registry.harikube.info&lt;/code&gt;. This step is essential for pulling images from the registry.&lt;/p&gt;</description></item><item><title>Ratelimiter</title><link>/docs/details/ratelimiter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/ratelimiter/</guid><description>&lt;p&gt;The built-in ratelimiter provides an adaptive rate limiter designed to protect database backends from overload. It dynamically scales allowed throughput (requests per second) based on observed query execution latencies using an Exponentially Weighted Moving Average (EWMA).&lt;/p&gt;
-&lt;p&gt;When latencies are low, the limiter allows operations up to a configured maximum rate. If observed latencies rise due to backend stress, the limiter dynamically throttles incoming traffic down to a minimum rate to allow the database to recover.&lt;/p&gt;</description></item><item><title>Reliability</title><link>/docs/details/reliability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/reliability/</guid><description>&lt;ul&gt;
+&lt;p&gt;Start by authenticating your local Docker client with the private registry at &lt;code&gt;registry.harikube.info&lt;/code&gt;. This step is essential for pulling images from the registry.&lt;/p&gt;</description></item><item><title>Ratelimiter</title><link>https://harikube.info/docs/details/ratelimiter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/ratelimiter/</guid><description>&lt;p&gt;The built-in ratelimiter provides an adaptive rate limiter designed to protect database backends from overload. It dynamically scales allowed throughput (requests per second) based on observed query execution latencies using an Exponentially Weighted Moving Average (EWMA).&lt;/p&gt;
+&lt;p&gt;When latencies are low, the limiter allows operations up to a configured maximum rate. If observed latencies rise due to backend stress, the limiter dynamically throttles incoming traffic down to a minimum rate to allow the database to recover.&lt;/p&gt;</description></item><item><title>Reliability</title><link>https://harikube.info/docs/details/reliability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/reliability/</guid><description>&lt;ul&gt;
 &lt;li&gt;Each data type is isolated to avoid cascading failures&lt;/li&gt;
 &lt;li&gt;ETCD is protected from misuse as a general-purpose data store&lt;/li&gt;
 &lt;li&gt;Minimizes downtime by allowing independent database maintenance and updates per service&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Scalability</title><link>/docs/details/scalability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/scalability/</guid><description>&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Scalability</title><link>https://harikube.info/docs/details/scalability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/scalability/</guid><description>&lt;ul&gt;
 &lt;li&gt;It allows both horizontal and vertical scaling of databases&lt;/li&gt;
 &lt;li&gt;Data can be sharded across multiple databases for throughput gains&lt;/li&gt;
 &lt;li&gt;Improves responsiveness under load by spreading database operations across multiple backends&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Separation of Concerns</title><link>/docs/details/separation-of-concerns/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/separation-of-concerns/</guid><description>&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Separation of Concerns</title><link>https://harikube.info/docs/details/separation-of-concerns/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/separation-of-concerns/</guid><description>&lt;ul&gt;
 &lt;li&gt;Configuration data can be stored in ETCD or any supported database&lt;/li&gt;
 &lt;li&gt;Microservice-related data is routed to databases that are best suited to the specific workload characteristics&lt;/li&gt;
 &lt;li&gt;Optimizes performance and reduces risk of ETCD overload&lt;/li&gt;
 &lt;li&gt;Achieves strong data isolation by enabling the use of dedicated databases per resource type, service, or namespace&lt;/li&gt;
 &lt;li&gt;It enhances data security, access control, and fault containment across workloads&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Step-by-Step Installation</title><link>/docs/installation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/installation/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;/ul&gt;</description></item><item><title>Step-by-Step Installation</title><link>https://harikube.info/docs/installation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/installation/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -5243,17 +5238,9 @@ development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</descr
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/overview/"&gt;&amp;lt;-- Overview&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-create-database-topology-config-file"&gt;🗂️ Create database topology config file&lt;/a&gt;&lt;/li&gt;
@@ -5262,14 +5249,12 @@ development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</descr
  &lt;li&gt;&lt;a href="#-database-configuration"&gt;📈 Database Configuration&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/custom-resource/"&gt;Custom Resource --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-create-database-topology-config-file"&gt;🗂️ Create database topology config file&lt;/h2&gt;
 &lt;p&gt;HariKube determines data locality using the object key structure and applies routing based on configurable policies,
-such as matching by resource type, namespace, key prefix, or custom resource definition.&lt;/p&gt;</description></item><item><title>TLS Configuration Per Routing</title><link>/docs/details/tls-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/tls-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+such as matching by resource type, namespace, key prefix, or custom resource definition.&lt;/p&gt;</description></item><item><title>TLS Configuration Per Routing</title><link>https://harikube.info/docs/details/tls-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/tls-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -5277,7 +5262,7 @@ such as matching by resource type, namespace, key prefix, or custom resource def
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('c2245717d1c25ab9fbbd04cb8c1a8343')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('c2245717d1c25ab9fbbd04cb8c1a8343')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-c2245717d1c25ab9fbbd04cb8c1a8343" style="display: none;"&gt;backends:
 - name: kube-system
  endpoint: https://172.17.0.1:2579

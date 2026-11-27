@@ -1,6 +1,7 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Custom-Resources on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</title><link>/tags/custom-resources/</link><description>Recent content in Custom-Resources on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 20 Oct 2026 16:01:06 +0200</lastBuildDate><atom:link href="/tags/custom-resources/index.xml" rel="self" type="application/rss+xml"/><item><title>A Quick Dive into Kubernetes Operators - Services</title><link>/blog/create-microservice-with-operator-2/</link><pubDate>Tue, 19 Aug 2025 00:00:00 +0000</pubDate><guid>/blog/create-microservice-with-operator-2/</guid><description>&lt;hr&gt;
-&lt;p&gt;&lt;strong&gt;Before diving in, make sure you have finished part 1 of the series.&lt;/strong&gt; &lt;a href="/blog/create-microservice-with-operator/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Custom-Resources on HariKube</title><link>https://harikube.info/tags/custom-resources/</link><description>Recent content in Custom-Resources on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 27 Nov 2026 13:25:18 +0100</lastBuildDate><atom:link href="https://harikube.info/tags/custom-resources/index.xml" rel="self" type="application/rss+xml"/><item><title>Build a Kubernetes Operator Controller - Part 2</title><link>https://harikube.info/blog/create-microservice-with-operator-2/</link><pubDate>Tue, 19 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-2/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator/"&gt;Part 1: Kubernetes custom resources&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
 &lt;hr&gt;
+
 &lt;style&gt;
  html {
  scroll-padding-top: 100px;
@@ -10,7 +11,7 @@
 &lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
  &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator/"&gt;&amp;lt;-- Part 1&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator/"&gt;&amp;lt;-- Part 1&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
@@ -21,12 +22,15 @@
  &lt;/ul&gt;
 &lt;/nav&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-3/"&gt;Part 3 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;Part 3 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-implement-your-business-logic-the-controller"&gt;🎛️ Implement Your Business Logic: The Controller&lt;/h2&gt;
-&lt;p&gt;Now that you&amp;rsquo;ve completed the first part of this series, you&amp;rsquo;re ready to implement your core business logic within the controller. Your &lt;code&gt;kubebuilder&lt;/code&gt; command has already generated a controller stub for you; all you need to do is edit the &lt;code&gt;internal/controller/task_controller.go&lt;/code&gt; file. In this section, you&amp;rsquo;ll learn how to react to different events within your cluster and create new events in Kubernetes to signal important state changes.&lt;/p&gt;</description></item><item><title>A Quick Dive into Kubernetes Operators - APIs</title><link>/blog/create-microservice-with-operator/</link><pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate><guid>/blog/create-microservice-with-operator/</guid><description>&lt;style&gt;
+&lt;p&gt;Now that you&amp;rsquo;ve completed the first part of this series, you&amp;rsquo;re ready to implement your core business logic within the controller. Your &lt;code&gt;kubebuilder&lt;/code&gt; command has already generated a controller stub for you; all you need to do is edit the &lt;code&gt;internal/controller/task_controller.go&lt;/code&gt; file. In this section, you&amp;rsquo;ll learn how to react to different events within your cluster and create new events in Kubernetes to signal important state changes.&lt;/p&gt;</description></item><item><title>Kubernetes Operators: Custom Resources - Part 1</title><link>https://harikube.info/blog/create-microservice-with-operator/</link><pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator/</guid><description>&lt;p&gt;Start with the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;Kubernetes operators and custom APIs learning path&lt;/a&gt; to see the prerequisites and all four tutorials.&lt;/p&gt;
+
+&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -47,12 +51,13 @@
  &lt;/ul&gt;
 &lt;/nav&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-2/"&gt;Part 2 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-2/"&gt;Part 2 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-what-is-kubernetes-and-why-its-so-popular"&gt;❓ What is Kubernetes and Why It&amp;rsquo;s So Popular&lt;/h2&gt;
-&lt;p&gt;Kubernetes is an open-source platform for &lt;strong&gt;automating the deployment, scaling, and management of containerized applications&lt;/strong&gt;. It groups containers that make up an application into logical units for easy management and discovery. The popularity of Kubernetes stems from its ability to solve many of the challenges associated with managing modern, distributed applications. It provides a standardized way to handle container orchestration, ensuring applications are resilient, scalable, and portable across different cloud and on-premise environments. By abstracting the underlying infrastructure, Kubernetes allows developers to focus on writing code rather than worrying about operational complexities.&lt;/p&gt;</description></item><item><title>Unlock your Kubernetes to run custom resource based microservices in any scale</title><link>/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</link><pubDate>Sat, 24 May 2025 00:00:00 +0000</pubDate><guid>/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</guid><description>&lt;style&gt;
+&lt;p&gt;Kubernetes is an open-source platform for &lt;strong&gt;automating the deployment, scaling, and management of containerized applications&lt;/strong&gt;. It groups containers that make up an application into logical units for easy management and discovery. The popularity of Kubernetes stems from its ability to solve many of the challenges associated with managing modern, distributed applications. It provides a standardized way to handle container orchestration, ensuring applications are resilient, scalable, and portable across different cloud and on-premise environments. By abstracting the underlying infrastructure, Kubernetes allows developers to focus on writing code rather than worrying about operational complexities.&lt;/p&gt;</description></item><item><title>Unlock your Kubernetes to run custom resource based microservices in any scale</title><link>https://harikube.info/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</link><pubDate>Sat, 24 May 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -70,6 +75,7 @@
 &lt;/nav&gt;
  
 &lt;/div&gt;
+
 
 &lt;h2 id="-the-rise-of-custom-resources-and-their-challenges"&gt;🌅 The Rise of Custom Resources and Their Challenges&lt;/h2&gt;
 &lt;p&gt;I don&amp;rsquo;t need to introduce Kubernetes in this post, as it is the de facto standard for running microservices at scale. Kubernetes provides a robust infrastructure not only for running workloads, but also for exposing services, securing applications, configuring authorization, and much more. The introduction of &lt;a href="https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/"&gt;custom defined resources&lt;/a&gt; extended Kubernetes’ capabilities, enabling developers to implement custom services and controllers without worrying about the underlying infrastructure. This innovation promised faster development and portability. Over the past few years, custom resources and operators/controllers have become increasingly popular. &lt;a href="https://www.crossplane.io/"&gt;Crossplane&lt;/a&gt; marked another significant shift, allowing management of resources outside the cluster.&lt;/p&gt;</description></item></channel></rss>

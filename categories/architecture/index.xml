@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Architecture on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</title><link>/categories/architecture/</link><description>Recent content in Architecture on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 20 Oct 2026 16:01:06 +0200</lastBuildDate><atom:link href="/categories/architecture/index.xml" rel="self" type="application/rss+xml"/><item><title>From Weeks to Days: Building Your Service Without Glue Code</title><link>/blog/building-your-service-without-glue-code/</link><pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate><guid>/blog/building-your-service-without-glue-code/</guid><description>&lt;style&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Architecture on HariKube</title><link>https://harikube.info/categories/architecture/</link><description>Recent content in Architecture on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 27 Nov 2026 13:25:18 +0100</lastBuildDate><atom:link href="https://harikube.info/categories/architecture/index.xml" rel="self" type="application/rss+xml"/><item><title>From Weeks to Days: Building Your Service Without Glue Code</title><link>https://harikube.info/blog/building-your-service-without-glue-code/</link><pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/building-your-service-without-glue-code/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -22,8 +22,9 @@
  
 &lt;/div&gt;
 
+
 &lt;blockquote&gt;
-&lt;p&gt;💡 New here? No worries. HariKube, in one sentence:;&lt;br&gt;HariKube is a petabyte-scale, versioned state machine with Kubernetes and Kafka interfaces.&lt;br&gt;For technical deep-dive, please follow the link: &lt;a href="/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;</description></item><item><title>The Great Architectural Cycle; And the Next Wave Just Hit</title><link>/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</link><pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate><guid>/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</guid><description>&lt;style&gt;
+&lt;p&gt;💡 New here? HariKube gives applications shared, versioned resource state through Kubernetes APIs, with &lt;a href="https://harikube.info/features/event-streaming/"&gt;Kafka integration&lt;/a&gt; for asynchronous streams. Its four application patterns are Kubernetes scaling, application platforms, event-driven AI agents, and shared state with event streams. Read the &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;technical architecture article&lt;/a&gt; and &lt;a href="https://harikube.info/docs/overview/"&gt;current limitations&lt;/a&gt; before evaluating the fit.&lt;/p&gt;</description></item><item><title>The Great Architectural Cycle; And the Next Wave Just Hit</title><link>https://harikube.info/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</link><pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -44,9 +45,10 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;&lt;strong&gt;If you are interested in HariKube&amp;rsquo;s technical details, follow the link.&lt;/strong&gt; &lt;a href="/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;If you are interested in HariKube&amp;rsquo;s technical details, follow the link.&lt;/strong&gt; &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;Building modern software platforms often feels like riding an endless pendulum. Every decade, the tech industry promises a revolutionary paradigm shift that will solve all our development bottlenecks. Yet engineering budgets keep ballooning, time to market keeps stretching, and decision makers are left asking the exact same question: &lt;strong&gt;Why are we burning so much capital just to keep the lights on and ship basic features?&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>Kubernetes is HariKube's query language, control protocol, and application interface for managing data streams</title><link>/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</link><pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate><guid>/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</guid><description>&lt;style&gt;
+&lt;p&gt;Building modern software platforms often feels like riding an endless pendulum. Every decade, the tech industry promises a revolutionary paradigm shift that will solve all our development bottlenecks. Yet engineering budgets keep ballooning, time to market keeps stretching, and decision makers are left asking the exact same question: &lt;strong&gt;Why are we burning so much capital just to keep the lights on and ship basic features?&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>Kubernetes is HariKube's query language, control protocol, and application interface for managing data streams</title><link>https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</link><pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -69,9 +71,10 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;&lt;strong&gt;If you are more interested in HariKube&amp;rsquo;s business impact, follow the link.&lt;/strong&gt; &lt;a href="/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;If you are more interested in HariKube&amp;rsquo;s business impact, follow the link.&lt;/strong&gt; &lt;a href="https://harikube.info/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;Building production-grade microservices has meant wrestling with legacy anti-patterns, dealing with tightly coupled databases, managing complex service meshes, and &lt;strong&gt;burning 20 to 40 percent of our development cycles purely on repetitive infrastructure boilerplate&lt;/strong&gt;. We have all felt the steep learning curves and the constant headache of trying to faithfully reproduce production environments locally. We &lt;strong&gt;all had scary nigths scaling Control-Plane&lt;/strong&gt; or watching memory filling up with unused resources &lt;strong&gt;for too long&amp;hellip;&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>HariKube vs. Vanilla Kubernetes: A Deep Dive into Performance and Correctness</title><link>/blog/harikube-vs-vanilla-kubernetes/</link><pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate><guid>/blog/harikube-vs-vanilla-kubernetes/</guid><description>&lt;style&gt;
+&lt;p&gt;Building production-grade microservices has meant wrestling with legacy anti-patterns, dealing with tightly coupled databases, managing complex service meshes, and &lt;strong&gt;burning 20 to 40 percent of our development cycles purely on repetitive infrastructure boilerplate&lt;/strong&gt;. We have all felt the steep learning curves and the constant headache of trying to faithfully reproduce production environments locally. We &lt;strong&gt;all had scary nigths scaling Control-Plane&lt;/strong&gt; or watching memory filling up with unused resources &lt;strong&gt;for too long&amp;hellip;&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>HariKube vs. Vanilla Kubernetes: A Deep Dive into Performance and Correctness</title><link>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</link><pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -90,7 +93,8 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;Kubernetes has a dirty secret: &lt;strong&gt;ETCD is a bottleneck&lt;/strong&gt;. The default storage backend for Kubernetes was designed for configuration data, not for the scale modern clusters demand. As cluster resource counts grow into the tens or hundreds of thousands, the Kubernetes API server begins to crack - eating RAM, slowing down, and eventually dying with an OOM kill. The reason is simple: ETCD lacks server-side filtering, so the Kubernetes API server must load entire datasets into memory to filter records.&lt;/p&gt;</description></item><item><title>Beyond the Cluster: Rethinking Your Kubernetes Platform Strategy</title><link>/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate><guid>/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</guid><description>&lt;style&gt;
+
+&lt;p&gt;Kubernetes has a dirty secret: &lt;strong&gt;ETCD is a bottleneck&lt;/strong&gt;. The default storage backend for Kubernetes was designed for configuration data, not for the scale modern clusters demand. As cluster resource counts grow into the tens or hundreds of thousands, the Kubernetes API server begins to crack - eating RAM, slowing down, and eventually dying with an OOM kill. The reason is simple: ETCD lacks server-side filtering, so the Kubernetes API server must load entire datasets into memory to filter records.&lt;/p&gt;</description></item><item><title>Beyond the Cluster: Rethinking Your Kubernetes Platform Strategy</title><link>https://harikube.info/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -110,8 +114,9 @@
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-kubernetes-is-a-platform-for-building-platforms-not-an-end-state-solution"&gt;💡 Kubernetes is a &amp;ldquo;platform for building platforms&amp;rdquo;, not an end-state solution&lt;/h2&gt;
-&lt;p&gt;As we navigate the technological landscape of 2026, the industry has reached a pivotal realization: Kubernetes was never meant to be the final destination for developers. While it has become the undisputed standard for orchestration, treating a raw Kubernetes cluster as an end-state solution often leads to &amp;ldquo;configuration fatigue&amp;rdquo; and fragmented architectures. The top trend this year is the aggressive shift toward &lt;strong&gt;Application Modernization&lt;/strong&gt; through specialized &lt;strong&gt;Platform-as-a-Service (PaaS)&lt;/strong&gt; layers built on top of the Kubernetes control plane.&lt;/p&gt;</description></item><item><title>The Future of Kubernetes PaaS and Kubernetes-native Service Development is Here</title><link>/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</link><pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate><guid>/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</guid><description>&lt;style&gt;
+&lt;p&gt;As we navigate the technological landscape of 2026, the industry has reached a pivotal realization: Kubernetes was never meant to be the final destination for developers. While it has become the undisputed standard for orchestration, treating a raw Kubernetes cluster as an end-state solution often leads to &amp;ldquo;configuration fatigue&amp;rdquo; and fragmented architectures. The top trend this year is the aggressive shift toward &lt;strong&gt;Application Modernization&lt;/strong&gt; through specialized &lt;strong&gt;Platform-as-a-Service (PaaS)&lt;/strong&gt; layers built on top of the Kubernetes control plane.&lt;/p&gt;</description></item><item><title>The Future of Kubernetes PaaS and Kubernetes-native Service Development is Here</title><link>https://harikube.info/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</link><pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -132,7 +137,8 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;We at &lt;strong&gt;HariKube&lt;/strong&gt; strongly believe in the transformative power of cutting-edge technology to shape the future of service development. As the digital landscape continues to evolve at an unprecedented pace, the need for robust, scalable, and efficient Cloud-Native infrastructure becomes paramount. We are committed to &lt;strong&gt;turning Kubernetes into a real Platform-as-a-Service (PaaS), where it not just orchestrates individual services, but becomes the source of truth for the entire platform&lt;/strong&gt;. Join us as we delve into the exciting advancements and upcoming trends that define &amp;hellip;&lt;/p&gt;</description></item><item><title>We make Kubernetes work at enterprise scale - no more ETCD limits</title><link>/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</link><pubDate>Mon, 06 Oct 2025 00:00:00 +0000</pubDate><guid>/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</guid><description>&lt;style&gt;
+
+&lt;p&gt;We at &lt;strong&gt;HariKube&lt;/strong&gt; strongly believe in the transformative power of cutting-edge technology to shape the future of service development. As the digital landscape continues to evolve at an unprecedented pace, the need for robust, scalable, and efficient Cloud-Native infrastructure becomes paramount. We are committed to &lt;strong&gt;turning Kubernetes into a real Platform-as-a-Service (PaaS), where it not just orchestrates individual services, but becomes the source of truth for the entire platform&lt;/strong&gt;. Join us as we delve into the exciting advancements and upcoming trends that define &amp;hellip;&lt;/p&gt;</description></item><item><title>We make Kubernetes work at enterprise scale - no more ETCD limits</title><link>https://harikube.info/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</link><pubDate>Mon, 06 Oct 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -157,9 +163,11 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;&lt;strong&gt;Imagine a world where Kubernetes itself becomes the platform&lt;/strong&gt; - not just for container orchestration, but for &lt;strong&gt;functions, microservices, and APIs&lt;/strong&gt;. With HariKube’s dynamic data layer, serverless function triggers, operator loops, and the Kubernetes Aggregation API layer, that world is not only possible - it’s here.&lt;/p&gt;</description></item><item><title>A Quick Dive into Kubernetes Operators - Custom APIs</title><link>/blog/create-microservice-with-operator-4/</link><pubDate>Fri, 05 Sep 2025 00:00:00 +0000</pubDate><guid>/blog/create-microservice-with-operator-4/</guid><description>&lt;hr&gt;
-&lt;p&gt;&lt;strong&gt;Before diving in, make sure you have finished part 3 of the series.&lt;/strong&gt; &lt;a href="/blog/create-microservice-with-operator-3/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Imagine a world where Kubernetes itself becomes the platform&lt;/strong&gt; - not just for container orchestration, but for &lt;strong&gt;functions, microservices, and APIs&lt;/strong&gt;. With HariKube’s dynamic data layer, serverless function triggers, operator loops, and the Kubernetes Aggregation API layer, that world is not only possible - it’s here.&lt;/p&gt;</description></item><item><title>Build Custom Kubernetes Aggregation APIs - Part 4</title><link>https://harikube.info/blog/create-microservice-with-operator-4/</link><pubDate>Fri, 05 Sep 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-4/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;Part 3: Full-text search with API aggregation&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
 &lt;hr&gt;
+
 &lt;style&gt;
  html {
  scroll-padding-top: 100px;
@@ -169,7 +177,7 @@
 &lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
  &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-3/"&gt;&amp;lt;-- Part 3&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;&amp;lt;-- Part 3&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
@@ -179,5 +187,6 @@
 &lt;/nav&gt;
  
 &lt;/div&gt;
+
 
 &lt;p&gt;In the previous parts of this series, we built the foundation for a Kubernetes operator, explored how to expose and manage custom resources and implememnted a custom search API. Now, let’s take the next step: &lt;strong&gt;implementing fully custom APIs inside Kubernetes&lt;/strong&gt;. This allows you to present complex, aggregated, or domain-specific custom logic directly through the Kubernetes API.&lt;/p&gt;</description></item></channel></rss>

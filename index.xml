@@ -1,4 +1,10 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</title><link>/</link><description>Recent content in Home on HariKube - Petabyte-scale, Versioned State-machine for next gen of applications</description><generator>Hugo</generator><language>en-us</language><atom:link href="/index.xml" rel="self" type="application/rss+xml"/><item><title>From Weeks to Days: Building Your Service Without Glue Code</title><link>/blog/building-your-service-without-glue-code/</link><pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate><guid>/blog/building-your-service-without-glue-code/</guid><description>&lt;style&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on HariKube</title><link>https://harikube.info/</link><description>Recent content in Home on HariKube</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://harikube.info/index.xml" rel="self" type="application/rss+xml"/><item><title>Kubernetes Scaling and Performance Guide</title><link>https://harikube.info/topics/kubernetes-scaling/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/topics/kubernetes-scaling/</guid><description>&lt;p&gt;Scaling Kubernetes applications is not only about adding worker nodes. The number of API objects, read and write patterns, WATCH traffic, and storage topology all affect control-plane behavior. This guide connects the architectural background with benchmarks and deployment documentation.&lt;/p&gt;
+&lt;h2 id="1-understand-the-bottleneck"&gt;1. Understand the Bottleneck&lt;/h2&gt;
+&lt;p&gt;Start with &lt;a href="https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/"&gt;the Kubernetes etcd bottleneck and AI training&lt;/a&gt; for a discussion of control-plane pressure and infrastructure trade-offs. Then read the &lt;a href="https://harikube.info/docs/overview/"&gt;HariKube architecture overview&lt;/a&gt; for supported databases, deployment models, and current limitations.&lt;/p&gt;</description></item><item><title>Kubernetes Operators and Custom APIs Guide</title><link>https://harikube.info/topics/kubernetes-operators/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/topics/kubernetes-operators/</guid><description>&lt;p&gt;Build a task service by extending the Kubernetes API, then add reconciliation logic and custom endpoints. This learning path separates the roles of custom resources, controllers, and the API aggregation layer so you can choose the right extension mechanism for your application.&lt;/p&gt;
+&lt;h2 id="before-you-start"&gt;Before You Start&lt;/h2&gt;
+&lt;p&gt;You should be comfortable with Go, container images, and basic Kubernetes resources. The tutorials use Kubebuilder and include manifests and commands for a development environment. Read the setup instructions in Part 1 before running later examples; the search example is a demonstration, not a production-ready search service.&lt;/p&gt;</description></item><item><title>AI Infrastructure on Kubernetes Guide</title><link>https://harikube.info/topics/ai-infrastructure/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/topics/ai-infrastructure/</guid><description>&lt;p&gt;AI infrastructure includes more than accelerators. When an application creates many short-lived workloads or coordinates agents through Kubernetes objects, API traffic and state-management choices become part of the design. This path focuses on those concerns rather than model training techniques or GPU tuning.&lt;/p&gt;
+&lt;h2 id="understand-the-workload-pattern"&gt;Understand the Workload Pattern&lt;/h2&gt;
+&lt;p&gt;Read &lt;a href="https://harikube.info/blog/the_hidden_infrastructure_challenge_behind_ai_agents/"&gt;The Hidden Infrastructure Challenge Behind AI Agents&lt;/a&gt; for the coordination problem, then &lt;a href="https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/"&gt;the Kubernetes etcd bottleneck and AI training&lt;/a&gt; for a discussion of control-plane constraints.&lt;/p&gt;</description></item><item><title>From Weeks to Days: Building Your Service Without Glue Code</title><link>https://harikube.info/blog/building-your-service-without-glue-code/</link><pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/building-your-service-without-glue-code/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -22,8 +28,9 @@
  
 &lt;/div&gt;
 
+
 &lt;blockquote&gt;
-&lt;p&gt;💡 New here? No worries. HariKube, in one sentence:;&lt;br&gt;HariKube is a petabyte-scale, versioned state machine with Kubernetes and Kafka interfaces.&lt;br&gt;For technical deep-dive, please follow the link: &lt;a href="/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;</description></item><item><title>HariKube v0.16.3: Certified on Rancher &amp; OpenShift, K8s 1.36.2 Upgrade, Adaptive Rate Limiting, and Scalable Control Planes</title><link>/blog/harikube-v0_16_3-release/</link><pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate><guid>/blog/harikube-v0_16_3-release/</guid><description>&lt;style&gt;
+&lt;p&gt;💡 New here? HariKube gives applications shared, versioned resource state through Kubernetes APIs, with &lt;a href="https://harikube.info/features/event-streaming/"&gt;Kafka integration&lt;/a&gt; for asynchronous streams. Its four application patterns are Kubernetes scaling, application platforms, event-driven AI agents, and shared state with event streams. Read the &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;technical architecture article&lt;/a&gt; and &lt;a href="https://harikube.info/docs/overview/"&gt;current limitations&lt;/a&gt; before evaluating the fit.&lt;/p&gt;</description></item><item><title>HariKube v0.16.3: Certified on Rancher &amp; OpenShift, K8s 1.36.2 Upgrade, Adaptive Rate Limiting, and Scalable Control Planes</title><link>https://harikube.info/blog/harikube-v0_16_3-release/</link><pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/harikube-v0_16_3-release/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -47,8 +54,9 @@
  
 &lt;/div&gt;
 
+
 &lt;hr&gt;
-&lt;p&gt;Today, we are taking a massive leap forward in making HariKube the ultimate high-scale state platform for production cloud-native environments.&lt;/p&gt;</description></item><item><title>The Great Architectural Cycle; And the Next Wave Just Hit</title><link>/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</link><pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate><guid>/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</guid><description>&lt;style&gt;
+&lt;p&gt;Today, we are taking a massive leap forward in making HariKube the ultimate high-scale state platform for production cloud-native environments.&lt;/p&gt;</description></item><item><title>The Great Architectural Cycle; And the Next Wave Just Hit</title><link>https://harikube.info/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</link><pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -69,9 +77,10 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;&lt;strong&gt;If you are interested in HariKube&amp;rsquo;s technical details, follow the link.&lt;/strong&gt; &lt;a href="/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;If you are interested in HariKube&amp;rsquo;s technical details, follow the link.&lt;/strong&gt; &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;Building modern software platforms often feels like riding an endless pendulum. Every decade, the tech industry promises a revolutionary paradigm shift that will solve all our development bottlenecks. Yet engineering budgets keep ballooning, time to market keeps stretching, and decision makers are left asking the exact same question: &lt;strong&gt;Why are we burning so much capital just to keep the lights on and ship basic features?&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>Kubernetes is HariKube's query language, control protocol, and application interface for managing data streams</title><link>/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</link><pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate><guid>/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</guid><description>&lt;style&gt;
+&lt;p&gt;Building modern software platforms often feels like riding an endless pendulum. Every decade, the tech industry promises a revolutionary paradigm shift that will solve all our development bottlenecks. Yet engineering budgets keep ballooning, time to market keeps stretching, and decision makers are left asking the exact same question: &lt;strong&gt;Why are we burning so much capital just to keep the lights on and ship basic features?&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>Kubernetes is HariKube's query language, control protocol, and application interface for managing data streams</title><link>https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</link><pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -94,11 +103,12 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;&lt;strong&gt;If you are more interested in HariKube&amp;rsquo;s business impact, follow the link.&lt;/strong&gt; &lt;a href="/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;If you are more interested in HariKube&amp;rsquo;s business impact, follow the link.&lt;/strong&gt; &lt;a href="https://harikube.info/blog/the-great-architectural-cycle-and-the-next-wave-just-hit/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;Building production-grade microservices has meant wrestling with legacy anti-patterns, dealing with tightly coupled databases, managing complex service meshes, and &lt;strong&gt;burning 20 to 40 percent of our development cycles purely on repetitive infrastructure boilerplate&lt;/strong&gt;. We have all felt the steep learning curves and the constant headache of trying to faithfully reproduce production environments locally. We &lt;strong&gt;all had scary nigths scaling Control-Plane&lt;/strong&gt; or watching memory filling up with unused resources &lt;strong&gt;for too long&amp;hellip;&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>The Hidden Infrastructure Challenge Behind AI Agents</title><link>/blog/the_hidden_infrastructure_challenge_behind_ai_agents/</link><pubDate>Wed, 03 Jun 2026 00:00:00 +0000</pubDate><guid>/blog/the_hidden_infrastructure_challenge_behind_ai_agents/</guid><description>&lt;p&gt;The AI infrastructure conversation is dominated by compute.&lt;/p&gt;
+&lt;p&gt;Building production-grade microservices has meant wrestling with legacy anti-patterns, dealing with tightly coupled databases, managing complex service meshes, and &lt;strong&gt;burning 20 to 40 percent of our development cycles purely on repetitive infrastructure boilerplate&lt;/strong&gt;. We have all felt the steep learning curves and the constant headache of trying to faithfully reproduce production environments locally. We &lt;strong&gt;all had scary nigths scaling Control-Plane&lt;/strong&gt; or watching memory filling up with unused resources &lt;strong&gt;for too long&amp;hellip;&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>The Hidden Infrastructure Challenge Behind AI Agents</title><link>https://harikube.info/blog/the_hidden_infrastructure_challenge_behind_ai_agents/</link><pubDate>Wed, 03 Jun 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the_hidden_infrastructure_challenge_behind_ai_agents/</guid><description>&lt;p&gt;The AI infrastructure conversation is dominated by compute.&lt;/p&gt;
 &lt;p&gt;Every week brings a new announcement about GPUs, training clusters, inference optimization, or model performance. Organizations are investing heavily in the hardware required to build and deploy AI systems, while investors are trying to understand how much infrastructure will be needed to support the next wave of adoption.&lt;/p&gt;
-&lt;p&gt;These discussions are important. But they focus primarily on one side of the equation.&lt;/p&gt;</description></item><item><title>The Kubernetes etcd Bottleneck Is Now an AI Infrastructure Problem</title><link>/blog/kubernetes-etcd-bottleneck-ai-training/</link><pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate><guid>/blog/kubernetes-etcd-bottleneck-ai-training/</guid><description>&lt;p&gt;The &lt;strong&gt;Kubernetes etcd bottleneck&lt;/strong&gt; has always existed. For most clusters, it stayed quiet. AI training workloads changed that. When Amazon announced in July 2025 that EKS now supports 100,000 nodes in a single cluster, they buried a critical detail three paragraphs in: to make it work, they had to &lt;strong&gt;rebuild the etcd storage layer from scratch&lt;/strong&gt;. That is not a tuning decision. It is an admission that standard Kubernetes was not ready for AI at scale &amp;ndash; and that AWS had to fix it in private.&lt;/p&gt;</description></item><item><title>AI Agenting on Kubernetes with HariKube</title><link>/blog/ai-agenting-on-kubernetes-with-harikube/</link><pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate><guid>/blog/ai-agenting-on-kubernetes-with-harikube/</guid><description>&lt;style&gt;
+&lt;p&gt;These discussions are important. But they focus primarily on one side of the equation.&lt;/p&gt;</description></item><item><title>The Kubernetes etcd Bottleneck Is Now an AI Infrastructure Problem</title><link>https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/</link><pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/</guid><description>&lt;p&gt;The &lt;strong&gt;Kubernetes etcd bottleneck&lt;/strong&gt; has always existed. For most clusters, it stayed quiet. AI training workloads changed that. When Amazon announced in July 2025 that EKS now supports 100,000 nodes in a single cluster, they buried a critical detail three paragraphs in: to make it work, they had to &lt;strong&gt;rebuild the etcd storage layer from scratch&lt;/strong&gt;. That is not a tuning decision. It is an admission that standard Kubernetes was not ready for AI at scale &amp;ndash; and that AWS had to fix it in private.&lt;/p&gt;</description></item><item><title>AI Agenting on Kubernetes with HariKube</title><link>https://harikube.info/blog/ai-agenting-on-kubernetes-with-harikube/</link><pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/ai-agenting-on-kubernetes-with-harikube/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -110,12 +120,14 @@
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#what-is-the-benefit-of-harikube"&gt;What is the benefit of HariKube?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#continue-exploring-ai-infrastructure"&gt;Continue Exploring AI Infrastructure&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
  
 &lt;/div&gt;
 
-&lt;p&gt;HariKube helps us run &lt;strong&gt;more AI workloads&lt;/strong&gt; on the same Kubernetes infrastructure, which can &lt;strong&gt;reduce the need for expensive multi-cluster&lt;/strong&gt; expansion. It also provides a &lt;strong&gt;platform model&lt;/strong&gt; where AI agents can interact through Kubernetes APIs and events instead of relying only on traditional database-driven coordination. This &lt;strong&gt;makes AI platforms more scalable, more observable, and more efficient&lt;/strong&gt; to operate.&lt;/p&gt;</description></item><item><title>Enterprise Kubernetes Scaling: HariKube Joins the SUSE Sapphire Innovate Partner Program</title><link>/blog/enterprise-kubernetes-scaling-harikube-joins-the-suse-sapphire-innovate-partner-program/</link><pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate><guid>/blog/enterprise-kubernetes-scaling-harikube-joins-the-suse-sapphire-innovate-partner-program/</guid><description>&lt;style&gt;
+
+&lt;p&gt;HariKube lets AI agents, operators, and services coordinate through shared Kubernetes resource state and react to changes. Database routing can reduce etcd pressure for supported resource workloads, but control-plane improvements do not by themselves guarantee more model-serving capacity, a particular agent count, or lower inference latency. Start with the &lt;a href="https://harikube.info/topics/ai-infrastructure/"&gt;AI infrastructure learning path&lt;/a&gt; to evaluate the coordination pattern. For Kafka-based delivery, review the separate &lt;a href="https://harikube.info/features/event-streaming/"&gt;streaming integration&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Enterprise Kubernetes Scaling: HariKube Joins the SUSE Sapphire Innovate Partner Program</title><link>https://harikube.info/blog/enterprise-kubernetes-scaling-harikube-joins-the-suse-sapphire-innovate-partner-program/</link><pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/enterprise-kubernetes-scaling-harikube-joins-the-suse-sapphire-innovate-partner-program/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -137,8 +149,9 @@
  
 &lt;/div&gt;
 
+
 &lt;p&gt;We are proud to announce that HariKube has officially been accepted as a SUSE Partner under the Sapphire Innovate track.&lt;/p&gt;
-&lt;p&gt;For us, this is more than a partnership milestone. It is strong validation that enterprise Kubernetes is entering a new era, where scalability, predictable performance, and operational efficiency are no longer optional. They are strategic requirements.&lt;/p&gt;</description></item><item><title>HariKube vs. Vanilla Kubernetes: A Deep Dive into Performance and Correctness</title><link>/blog/harikube-vs-vanilla-kubernetes/</link><pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate><guid>/blog/harikube-vs-vanilla-kubernetes/</guid><description>&lt;style&gt;
+&lt;p&gt;For us, this is more than a partnership milestone. It is strong validation that enterprise Kubernetes is entering a new era, where scalability, predictable performance, and operational efficiency are no longer optional. They are strategic requirements.&lt;/p&gt;</description></item><item><title>HariKube vs. Vanilla Kubernetes: A Deep Dive into Performance and Correctness</title><link>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</link><pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -157,7 +170,8 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;Kubernetes has a dirty secret: &lt;strong&gt;ETCD is a bottleneck&lt;/strong&gt;. The default storage backend for Kubernetes was designed for configuration data, not for the scale modern clusters demand. As cluster resource counts grow into the tens or hundreds of thousands, the Kubernetes API server begins to crack - eating RAM, slowing down, and eventually dying with an OOM kill. The reason is simple: ETCD lacks server-side filtering, so the Kubernetes API server must load entire datasets into memory to filter records.&lt;/p&gt;</description></item><item><title>Kubernetes Performance Challenge</title><link>/blog/kubernetes-performance-challenge/</link><pubDate>Fri, 27 Feb 2026 00:00:00 +0000</pubDate><guid>/blog/kubernetes-performance-challenge/</guid><description>&lt;style&gt;
+
+&lt;p&gt;Kubernetes has a dirty secret: &lt;strong&gt;ETCD is a bottleneck&lt;/strong&gt;. The default storage backend for Kubernetes was designed for configuration data, not for the scale modern clusters demand. As cluster resource counts grow into the tens or hundreds of thousands, the Kubernetes API server begins to crack - eating RAM, slowing down, and eventually dying with an OOM kill. The reason is simple: ETCD lacks server-side filtering, so the Kubernetes API server must load entire datasets into memory to filter records.&lt;/p&gt;</description></item><item><title>Kubernetes Performance Challenge</title><link>https://harikube.info/blog/kubernetes-performance-challenge/</link><pubDate>Fri, 27 Feb 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/kubernetes-performance-challenge/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -180,8 +194,9 @@
  
 &lt;/div&gt;
 
+
 &lt;h2 id="the-kubernetes-performance-challenge-join-to-the-contest"&gt;The Kubernetes Performance Challenge, Join to the contest!&lt;/h2&gt;
-&lt;p&gt;We were interested in how far we can go with Kubernetes. While it can scale up applications to the space (beyond the clouds 😜), Kubernetes itself fails to scale gracefully. Or maybe not?&lt;/p&gt;</description></item><item><title>Kubernetes Bottleneck is Broken, Development Taxes Are Repealed: Announcing HariKube 1.0</title><link>/blog/announcing-harikube-1_0/</link><pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate><guid>/blog/announcing-harikube-1_0/</guid><description>&lt;style&gt;
+&lt;p&gt;We were interested in how far we can go with Kubernetes. While it can scale up applications to the space (beyond the clouds 😜), Kubernetes itself fails to scale gracefully. Or maybe not?&lt;/p&gt;</description></item><item><title>Kubernetes Bottleneck is Broken, Development Taxes Are Repealed: Announcing HariKube 1.0</title><link>https://harikube.info/blog/announcing-harikube-1_0/</link><pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/announcing-harikube-1_0/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -204,7 +219,8 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;For too long, the &amp;ldquo;Kubernetes Tax&amp;rdquo; has been a mandatory payment for every engineering team. You pay it in &lt;strong&gt;time&lt;/strong&gt; spent configuring YAML, you pay it in &lt;strong&gt;cognitive load&lt;/strong&gt; trying to understand networking, and you pay it in &lt;strong&gt;performance&lt;/strong&gt; when etcd hits its scaling limit.&lt;/p&gt;</description></item><item><title>Beyond the Cluster: Rethinking Your Kubernetes Platform Strategy</title><link>/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate><guid>/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</guid><description>&lt;style&gt;
+
+&lt;p&gt;For too long, the &amp;ldquo;Kubernetes Tax&amp;rdquo; has been a mandatory payment for every engineering team. You pay it in &lt;strong&gt;time&lt;/strong&gt; spent configuring YAML, you pay it in &lt;strong&gt;cognitive load&lt;/strong&gt; trying to understand networking, and you pay it in &lt;strong&gt;performance&lt;/strong&gt; when etcd hits its scaling limit.&lt;/p&gt;</description></item><item><title>Beyond the Cluster: Rethinking Your Kubernetes Platform Strategy</title><link>https://harikube.info/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</link><pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/beyond-the-cluster-rethinking-your-kubernetes-platform-strategy/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -224,8 +240,9 @@
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-kubernetes-is-a-platform-for-building-platforms-not-an-end-state-solution"&gt;💡 Kubernetes is a &amp;ldquo;platform for building platforms&amp;rdquo;, not an end-state solution&lt;/h2&gt;
-&lt;p&gt;As we navigate the technological landscape of 2026, the industry has reached a pivotal realization: Kubernetes was never meant to be the final destination for developers. While it has become the undisputed standard for orchestration, treating a raw Kubernetes cluster as an end-state solution often leads to &amp;ldquo;configuration fatigue&amp;rdquo; and fragmented architectures. The top trend this year is the aggressive shift toward &lt;strong&gt;Application Modernization&lt;/strong&gt; through specialized &lt;strong&gt;Platform-as-a-Service (PaaS)&lt;/strong&gt; layers built on top of the Kubernetes control plane.&lt;/p&gt;</description></item><item><title>Build Your Kubernetes Platform-as-a-Service Today</title><link>/blog/build-your-kubernetes-platform-as-a-service-today/</link><pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate><guid>/blog/build-your-kubernetes-platform-as-a-service-today/</guid><description>&lt;style&gt;
+&lt;p&gt;As we navigate the technological landscape of 2026, the industry has reached a pivotal realization: Kubernetes was never meant to be the final destination for developers. While it has become the undisputed standard for orchestration, treating a raw Kubernetes cluster as an end-state solution often leads to &amp;ldquo;configuration fatigue&amp;rdquo; and fragmented architectures. The top trend this year is the aggressive shift toward &lt;strong&gt;Application Modernization&lt;/strong&gt; through specialized &lt;strong&gt;Platform-as-a-Service (PaaS)&lt;/strong&gt; layers built on top of the Kubernetes control plane.&lt;/p&gt;</description></item><item><title>Build Your Kubernetes Platform-as-a-Service Today</title><link>https://harikube.info/blog/build-your-kubernetes-platform-as-a-service-today/</link><pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/build-your-kubernetes-platform-as-a-service-today/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -238,7 +255,7 @@
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-our-mission-at-harikube-unlocking-kubernetes-true-potential"&gt;💡 Our Mission at HariKube: Unlocking Kubernetes&amp;rsquo; True Potential&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-the-scalability-wall-etcd-limits-and-client-side-filtering"&gt;🛑 The Scalability Wall: ETCD Limits and Client-Side Filtering&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#-harikubes-dynamic-data-fabric-scaling-to-infinity"&gt;🚀 HariKube&amp;rsquo;s Dynamic Data Fabric: Scaling to Infinity&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-harikubes-dynamic-data-fabric-scaling-to-infinity"&gt;🚀 HariKube&amp;rsquo;s Dynamic Data Fabric: Workload-Aware Scaling&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-introducing-the-harikube-open-source-toolset"&gt;🛠️ Introducing the HariKube Open Source Toolset&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-step-1-bring-your-cluster"&gt;⚙️ Step 1: Bring Your Cluster&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-step-2-launch-the-scalable-control-plane"&gt;✨ Step 2: Launch the Scalable Control Plane&lt;/a&gt;&lt;/li&gt;
@@ -250,8 +267,9 @@
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-our-mission-at-harikube-unlocking-kubernetes-true-potential"&gt;💡 Our Mission at HariKube: Unlocking Kubernetes&amp;rsquo; True Potential&lt;/h2&gt;
-&lt;p&gt;The promise of &lt;strong&gt;Kubernetes&lt;/strong&gt; was simple: to become the universal operating system for the cloud. Yet, for all its power, it hit a wall at enterprise scale-specifically, the limitations of &lt;strong&gt;ETCD&lt;/strong&gt; and a fragmented application development experience. The result? A fantastic container orchestrator, but a &lt;strong&gt;broken Platform-as-a-Service (PaaS)&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>Turn any of your APIs into a Kubernetes-native citizen</title><link>/blog/turn-any-of-your-apis-into-a-kubernetes-native-citizen/</link><pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate><guid>/blog/turn-any-of-your-apis-into-a-kubernetes-native-citizen/</guid><description>&lt;style&gt;
+&lt;p&gt;The promise of &lt;strong&gt;Kubernetes&lt;/strong&gt; was simple: to become the universal operating system for the cloud. Yet, for all its power, it hit a wall at enterprise scale-specifically, the limitations of &lt;strong&gt;ETCD&lt;/strong&gt; and a fragmented application development experience. The result? A fantastic container orchestrator, but a &lt;strong&gt;broken Platform-as-a-Service (PaaS)&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>Turn any of your APIs into a Kubernetes-native citizen</title><link>https://harikube.info/blog/turn-any-of-your-apis-into-a-kubernetes-native-citizen/</link><pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/turn-any-of-your-apis-into-a-kubernetes-native-citizen/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -274,8 +292,9 @@
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-transforming-apis-into-kubernetes-native-citizens"&gt;⚡ Transforming APIs into Kubernetes-Native Citizens&lt;/h2&gt;
-&lt;p&gt;The power of Kubernetes lies in its unified control plane and its resource model. But what if you could make any of your existing APIs or services behave like a native Kubernetes resource-complete with &lt;code&gt;kubectl&lt;/code&gt; compatibility, cluster-level governance, and seamless integration?&lt;/p&gt;</description></item><item><title>The Future of Kubernetes PaaS and Kubernetes-native Service Development is Here</title><link>/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</link><pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate><guid>/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</guid><description>&lt;style&gt;
+&lt;p&gt;The power of Kubernetes lies in its unified control plane and its resource model. But what if you could make any of your existing APIs or services behave like a native Kubernetes resource-complete with &lt;code&gt;kubectl&lt;/code&gt; compatibility, cluster-level governance, and seamless integration?&lt;/p&gt;</description></item><item><title>The Future of Kubernetes PaaS and Kubernetes-native Service Development is Here</title><link>https://harikube.info/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</link><pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-future-of-kubernetes-paas-and-kubernetes-native-service-development-is-here/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -296,7 +315,8 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;We at &lt;strong&gt;HariKube&lt;/strong&gt; strongly believe in the transformative power of cutting-edge technology to shape the future of service development. As the digital landscape continues to evolve at an unprecedented pace, the need for robust, scalable, and efficient Cloud-Native infrastructure becomes paramount. We are committed to &lt;strong&gt;turning Kubernetes into a real Platform-as-a-Service (PaaS), where it not just orchestrates individual services, but becomes the source of truth for the entire platform&lt;/strong&gt;. Join us as we delve into the exciting advancements and upcoming trends that define &amp;hellip;&lt;/p&gt;</description></item><item><title>Introducing Serverless Kube Watch Trigger: Declarative Event Triggers for Kubernetes</title><link>/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</link><pubDate>Sat, 18 Oct 2025 00:00:00 +0000</pubDate><guid>/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</guid><description>&lt;style&gt;
+
+&lt;p&gt;We at &lt;strong&gt;HariKube&lt;/strong&gt; strongly believe in the transformative power of cutting-edge technology to shape the future of service development. As the digital landscape continues to evolve at an unprecedented pace, the need for robust, scalable, and efficient Cloud-Native infrastructure becomes paramount. We are committed to &lt;strong&gt;turning Kubernetes into a real Platform-as-a-Service (PaaS), where it not just orchestrates individual services, but becomes the source of truth for the entire platform&lt;/strong&gt;. Join us as we delve into the exciting advancements and upcoming trends that define &amp;hellip;&lt;/p&gt;</description></item><item><title>Introducing Serverless Kube Watch Trigger: Declarative Event Triggers for Kubernetes</title><link>https://harikube.info/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</link><pubDate>Sat, 18 Oct 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -317,8 +337,9 @@
  
 &lt;/div&gt;
 
+
 &lt;p&gt;Today we’re releasing something small, simple, open-source, and surprisingly powerful: &lt;a href="https://github.com/HariKube/serverless-kube-watch-trigger"&gt;serverless-kube-watch-trigger&lt;/a&gt;, a Kubernetes Custom Resource Definition that turns cluster events into HTTP calls - directly and declaratively.&lt;/p&gt;
-&lt;p&gt;No glue scripts. No extra brokers. No complex controllers. Just YAML.&lt;/p&gt;</description></item><item><title>We make Kubernetes work at enterprise scale - no more ETCD limits</title><link>/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</link><pubDate>Mon, 06 Oct 2025 00:00:00 +0000</pubDate><guid>/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</guid><description>&lt;style&gt;
+&lt;p&gt;No glue scripts. No extra brokers. No complex controllers. Just YAML.&lt;/p&gt;</description></item><item><title>We make Kubernetes work at enterprise scale - no more ETCD limits</title><link>https://harikube.info/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</link><pubDate>Mon, 06 Oct 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/harikube-the-hybrid-paas-blueprint-for-kubernetes/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -343,7 +364,8 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;&lt;strong&gt;Imagine a world where Kubernetes itself becomes the platform&lt;/strong&gt; - not just for container orchestration, but for &lt;strong&gt;functions, microservices, and APIs&lt;/strong&gt;. With HariKube’s dynamic data layer, serverless function triggers, operator loops, and the Kubernetes Aggregation API layer, that world is not only possible - it’s here.&lt;/p&gt;</description></item><item><title>Senior Golang + Kubernetes Engineer</title><link>/jobs/senior-golang-developer/</link><pubDate>Wed, 24 Sep 2025 00:00:00 +0000</pubDate><guid>/jobs/senior-golang-developer/</guid><description>&lt;p&gt;We are not a typical Kubernetes team. We are building a middleware that transforms Kubernetes into a true Platform-as-a-Service (PaaS). We are looking for a &lt;strong&gt;Senior Golang + Kubernetes Platform Engineer&lt;/strong&gt; to join our team and help us build the next generation of our cloud-native platform.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Imagine a world where Kubernetes itself becomes the platform&lt;/strong&gt; - not just for container orchestration, but for &lt;strong&gt;functions, microservices, and APIs&lt;/strong&gt;. With HariKube’s dynamic data layer, serverless function triggers, operator loops, and the Kubernetes Aggregation API layer, that world is not only possible - it’s here.&lt;/p&gt;</description></item><item><title>Senior Golang + Kubernetes Engineer</title><link>https://harikube.info/jobs/senior-golang-developer/</link><pubDate>Wed, 24 Sep 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/jobs/senior-golang-developer/</guid><description>&lt;p&gt;We are not a typical Kubernetes team. We are building a middleware that transforms Kubernetes into a true Platform-as-a-Service (PaaS). We are looking for a &lt;strong&gt;Senior Golang + Kubernetes Platform Engineer&lt;/strong&gt; to join our team and help us build the next generation of our cloud-native platform.&lt;/p&gt;
 &lt;h2 id="about-the-role"&gt;About the Role&lt;/h2&gt;
 &lt;p&gt;As a Senior Golang + Kubernetes Engineer, you will:&lt;/p&gt;
 &lt;ul&gt;
@@ -379,9 +401,10 @@
 &lt;li&gt;Generous learning and development budget for courses and conferences&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="how-to-apply"&gt;How to Apply&lt;/h2&gt;
-&lt;p&gt;Send your resume, a brief cover letter, and a link to your GitHub or personal portfolio. Highlight any projects or contributions that showcase your expertise in Golang and Kubernetes.&lt;/p&gt;</description></item><item><title>A Quick Dive into Kubernetes Operators - Custom APIs</title><link>/blog/create-microservice-with-operator-4/</link><pubDate>Fri, 05 Sep 2025 00:00:00 +0000</pubDate><guid>/blog/create-microservice-with-operator-4/</guid><description>&lt;hr&gt;
-&lt;p&gt;&lt;strong&gt;Before diving in, make sure you have finished part 3 of the series.&lt;/strong&gt; &lt;a href="/blog/create-microservice-with-operator-3/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Send your resume, a brief cover letter, and a link to your GitHub or personal portfolio. Highlight any projects or contributions that showcase your expertise in Golang and Kubernetes.&lt;/p&gt;</description></item><item><title>Build Custom Kubernetes Aggregation APIs - Part 4</title><link>https://harikube.info/blog/create-microservice-with-operator-4/</link><pubDate>Fri, 05 Sep 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-4/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;Part 3: Full-text search with API aggregation&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
 &lt;hr&gt;
+
 &lt;style&gt;
  html {
  scroll-padding-top: 100px;
@@ -391,7 +414,7 @@
 &lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
  &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-3/"&gt;&amp;lt;-- Part 3&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;&amp;lt;-- Part 3&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
@@ -402,9 +425,11 @@
  
 &lt;/div&gt;
 
-&lt;p&gt;In the previous parts of this series, we built the foundation for a Kubernetes operator, explored how to expose and manage custom resources and implememnted a custom search API. Now, let’s take the next step: &lt;strong&gt;implementing fully custom APIs inside Kubernetes&lt;/strong&gt;. This allows you to present complex, aggregated, or domain-specific custom logic directly through the Kubernetes API.&lt;/p&gt;</description></item><item><title>A Quick Dive into Kubernetes Operators - Services+</title><link>/blog/create-microservice-with-operator-3/</link><pubDate>Thu, 28 Aug 2025 00:00:00 +0000</pubDate><guid>/blog/create-microservice-with-operator-3/</guid><description>&lt;hr&gt;
-&lt;p&gt;&lt;strong&gt;Before diving in, make sure you have finished part 2 of the series.&lt;/strong&gt; &lt;a href="/blog/create-microservice-with-operator-2/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;In the previous parts of this series, we built the foundation for a Kubernetes operator, explored how to expose and manage custom resources and implememnted a custom search API. Now, let’s take the next step: &lt;strong&gt;implementing fully custom APIs inside Kubernetes&lt;/strong&gt;. This allows you to present complex, aggregated, or domain-specific custom logic directly through the Kubernetes API.&lt;/p&gt;</description></item><item><title>Kubernetes API Aggregation: Full-Text Search - Part 3</title><link>https://harikube.info/blog/create-microservice-with-operator-3/</link><pubDate>Thu, 28 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-3/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator-2/"&gt;Part 2: Build an operator controller&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
 &lt;hr&gt;
+
 &lt;style&gt;
  html {
  scroll-padding-top: 100px;
@@ -414,7 +439,7 @@
 &lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
  &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-2/"&gt;&amp;lt;-- Part 2&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-2/"&gt;&amp;lt;-- Part 2&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
@@ -425,14 +450,16 @@
  &lt;/ul&gt;
 &lt;/nav&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-4/"&gt;Part 4 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-4/"&gt;Part 4 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-the-challenge-with-kubernetes-data"&gt;📈 The Challenge with Kubernetes Data&lt;/h2&gt;
-&lt;p&gt;Kubernetes is an incredibly powerful container orchestration platform, but it has some limitations you should be aware of. One key challenge is its &lt;strong&gt;limited data filtering capabilities&lt;/strong&gt;. While it excels at managing and scaling workloads, the platform doesn&amp;rsquo;t include an advanced query engine out of the box. This means you can&amp;rsquo;t easily perform complex, fine-grained searches or data manipulation directly within Kubernetes, which can be a roadblock when you need to find records based on &lt;strong&gt;full text search&lt;/strong&gt; for example.&lt;/p&gt;</description></item><item><title>A Quick Dive into Kubernetes Operators - Services</title><link>/blog/create-microservice-with-operator-2/</link><pubDate>Tue, 19 Aug 2025 00:00:00 +0000</pubDate><guid>/blog/create-microservice-with-operator-2/</guid><description>&lt;hr&gt;
-&lt;p&gt;&lt;strong&gt;Before diving in, make sure you have finished part 1 of the series.&lt;/strong&gt; &lt;a href="/blog/create-microservice-with-operator/"&gt;[→]&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Kubernetes is an incredibly powerful container orchestration platform, but it has some limitations you should be aware of. One key challenge is its &lt;strong&gt;limited data filtering capabilities&lt;/strong&gt;. While it excels at managing and scaling workloads, the platform doesn&amp;rsquo;t include an advanced query engine out of the box. This means you can&amp;rsquo;t easily perform complex, fine-grained searches or data manipulation directly within Kubernetes, which can be a roadblock when you need to find records based on &lt;strong&gt;full text search&lt;/strong&gt; for example.&lt;/p&gt;</description></item><item><title>Build a Kubernetes Operator Controller - Part 2</title><link>https://harikube.info/blog/create-microservice-with-operator-2/</link><pubDate>Tue, 19 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-2/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator/"&gt;Part 1: Kubernetes custom resources&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
 &lt;hr&gt;
+
 &lt;style&gt;
  html {
  scroll-padding-top: 100px;
@@ -442,7 +469,7 @@
 &lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
  &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator/"&gt;&amp;lt;-- Part 1&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator/"&gt;&amp;lt;-- Part 1&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
@@ -453,12 +480,15 @@
  &lt;/ul&gt;
 &lt;/nav&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-3/"&gt;Part 3 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;Part 3 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-implement-your-business-logic-the-controller"&gt;🎛️ Implement Your Business Logic: The Controller&lt;/h2&gt;
-&lt;p&gt;Now that you&amp;rsquo;ve completed the first part of this series, you&amp;rsquo;re ready to implement your core business logic within the controller. Your &lt;code&gt;kubebuilder&lt;/code&gt; command has already generated a controller stub for you; all you need to do is edit the &lt;code&gt;internal/controller/task_controller.go&lt;/code&gt; file. In this section, you&amp;rsquo;ll learn how to react to different events within your cluster and create new events in Kubernetes to signal important state changes.&lt;/p&gt;</description></item><item><title>A Quick Dive into Kubernetes Operators - APIs</title><link>/blog/create-microservice-with-operator/</link><pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate><guid>/blog/create-microservice-with-operator/</guid><description>&lt;style&gt;
+&lt;p&gt;Now that you&amp;rsquo;ve completed the first part of this series, you&amp;rsquo;re ready to implement your core business logic within the controller. Your &lt;code&gt;kubebuilder&lt;/code&gt; command has already generated a controller stub for you; all you need to do is edit the &lt;code&gt;internal/controller/task_controller.go&lt;/code&gt; file. In this section, you&amp;rsquo;ll learn how to react to different events within your cluster and create new events in Kubernetes to signal important state changes.&lt;/p&gt;</description></item><item><title>Kubernetes Operators: Custom Resources - Part 1</title><link>https://harikube.info/blog/create-microservice-with-operator/</link><pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator/</guid><description>&lt;p&gt;Start with the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;Kubernetes operators and custom APIs learning path&lt;/a&gt; to see the prerequisites and all four tutorials.&lt;/p&gt;
+
+&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -479,12 +509,13 @@
  &lt;/ul&gt;
 &lt;/nav&gt;
  
- &lt;ul&gt;&lt;li&gt;&lt;a href="/blog/create-microservice-with-operator-2/"&gt;Part 2 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-2/"&gt;Part 2 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-what-is-kubernetes-and-why-its-so-popular"&gt;❓ What is Kubernetes and Why It&amp;rsquo;s So Popular&lt;/h2&gt;
-&lt;p&gt;Kubernetes is an open-source platform for &lt;strong&gt;automating the deployment, scaling, and management of containerized applications&lt;/strong&gt;. It groups containers that make up an application into logical units for easy management and discovery. The popularity of Kubernetes stems from its ability to solve many of the challenges associated with managing modern, distributed applications. It provides a standardized way to handle container orchestration, ensuring applications are resilient, scalable, and portable across different cloud and on-premise environments. By abstracting the underlying infrastructure, Kubernetes allows developers to focus on writing code rather than worrying about operational complexities.&lt;/p&gt;</description></item><item><title>Unlock your Kubernetes to run custom resource based microservices in any scale</title><link>/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</link><pubDate>Sat, 24 May 2025 00:00:00 +0000</pubDate><guid>/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</guid><description>&lt;style&gt;
+&lt;p&gt;Kubernetes is an open-source platform for &lt;strong&gt;automating the deployment, scaling, and management of containerized applications&lt;/strong&gt;. It groups containers that make up an application into logical units for easy management and discovery. The popularity of Kubernetes stems from its ability to solve many of the challenges associated with managing modern, distributed applications. It provides a standardized way to handle container orchestration, ensuring applications are resilient, scalable, and portable across different cloud and on-premise environments. By abstracting the underlying infrastructure, Kubernetes allows developers to focus on writing code rather than worrying about operational complexities.&lt;/p&gt;</description></item><item><title>Unlock your Kubernetes to run custom resource based microservices in any scale</title><link>https://harikube.info/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</link><pubDate>Sat, 24 May 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/unlock-your-kubernetes-to-run-custom-resource-based-microservices-in-any-scale/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -503,15 +534,16 @@
  
 &lt;/div&gt;
 
+
 &lt;h2 id="-the-rise-of-custom-resources-and-their-challenges"&gt;🌅 The Rise of Custom Resources and Their Challenges&lt;/h2&gt;
-&lt;p&gt;I don&amp;rsquo;t need to introduce Kubernetes in this post, as it is the de facto standard for running microservices at scale. Kubernetes provides a robust infrastructure not only for running workloads, but also for exposing services, securing applications, configuring authorization, and much more. The introduction of &lt;a href="https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/"&gt;custom defined resources&lt;/a&gt; extended Kubernetes’ capabilities, enabling developers to implement custom services and controllers without worrying about the underlying infrastructure. This innovation promised faster development and portability. Over the past few years, custom resources and operators/controllers have become increasingly popular. &lt;a href="https://www.crossplane.io/"&gt;Crossplane&lt;/a&gt; marked another significant shift, allowing management of resources outside the cluster.&lt;/p&gt;</description></item><item><title>About Our Company</title><link>/company/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/company/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;I don&amp;rsquo;t need to introduce Kubernetes in this post, as it is the de facto standard for running microservices at scale. Kubernetes provides a robust infrastructure not only for running workloads, but also for exposing services, securing applications, configuring authorization, and much more. The introduction of &lt;a href="https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/"&gt;custom defined resources&lt;/a&gt; extended Kubernetes’ capabilities, enabling developers to implement custom services and controllers without worrying about the underlying infrastructure. This innovation promised faster development and portability. Over the past few years, custom resources and operators/controllers have become increasingly popular. &lt;a href="https://www.crossplane.io/"&gt;Crossplane&lt;/a&gt; marked another significant shift, allowing management of resources outside the cluster.&lt;/p&gt;</description></item><item><title>About Our Company</title><link>https://harikube.info/company/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/company/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "Organization",
  "name": "HariKube",
  "url": "https://harikube.info/",
  "logo": "https://harikube.info/images/harikube-logo.png",
- "description": "HariKube is a Kubernetes-native platform that enhances scalability, performance, and developer experience by distributing data to multiple databases.",
+ "description": "HariKube helps teams scale Kubernetes workloads, build application platforms, coordinate AI agents, and explore shared state with Kafka streams."
 }
 &lt;/script&gt;
 &lt;section class="bg-gradient-to-b from-blue-50 via-blue-50 to-white pt-20 pb-32"&gt;
@@ -523,23 +555,23 @@
  &lt;div class="max-w-3xl mx-auto bg-white rounded-xl shadow-sm p-8"&gt;
  &lt;h2 class="text-3xl font-bold mb-4"&gt;&lt;/h2&gt;
  &lt;p class="text-xl text-gray-600"&gt;
- We exist to unlock Kubernetes native application development. We remove the state bottlenecks that hold clusters back, including etcd bound limits, so teams can ship new services as CRDs and focus on product, not plumbing.
- We are not here to sell another infrastructure tool. We are here to champion a simpler model for cloud native architecture: declare intent through the Kubernetes API, let the platform handle state and scale, and keep your engineering effort where it belongs, on delivering value.
+ We exist to unlock Kubernetes-native application development. HariKube helps teams scale supported workloads beyond etcd, build cloud-native application platforms, and coordinate event-driven AI agents around shared resource state.
+ Our fourth application pattern connects shared state with asynchronous event streams through &lt;a href="https://harikube.info/features/event-streaming/"&gt;Kafka integration&lt;/a&gt;. We distinguish that work from stable capabilities so teams can evaluate the right starting point.
  &lt;br /&gt;
- &lt;b&gt;HariKube is our gift to the community&lt;/b&gt;: it is the engine that makes this practical. It strips away legacy state management constraints with a database agnostic data layer, so you can stop managing infrastructure and start orchestrating innovation.
- &lt;/p&gt;</description></item><item><title>Advanced Tools Custom Resources</title><link>/docs/details/advanced-tools-custom-resources/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/advanced-tools-custom-resources/</guid><description>&lt;h3 id="admission-webhook"&gt;Admission webhook&lt;/h3&gt;
+ &lt;b&gt;HariKube is our gift to the community&lt;/b&gt;: a database-agnostic data layer that lets teams retain familiar Kubernetes APIs while choosing where application resources live. Explore the &lt;a href="https://harikube.info/docs/overview/"&gt;architecture and limitations&lt;/a&gt; and the &lt;a href="https://harikube.info/topics/"&gt;three technical learning paths&lt;/a&gt; to understand the tradeoffs.
+ &lt;/p&gt;</description></item><item><title>Advanced Tools Custom Resources</title><link>https://harikube.info/docs/details/advanced-tools-custom-resources/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/advanced-tools-custom-resources/</guid><description>&lt;h3 id="admission-webhook"&gt;Admission webhook&lt;/h3&gt;
 &lt;p&gt;Kubernetes API has a declarative validation and mutation webhook system.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;If you only need a declarative policy to simply validate resources the &lt;code&gt;ValidatingAdmissionPolicy&lt;/code&gt; is a more effective choice. For complete and detailed information, please refer to the following the link: &lt;a href="https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy"&gt;Validating Admission Policy&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;If you only need a declarative policy to ensure a label on each resources the &lt;code&gt;MutatingAdmissionPolicy&lt;/code&gt; is a simpler and more effective choice. We&amp;rsquo;ve provided a simple example on the &lt;a href="/docs/custom-resource/"&gt;Custom Resource &amp;ndash;&amp;gt;&lt;/a&gt; page, but for complete and detailed information, please refer to the following the link: &lt;a href="https://kubernetes.io/docs/reference/access-authn-authz/mutating-admission-policy"&gt;Mutating Admission Policy&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;If you only need a declarative policy to ensure a label on each resources the &lt;code&gt;MutatingAdmissionPolicy&lt;/code&gt; is a simpler and more effective choice. We&amp;rsquo;ve provided a simple example on the &lt;a href="https://harikube.info/docs/custom-resource/"&gt;Custom Resource &amp;ndash;&amp;gt;&lt;/a&gt; page, but for complete and detailed information, please refer to the following the link: &lt;a href="https://kubernetes.io/docs/reference/access-authn-authz/mutating-admission-policy"&gt;Mutating Admission Policy&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id="list-in-chunks"&gt;List in chunks&lt;/h3&gt;
-&lt;p&gt;Kubernetes API has a built in solution to fetch items in chunks.&lt;/p&gt;</description></item><item><title>Automation</title><link>/docs/automation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/automation/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;Kubernetes API has a built in solution to fetch items in chunks.&lt;/p&gt;</description></item><item><title>Automation</title><link>https://harikube.info/docs/automation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/automation/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "Automation",
- "description": "Configuring a dynamic database topology under Kubernetes is boring and painful. HariKube makes it easy by automating Kubernetes configuration. This documentation provides step-by-step guidance to help you leverage HariKube for seamless, scalable, and reliable database operations in your Kubernetes environment.",
+ "description": "Configure HariKube database topology with its Kubernetes operator. Follow the setup steps and custom resource examples for automated database routing.",
  "url": "https://harikube.info\/docs\/automation\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -556,17 +588,9 @@
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/custom-resource/"&gt;&amp;lt;-- Custom Resource&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-configure-kubernetes-with-harikube"&gt;🔧 Configure Kubernetes with HariKube&lt;/a&gt;&lt;/li&gt;
@@ -574,19 +598,17 @@
  &lt;li&gt;&lt;a href="#-create-your-first-routing-configuration"&gt;🗂️ Create your first routing configuration&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/monitoring/"&gt;Monitoring --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;blockquote&gt;
-&lt;p&gt;There are multiple ways to update topology config on the go. You can store configurations in a file and update it&amp;rsquo;s content, or you can use a webserver as a source of the configurations. An other option is using Kubernetes secret as a source of truth. This documentation is focusing on using HariKube operator to merge multiple configuration sources into the final tree of topology configs.&lt;/p&gt;</description></item><item><title>Building OCI Container Images</title><link>/docs/details/building-oci-container-images/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/building-oci-container-images/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;There are multiple ways to update topology config on the go. You can store configurations in a file and update it&amp;rsquo;s content, or you can use a webserver as a source of the configurations. An other option is using Kubernetes secret as a source of truth. This documentation is focusing on using HariKube operator to merge multiple configuration sources into the final tree of topology configs.&lt;/p&gt;</description></item><item><title>Building OCI Container Images</title><link>https://harikube.info/docs/details/building-oci-container-images/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/building-oci-container-images/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('37131ff54da3403e2bcdd7c5d4689c7c')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('37131ff54da3403e2bcdd7c5d4689c7c')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-37131ff54da3403e2bcdd7c5d4689c7c" style="display: none;"&gt;export KUBE_FASTBUILD=true # false for cross compiling
 export KUBE_GIT_TREE_STATE=clean
 export KUBE_GIT_VERSION=v1.36.2
@@ -623,13 +645,13 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 
-&lt;p&gt;Find the baked images at the local registry:&lt;/p&gt;</description></item><item><title>Building Stand-alone Binaries</title><link>/docs/details/building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;Find the baked images at the local registry:&lt;/p&gt;</description></item><item><title>Building Stand-alone Binaries</title><link>https://harikube.info/docs/details/building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('10cc03983e00f676e3e064d5603a0c61')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('10cc03983e00f676e3e064d5603a0c61')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-10cc03983e00f676e3e064d5603a0c61" style="display: none;"&gt;export KUBE_FASTBUILD=true # false for cross compiling
 export KUBE_GIT_TREE_STATE=clean
 export KUBE_GIT_VERSION=v1.36.2
@@ -666,24 +688,13 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 
-&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/local/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Business Benefits</title><link>/details/business_values/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/details/business_values/</guid><description>&lt;h3 id="the-pain-point-infrastructure-costs-sabotaging-business-growth"&gt;The Pain Point: Infrastructure Costs Sabotaging Business Growth&lt;/h3&gt;
-&lt;p&gt;As companies scale their digital services and deploy advanced features, cloud bills skyrocket while feature velocity grinds to a halt. Engineering teams become bogged down by complex system administration instead of delivering customer value. Unpredictable compute expenses, bloated infrastructure overhead, and slow product rollouts directly threaten bottom-line profitability and market competitiveness.&lt;/p&gt;
-
-
-
-
-&lt;section class="section"&gt;
- &lt;div class="container"&gt;
- &lt;div class="text-center max-w-3xl mx-auto mb-16"&gt;
- &lt;h2 class="text-3xl md:text-4xl font-bold mb-6"&gt;The HariKube Solution: Maximum Value, Faster Time-to-Market 🚀&lt;/h2&gt;
- 
- &lt;p class="text-xl text-gray-600"&gt;HariKube transforms software infrastructure from a cost center into a competitive advantage. By streamlining operations and maximizing resource efficiency, HariKube enables businesses to scale their operations dramatically while slashing operational overhead, accelerating innovation, and keeping infrastructure budgets predictable.&lt;/p&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-bbolt/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-bbolt/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/local/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-bbolt/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-bbolt/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('2d2a10b6ce2d658743cf7d0478d18d91')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('2d2a10b6ce2d658743cf7d0478d18d91')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-2d2a10b6ce2d658743cf7d0478d18d91" style="display: none;"&gt;# TYPE kine_mapper_bbolt_free_alloc gauge
 kine_mapper_bbolt_free_alloc{db=&amp;#34;bolt://db/gen_to_orig.db&amp;#34;} 8192
 kine_mapper_bbolt_free_alloc{db=&amp;#34;bolt://db/lease.db&amp;#34;} 8192
@@ -940,13 +951,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-etcd/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-etcd/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-etcd/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-etcd/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('266b09c30e67eec106157f9108f89497')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('266b09c30e67eec106157f9108f89497')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-266b09c30e67eec106157f9108f89497" style="display: none;"&gt;# HELP grpc_client_handled_total Total number of RPCs completed by the client, regardless of success or failure.
 # TYPE grpc_client_handled_total counter
 grpc_client_handled_total{db=&amp;#34;http://127.0.0.1:2479&amp;#34;,grpc_code=&amp;#34;OK&amp;#34;,grpc_method=&amp;#34;Range&amp;#34;,grpc_service=&amp;#34;etcdserverpb.KV&amp;#34;,grpc_type=&amp;#34;unary&amp;#34;} 1
@@ -1041,13 +1052,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-golang/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-golang/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-golang/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-golang/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('3e4275ca8dc76f69a98afd5bc199dbe3')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('3e4275ca8dc76f69a98afd5bc199dbe3')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-3e4275ca8dc76f69a98afd5bc199dbe3" style="display: none;"&gt;# HELP go_gc_duration_seconds A summary of the wall-time pause (stop-the-world) duration in garbage collection cycles.
 # TYPE go_gc_duration_seconds summary
 go_gc_duration_seconds{quantile=&amp;#34;0&amp;#34;} 1.5808e-05
@@ -1418,13 +1429,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-grpc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-grpc/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-grpc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-grpc/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('f53227bbfd5fa6c2b48b397603989b7f')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('f53227bbfd5fa6c2b48b397603989b7f')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-f53227bbfd5fa6c2b48b397603989b7f" style="display: none;"&gt;# HELP grpc_server_handled_total Total number of RPCs completed on the server, regardless of success or failure.
 # TYPE grpc_server_handled_total counter
 grpc_server_handled_total{grpc_code=&amp;#34;Aborted&amp;#34;,grpc_method=&amp;#34;Alarm&amp;#34;,grpc_service=&amp;#34;etcdserverpb.Maintenance&amp;#34;,grpc_type=&amp;#34;unary&amp;#34;} 0
@@ -4330,13 +4341,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-mapper/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-mapper/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('8115a2f9a8fe03a6f8a260aaf5e9918a')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('8115a2f9a8fe03a6f8a260aaf5e9918a')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-8115a2f9a8fe03a6f8a260aaf5e9918a" style="display: none;"&gt;# HELP kine_mapper_cache_hits_total Total number of cache hits
 # TYPE kine_mapper_cache_hits_total counter
 kine_mapper_cache_hits_total{cache_name=&amp;#34;local-mapper-cache&amp;#34;} 2876
@@ -4374,13 +4385,13 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>/docs/details/exposed-metrics-sql/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/exposed-metrics-sql/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Commonly Exposed Metrics</title><link>https://harikube.info/docs/details/exposed-metrics-sql/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/exposed-metrics-sql/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('56d0829050ab928c6ea8d9ca5abbb859')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('56d0829050ab928c6ea8d9ca5abbb859')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-56d0829050ab928c6ea8d9ca5abbb859" style="display: none;"&gt;# HELP go_sql_idle_connections The number of idle connections.
 # TYPE go_sql_idle_connections gauge
 go_sql_idle_connections{db_name=&amp;#34;kine&amp;#34;} 2
@@ -4739,7 +4750,7 @@ function copyContentToClipboard(id) {
 &lt;/script&gt;
 
 &lt;blockquote&gt;
-&lt;p&gt;📘 These metrics are supported across all HariKube-compatible SQL backends (MySQL, PostgreSQL, SQLite).&lt;/p&gt;</description></item><item><title>Compact Related Settings</title><link>/docs/details/compact-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/compact-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;📘 These metrics are supported across all HariKube-compatible SQL backends (MySQL, PostgreSQL, SQLite).&lt;/p&gt;</description></item><item><title>Compact Related Settings</title><link>https://harikube.info/docs/details/compact-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/compact-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -4747,7 +4758,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('8e0640deaa4f97c3865c23b03734071c')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('8e0640deaa4f97c3865c23b03734071c')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-8e0640deaa4f97c3865c23b03734071c" style="display: none;"&gt;backends:
 - name: kube-system
  endpoint: mysql://root:passwd@tcp(172.17.0.1:3306)/kube_system
@@ -4797,7 +4808,7 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Configuration Options</title><link>/docs/details/middleware-flags/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/middleware-flags/</guid><description>&lt;ul&gt;
+&lt;/script&gt;</description></item><item><title>Configuration Options</title><link>https://harikube.info/docs/details/middleware-flags/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/middleware-flags/</guid><description>&lt;ul&gt;
 &lt;li&gt;&lt;code&gt;--listen-address&lt;/code&gt;: Listen address of service. Default: &lt;code&gt;unix://kine.sock&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;--endpoint&lt;/code&gt;: Defines the default fallback database used to store any data not explicitly routed by the topology configuration&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;--ca-file&lt;/code&gt;: Path to the Certificate Authority (CA) file used to establish trust for the default database connection&lt;/li&gt;
@@ -4826,7 +4837,7 @@ function copyContentToClipboard(id) {
 &lt;li&gt;&lt;code&gt;--poll-batch-size&lt;/code&gt;: Number of revisions to poll in a single batch. Default is 500&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;--debug&lt;/code&gt;: Enable debug logging&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Environment variables:&lt;/p&gt;</description></item><item><title>Configuring BBolt Metadata Store</title><link>/docs/details/bbolt-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/bbolt-mapper/</guid><description>&lt;p&gt;The BBolt Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. Under the hood it leverages BBolt’s memory‑mapped, ACID‑compliant key/value store, while keeping an in‑memory cache of the latest revision data and batching writes to the BBolt’s file asynchronously. This means the mapper always reflects the current logical state in your application, even if the on‑disk BBolt’s file may briefly lag behind during high‑throughput writes.&lt;/p&gt;</description></item><item><title>Configuring SQLite Metadata Store</title><link>/docs/details/sqlite-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/sqlite-mapper/</guid><description>&lt;p&gt;The SQLite Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. The SQLite Mapper maintains an in-memory cache of the latest revision data and writes to the SQLite database asynchronously. This means the mapper is always aware of the current logical state, but the on-disk database may temporarily lag behind.&lt;/p&gt;
+&lt;p&gt;Environment variables:&lt;/p&gt;</description></item><item><title>Configuring BBolt Metadata Store</title><link>https://harikube.info/docs/details/bbolt-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/bbolt-mapper/</guid><description>&lt;p&gt;The BBolt Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. Under the hood it leverages BBolt’s memory‑mapped, ACID‑compliant key/value store, while keeping an in‑memory cache of the latest revision data and batching writes to the BBolt’s file asynchronously. This means the mapper always reflects the current logical state in your application, even if the on‑disk BBolt’s file may briefly lag behind during high‑throughput writes.&lt;/p&gt;</description></item><item><title>Configuring SQLite Metadata Store</title><link>https://harikube.info/docs/details/sqlite-mapper/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/sqlite-mapper/</guid><description>&lt;p&gt;The SQLite Mapper provides a lightweight, embedded solution for storing revision metadata with minimal setup and no external dependencies. The SQLite Mapper maintains an in-memory cache of the latest revision data and writes to the SQLite database asynchronously. This means the mapper is always aware of the current logical state, but the on-disk database may temporarily lag behind.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;REVISION_MAPPER=sqlite&lt;/code&gt;: Type of metdata store&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;REVISION_MAPPER_SQLITE_O2G_PATHS&lt;/code&gt;: Comma separated list of paths to the original-to-generated revision database directories. Default &lt;code&gt;./db&lt;/code&gt;&lt;/li&gt;
@@ -4837,7 +4848,7 @@ function copyContentToClipboard(id) {
 &lt;li&gt;&lt;code&gt;REVISION_MAPPER_SQLITE_MAX_CONNECTIONS&lt;/code&gt;: Number of max connections to the database. Default &lt;code&gt;1&lt;/code&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Changing of database directories doesn&amp;rsquo;t supported at the moment.&lt;/p&gt;</description></item><item><title>Connection Pool Configuration Per Routing</title><link>/docs/details/connection-pool-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/connection-pool-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;Changing of database directories doesn&amp;rsquo;t supported at the moment.&lt;/p&gt;</description></item><item><title>Connection Pool Configuration Per Routing</title><link>https://harikube.info/docs/details/connection-pool-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/connection-pool-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -4845,7 +4856,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('170c87c36ecd3dd87ad4d6b377c11f3a')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('170c87c36ecd3dd87ad4d6b377c11f3a')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-170c87c36ecd3dd87ad4d6b377c11f3a" style="display: none;"&gt;backends:
 - name: kube-system
  endpoint: mysql://root:passwd@tcp(172.17.0.1:3306)/kube_system
@@ -4895,7 +4906,7 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Contact Us</title><link>/contact-us/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/contact-us/</guid><description>&lt;style type="text/css"&gt;
+&lt;/script&gt;</description></item><item><title>Contact Us</title><link>https://harikube.info/contact-us/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/contact-us/</guid><description>&lt;style type="text/css"&gt;
  .shortcode-container {
  display: flex;
  gap: 2rem; 
@@ -4920,7 +4931,7 @@ function copyContentToClipboard(id) {
  &lt;div&gt;
  &lt;h2 id="-unlock-scalable-compliant-kubernetes-infrastructure"&gt;🔓 Unlock Scalable, Compliant Kubernetes Infrastructure&lt;/h2&gt;
 &lt;p&gt;HariKube helps organizations extend Kubernetes with intelligent data routing, resource-aware database placement, and high-performance scaling. Whether you’re exploring proof-of-concept, evaluating for production, or seeking integration support, we’re here to help.
-Let us better understand your needs and provide tailored guidance. Submit the contact form for a free consultation.&lt;/p&gt;</description></item><item><title>Create Your First Custom Resource</title><link>/docs/custom-resource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/custom-resource/</guid><description>&lt;script type="application/ld+json"&gt;
+Let us better understand your needs and provide tailored guidance. Submit the contact form for a free consultation.&lt;/p&gt;</description></item><item><title>Create Your First Custom Resource</title><link>https://harikube.info/docs/custom-resource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/custom-resource/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -4942,27 +4953,17 @@ Let us better understand your needs and provide tailored guidance. Submit the co
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/installation/"&gt;&amp;lt;-- Installation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-create-your-first-custom-resource-definition"&gt;📦 Create Your First Custom Resource Definition&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-create-your-first-custom-resources"&gt;👕 Create Your First Custom Resources&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/automation/"&gt;Automation --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-create-your-first-custom-resource-definition"&gt;📦 Create Your First Custom Resource Definition&lt;/h2&gt;
 
@@ -4979,7 +4980,7 @@ Let us better understand your needs and provide tailored guidance. Submit the co
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('c49195a1884c54b41535a9293c31c3d4')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('c49195a1884c54b41535a9293c31c3d4')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-c49195a1884c54b41535a9293c31c3d4" style="display: none;"&gt;kubectl apply -f https://raw.githubusercontent.com/kubernetes/website/main/content/en/examples/customresourcedefinition/shirt-resource-definition.yaml
 &lt;/textarea&gt;
  &lt;/div&gt;
@@ -5005,20 +5006,20 @@ function copyContentToClipboard(id) {
 &lt;/script&gt;
 
 &lt;p&gt;By default, the Kubernetes Controller Manager caches every resource to support background operations, which might you don&amp;rsquo;t need for custom resources.
-To reduce memory usage and improve performance in high-volume environments, you can label specific resources with &lt;code&gt;skip-controller-manager-metadata-caching&lt;/code&gt; to exclude them from being cached.&lt;/p&gt;</description></item><item><title>Developer Simplicity</title><link>/docs/details/developer-simplicity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/developer-simplicity/</guid><description>&lt;ul&gt;
+To reduce memory usage and improve performance in high-volume environments, you can label specific resources with &lt;code&gt;skip-controller-manager-metadata-caching&lt;/code&gt; to exclude them from being cached.&lt;/p&gt;</description></item><item><title>Developer Simplicity</title><link>https://harikube.info/docs/details/developer-simplicity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/developer-simplicity/</guid><description>&lt;ul&gt;
 &lt;li&gt;Developers focus only on data structure and business logic&lt;/li&gt;
 &lt;li&gt;It streamlines development by requiring no external libraries, resulting in a leaner, more secure codebase and reduced maintenance overhead&lt;/li&gt;
 &lt;li&gt;No requirement to run in a development environment; works seamlessly and transparently in production-grade Kubernetes clusters&lt;/li&gt;
 &lt;li&gt;Streamlines the development workflow by offering a true cloud-native experience&lt;/li&gt;
 &lt;li&gt;Reducing infrastructure overhead and enabling faster iteration&lt;/li&gt;
 &lt;li&gt;Leverages native Kubernetes capabilities such as RBAC, built-in eventing and messaging mechanisms, security policies, and admission webhooks to provide seamless integration with enterprise-grade infrastructure&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Docker Building Stand-alone Binaries</title><link>/docs/details/docker-building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/docker-building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/ul&gt;</description></item><item><title>Docker Building Stand-alone Binaries</title><link>https://harikube.info/docs/details/docker-building-standalone-binaries/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/docker-building-standalone-binaries/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('e80a3cf7b3b8d0fd2c24c89f8bfe4a23')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('e80a3cf7b3b8d0fd2c24c89f8bfe4a23')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-e80a3cf7b3b8d0fd2c24c89f8bfe4a23" style="display: none;"&gt;export KUBE_FASTBUILD=true # false for cross compiling
 export KUBE_GIT_TREE_STATE=clean
 export KUBE_GIT_VERSION=v1.36.2
@@ -5055,7 +5056,7 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 
-&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/dockerized/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Editions</title><link>/editions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/editions/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;Find the compiled binaries in &lt;code&gt;_output/dockerized/bin/linux/amd64&lt;/code&gt; folder.&lt;/p&gt;</description></item><item><title>Editions</title><link>https://harikube.info/editions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/editions/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "WebSite",
@@ -5074,13 +5075,13 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 
-&lt;section class="bg-white"&gt;
+&lt;section class="hk-pricing"&gt;
  &lt;div class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 lg:px-6"&gt;
  
  &lt;div class="mx-auto max-w-screen-md text-center mb-8 lg:mb-12"&gt;
  &lt;h2 class="mb-4 text-4xl tracking-tight font-extrabold text-gray-900"&gt;Scaled solution for any use case&lt;/h2&gt;
  
- &lt;p class="mb-5 font-light text-gray-500 sm:text-xl"&gt;Because every company needs to innovate to win. And the Kubernetes platform is your base of innovation.&lt;/p&gt;</description></item><item><title>End User License Agreement</title><link>/eula/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/eula/</guid><description>&lt;script type="application/ld+json"&gt;
+ &lt;p class="mb-5 font-light text-gray-500 sm:text-xl"&gt;Because every company needs to innovate to win. And the Kubernetes platform is your base of innovation.&lt;/p&gt;</description></item><item><title>End User License Agreement</title><link>https://harikube.info/eula/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/eula/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "WebPage",
@@ -5095,8 +5096,8 @@ function copyContentToClipboard(id) {
 }
 &lt;/script&gt;
 &lt;h2 id="business-editions"&gt;Business Editions&lt;/h2&gt;
-&lt;p&gt;&lt;a href="/docs/8.5.4-a2-r0-eula-hk-ga-251128.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
-&lt;iframe id="business" src="/docs/8.5.4-a2-r0-eula-hk-ga-251128.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Everything except built-ins</title><link>/docs/details/mutation-admission-policy-controller-manager-skip-all/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/mutation-admission-policy-controller-manager-skip-all/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/docs/8.5.4-a2-r0-eula-hk-ga-251128.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;iframe id="business" src="https://harikube.info/docs/8.5.4-a2-r0-eula-hk-ga-251128.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Everything except built-ins</title><link>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-all/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-all/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -5104,7 +5105,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('e403970a7f1b0be4f0089ac8894100d7')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('e403970a7f1b0be4f0089ac8894100d7')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-e403970a7f1b0be4f0089ac8894100d7" style="display: none;"&gt;apiVersion: admissionregistration.k8s.io/v1beta1
 kind: MutatingAdmissionPolicy
 metadata:
@@ -5373,7 +5374,7 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Shirts</title><link>/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;/script&gt;</description></item><item><title>Ensure skip-controller-manager-metadata-caching Label on Shirts</title><link>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/mutation-admission-policy-controller-manager-skip-shirts/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -5381,7 +5382,7 @@ function copyContentToClipboard(id) {
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('aa9f234699037da53c48c5cdf2393f4c')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('aa9f234699037da53c48c5cdf2393f4c')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-aa9f234699037da53c48c5cdf2393f4c" style="display: none;"&gt;apiVersion: admissionregistration.k8s.io/v1beta1
 kind: MutatingAdmissionPolicy
 metadata:
@@ -5566,12 +5567,35 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Extensibility</title><link>/docs/details/extensibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/extensibility/</guid><description>&lt;ul&gt;
+&lt;/script&gt;</description></item><item><title>Event Streaming and Shared State</title><link>https://harikube.info/features/event-streaming/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/event-streaming/</guid><description>&lt;script type="application/ld+json"&gt;
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Event Streaming and Shared State",
+ "description": "Connect shared Kubernetes resource state with asynchronous event streams through HariKube\u0027s Kafka integration.",
+ "url": "https://harikube.info\/features\/event-streaming\/",
+ "dateModified": "2025-04-04",
+ "author": {
+ "@type": "Organization",
+ "name": "HariKube"
+ },
+ "publisher": {
+ "@type": "Organization",
+ "name": "HariKube",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "https://harikube.info/images/harikube-logo.png"
+ }
+ }
+}
+&lt;/script&gt;
+&lt;h2 id="experimental-integration"&gt;🧪 Experimental Integration&lt;/h2&gt;
+&lt;p&gt;HariKube&amp;rsquo;s Kafka integration is experimental. The &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;architecture article&lt;/a&gt; describes the proposed connector model and links to a development build. Do not assume that those connectors are included in every stable release or ready for production use. Verify availability and behavior for the version you evaluate.&lt;/p&gt;</description></item><item><title>Extensibility</title><link>https://harikube.info/docs/details/extensibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/extensibility/</guid><description>&lt;ul&gt;
 &lt;li&gt;Easily extend support for additional databases through modular plug-ins and configuration&lt;/li&gt;
 &lt;li&gt;Add new resource types without infrastructure changes&lt;/li&gt;
 &lt;li&gt;Supports both flat (e.g., one database per resource or namespace)
 and hierarchical database layouts (e.g., multiple databases for the same resource type)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>FAQ</title><link>/faq/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/faq/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;/ul&gt;</description></item><item><title>FAQ</title><link>https://harikube.info/faq/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/faq/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "FAQPage",
@@ -5579,73 +5603,91 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  
  {
  "@type": "Question",
- "name": "What is HariKube and how does it differ from standard Kubernetes?",
+ "name": "What problem does HariKube solve, and when should I use it?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "HariKube is a Kubernetes-native middleware platform that offloads custom resource and microservice data from ETCD to scalable databases like MySQL, PostgreSQL and TiDB. It enhances Kubernetes with better performance, data isolation, and horizontal scalability."
+ "text": "HariKube helps teams use the Kubernetes API to manage large custom resource datasets and application state without putting all of that data in a single etcd store. Its middleware routes selected resources to databases such as PostgreSQL or MySQL. It is useful for custom-resource-based services, multi-tenant platforms, and workloads that need separate storage or more capacity than a single backend provides. See the [overview](\/docs\/overview\/) for common use cases."
  }
  },
  
  {
  "@type": "Question",
- "name": "Do I need to change my application code to use HariKube?",
+ "name": "Does HariKube replace Kubernetes or etcd?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "No. HariKube operates transparently beneath the Kubernetes API. Your application continues to use standard Kubernetes CRDs and APIs without any code changes."
+ "text": "HariKube does not replace Kubernetes. It adds a middleware layer between the Kubernetes API server and the storage backends. You choose which resources go to which database through routing policies. Resources that do not match a policy go to the configured default backend, which can be etcd. You do not have to move every resource to an external SQL database."
  }
  },
  
  {
  "@type": "Question",
- "name": "Is HariKube suitable for production environments?",
+ "name": "Do I need to change my applications, CRDs, or operators?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Yes. HariKube is designed for production-grade Kubernetes clusters, providing scalability, reliability, and compliance-friendly data isolation out of the box."
+ "text": "Applications and operators continue to work through the Kubernetes API rather than connecting directly to the underlying databases. Changing where resources are stored does not itself require rewriting their CRDs or adding database access code to your application. However, the cluster needs HariKube-specific components and configuration, and you should test your operators and workloads against the supported Kubernetes version before migrating. See the [installation guide](\/docs\/installation\/) for requirements."
  }
  },
  
  {
  "@type": "Question",
- "name": "What kind of databases can HariKube work with?",
+ "name": "Can I install HariKube on my existing Kubernetes cluster?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "HariKube supports pluggable backends, including MySQL, PostgreSQL, TiDB. For more information please visit the full list of [databases](\/docs\/overview\/#-supported-databases) page."
+ "text": "The recommended Helm deployment creates a HariKube-backed virtual Kubernetes cluster inside your existing cluster, without replacing the host cluster\u0027s control plane. The Helm guide requires cert-manager. For a standalone deployment, the self-hosted and Rancher guides describe the required control-plane images and settings, including pointing the API server at the middleware. Direct integration therefore requires control over those components; it is not just an application installed into an otherwise unchanged control plane. Start with the [installation options](\/docs\/installation\/)."
  }
  },
  
  {
  "@type": "Question",
- "name": "Does HariKube support multi-tenancy?",
+ "name": "What happens to existing data when I enable or change routing?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Yes. It enables per-namespace and per-resource-type database isolation, making it ideal for secure, multi-tenant Kubernetes platforms."
+ "text": "HariKube does not automatically migrate existing resources when you add or change a routing policy. If a new rule sends requests to a different backend, previously stored records can become inaccessible through the API until they are migrated correctly. Plan and test the migration, and back up your data before changing routing. The documented runtime configuration update support is limited to appending rules at the bottom of the configuration. Read the [routing configuration guidance](\/docs\/installation\/) before making changes."
  }
  },
  
  {
  "@type": "Question",
- "name": "How is data routed to the correct database?",
+ "name": "Which databases are supported, and does support vary by edition?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "HariKube uses a middleware to handle workload-aware routing based on resource type, namespace, or key-level rules."
+ "text": "HariKube supports multiple storage backends, including PostgreSQL, MySQL, and SQLite, with additional options such as TiDB, CockroachDB, and YugabyteDB available in selected editions. Backend availability and the number of databases you can configure depend on your edition. Check the [database support overview](\/docs\/overview\/) for backend capabilities and the [edition comparison](\/editions\/) for what is included in each plan."
  }
  },
  
  {
  "@type": "Question",
- "name": "Can I use HariKube in a development environment?",
+ "name": "Can I isolate data by tenant, namespace, or resource type?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "While it’s possible, HariKube is optimized for production use. Developers can continue using stock Kubernetes in development, as HariKube integrates seamlessly at deployment time."
+ "text": "Yes. Routing policies can direct resources to separate databases by namespace, resource type, key prefix, or custom resource group and kind. Rules are evaluated from top to bottom, and the first match selects the backend. For tenant-per-namespace designs, this lets you separate tenant storage. Storage separation is one part of a multi-tenant design, not a replacement for access controls, network security, or compliance review. See the [routing examples](\/docs\/installation\/)."
  }
  },
  
  {
  "@type": "Question",
- "name": "Does HariKube support Kubernetes-native features like RBAC or admission webhooks?",
+ "name": "What Kubernetes compatibility requirements and limitations should I know about?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Yes. HariKube fully respects Kubernetes-native mechanisms such as RBAC, admission webhooks, events, and policies, maintaining full compatibility with your existing cluster setup."
+ "text": "HariKube retains the Kubernetes API as the application interface, but deployment requires specific Kubernetes components and settings. The self-hosted guide lists supported versions and requires JSON storage with the API server watch cache disabled; Kubernetes encryption-provider integration is not supported in that setup. Using a SQL backend also does not turn the Kubernetes API into a relational query interface: joins and multi-resource ACID transactions are not provided. Review the [self-hosted requirements](\/docs\/details\/install-kubeadm\/) and [documented limitations](\/docs\/overview\/) against your workload before adopting HariKube."
+ }
+ },
+ 
+ {
+ "@type": "Question",
+ "name": "How does HariKube affect performance, and how can I evaluate it?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "HariKube can reduce contention by distributing resource data across databases and applying supported label and field selectors at the storage layer. Results depend on your workload, backend capacity, topology, and network latency; adding databases is not a guarantee of a particular speedup. Use the [published performance examples](\/features\/performance\/) as a starting point, then test representative resource sizes, read\/write rates, list\/watch traffic, latency, and error rates in your own environment."
+ }
+ },
+ 
+ {
+ "@type": "Question",
+ "name": "What is included in the open-source edition, and when do I need a paid edition?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "The Open-Source Edition supports one database, PostgreSQL, MySQL, or SQLite backends, storage-side filtering, basic monitoring, and community support. Paid editions add capabilities such as multiple databases, automatic database configuration, and additional support options; backend availability and metadata shard limits vary by edition. Compare the current [editions](\/editions\/) to choose a starting point, or [contact us](\/contact-us\/) to discuss your deployment requirements."
  }
  },
  
@@ -5658,7 +5700,7 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  &lt;div class="mx-auto max-w-screen-md text-center mb-8 lg:mb-12"&gt;
  &lt;h2 class="mb-4 text-4xl tracking-tight font-extrabold text-gray-900"&gt;Common Questions&lt;/h2&gt;
  
- &lt;p class="mb-5 font-light text-gray-500 sm:text-xl"&gt;Find answers to frequently asked questions about our pricing plans and features.&lt;/p&gt;</description></item><item><title>Fine-Grained Data Isolation for Security and Compliance</title><link>/features/data-isolation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/data-isolation/</guid><description>&lt;script type="application/ld+json"&gt;
+ &lt;p class="mb-5 font-light text-gray-500 sm:text-xl"&gt;Learn where HariKube fits, how it works with your cluster, and what to consider before adopting it.&lt;/p&gt;</description></item><item><title>Fine-Grained Data Isolation for Security and Compliance</title><link>https://harikube.info/features/data-isolation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/data-isolation/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -5680,7 +5722,7 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
  }
 }
 &lt;/script&gt;
-&lt;p&gt;In today’s multi-tenant, cloud-native environments, maintaining strict data boundaries is not just a best practice-it’s a compliance requirement. However, traditional Kubernetes deployments store all data in a shared ETCD store, making it difficult to enforce clear separation between teams, services, or environments.&lt;/p&gt;</description></item><item><title>Flexible Kubernetes-Native Stack</title><link>/features/flexible-stack/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/flexible-stack/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;In today’s multi-tenant, cloud-native environments, maintaining strict data boundaries is not just a best practice-it’s a compliance requirement. However, traditional Kubernetes deployments store all data in a shared ETCD store, making it difficult to enforce clear separation between teams, services, or environments.&lt;/p&gt;</description></item><item><title>Flexible Kubernetes-Native Stack</title><link>https://harikube.info/features/flexible-stack/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/flexible-stack/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -5703,12 +5745,12 @@ and hierarchical database layouts (e.g., multiple databases for the same resourc
 }
 &lt;/script&gt;
 &lt;p&gt;Modern cloud-native platforms demand dynamic infrastructure, interoperable systems, and resilient data routing at scale. As Kubernetes environments grow in complexity, teams must evolve infrastructure independently from application logic-without disrupting developers or compromising control.
-HariKube meets this challenge with a flexible, composable architecture that integrates cleanly into existing Kubernetes workflows and adapts to real-world production needs.&lt;/p&gt;</description></item><item><title>Future Plans</title><link>/docs/future-plans/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/future-plans/</guid><description>&lt;script type="application/ld+json"&gt;
+HariKube meets this challenge with a flexible, composable architecture that integrates cleanly into existing Kubernetes workflows and adapts to real-world production needs.&lt;/p&gt;</description></item><item><title>Future Plans</title><link>https://harikube.info/docs/future-plans/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/future-plans/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "Future Plans",
- "description": "The current version of the software represents an MVP (Minimum Valuable Product), designed to validate the core concept and demonstrate the potential of the architecture in real-world scenarios. While it delivers the essential functionality and shows promising performance, there is still significant room for improvement across various areas-including automation, observability, performance, security, and advanced scaling features. This foundation provides a solid starting point for iterative enhancements based on user feedback and evolving use cases.",
+ "description": "Explore HariKube\u0027s planned improvements in automation, observability, performance, security, and scaling, alongside current development priorities.",
  "url": "https://harikube.info\/docs\/future-plans\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -5725,28 +5767,20 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/monitoring/"&gt;&amp;lt;-- Monitoring&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#experimental-work-kafka-event-streaming"&gt;Experimental Work: Kafka Event Streaming&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-planned-improvements-and-enhancements"&gt;🔧 Planned Improvements and Enhancements&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
 
-&lt;h2 id="-planned-improvements-and-enhancements"&gt;🔧 Planned Improvements and Enhancements&lt;/h2&gt;
-&lt;h4 id="1-database-management"&gt;1. Database Management&lt;/h4&gt;
-&lt;p&gt;Implement robust tooling to deploy, manage, and back up multi-vendor databases (e.g., PostgreSQL, MySQL) across clusters and cloud providers. This includes automated provisioning, policy-driven lifecycle management, and seamless integration with existing infrastructure.&lt;/p&gt;</description></item><item><title>Get Started</title><link>/get-started/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/get-started/</guid><description>&lt;style type="text/css"&gt;
+
+&lt;h2 id="experimental-work-kafka-event-streaming"&gt;Experimental Work: Kafka Event Streaming&lt;/h2&gt;
+&lt;p&gt;The Kafka connector design explores connecting shared resource state with asynchronous event streams. This is separate from the planned improvements below and should not be assumed available in every stable release. Read the &lt;a href="https://harikube.info/features/event-streaming/"&gt;streaming architecture, status, and evaluation guidance&lt;/a&gt; before depending on connector behavior.&lt;/p&gt;</description></item><item><title>Get Started</title><link>https://harikube.info/get-started/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/get-started/</guid><description>&lt;style type="text/css"&gt;
  .shortcode-container {
  display: flex;
  gap: 2rem; 
@@ -5771,14 +5805,14 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  &lt;div&gt;
  &lt;h2 id="-get-started-with-harikube"&gt;🧩 Get Started with HariKube&lt;/h2&gt;
 &lt;p&gt;Unlock Scalable, Compliant Kubernetes Infrastructure&lt;/p&gt;
-&lt;p&gt;HariKube helps organizations extend Kubernetes with intelligent data routing, resource-aware database placement, and high-performance scaling. To better understand your needs and provide tailored guidance, please complete the short form below. Whether you&amp;rsquo;re exploring proof-of-concept, evaluating for production, or seeking integration support, we&amp;rsquo;re here to help.&lt;/p&gt;</description></item><item><title>Help Us Improve by Enabling Telemetry</title><link>/docs/details/telemetry/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/telemetry/</guid><description>&lt;p&gt;To continuously improve our software and deliver the best possible experience, we kindly ask you to enable telemetry. When enabled, your application will periodically send anonymized usage data to our central telemetry collector. This data helps us understand how the software is used in real-world scenarios and allows us to detect bugs, optimize performance, and prioritize new features.&lt;/p&gt;
-&lt;p&gt;We &lt;strong&gt;do not collect any sensitive or personally identifiable information&lt;/strong&gt;. All collected data is strictly anonymized and used solely for diagnostic and analytical purposes. Examples include feature usage frequency, error events, and environment metadata like OS type or version.&lt;/p&gt;</description></item><item><title>Hierarchical Topology</title><link>/docs/details/hierarchical-topology/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/hierarchical-topology/</guid><description>&lt;p&gt;You can deploy multiple instances of the middleware, where each instance can be configured to delegate to another middleware as its backend. This enables the construction of a multi-layered, hierarchical topology, where data access requests can propagate through multiple layers of the middleware.&lt;/p&gt;
-&lt;p&gt;Initialize your primary middleware instance to act as the entry point for Kubernetes by launching it with the following configuration. This instance will serve as the top-level interface for Kubernetes API server requests, abstracting the underlying data storage layer while maintaining full compatibility with the etcd API.&lt;/p&gt;</description></item><item><title>High-Performance Data Management</title><link>/features/performance/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/performance/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;HariKube helps organizations extend Kubernetes with intelligent data routing, resource-aware database placement, and high-performance scaling. To better understand your needs and provide tailored guidance, please complete the short form below. Whether you&amp;rsquo;re exploring proof-of-concept, evaluating for production, or seeking integration support, we&amp;rsquo;re here to help.&lt;/p&gt;</description></item><item><title>Help Us Improve by Enabling Telemetry</title><link>https://harikube.info/docs/details/telemetry/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/telemetry/</guid><description>&lt;p&gt;To continuously improve our software and deliver the best possible experience, we kindly ask you to enable telemetry. When enabled, your application will periodically send anonymized usage data to our central telemetry collector. This data helps us understand how the software is used in real-world scenarios and allows us to detect bugs, optimize performance, and prioritize new features.&lt;/p&gt;
+&lt;p&gt;We &lt;strong&gt;do not collect any sensitive or personally identifiable information&lt;/strong&gt;. All collected data is strictly anonymized and used solely for diagnostic and analytical purposes. Examples include feature usage frequency, error events, and environment metadata like OS type or version.&lt;/p&gt;</description></item><item><title>Hierarchical Topology</title><link>https://harikube.info/docs/details/hierarchical-topology/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/hierarchical-topology/</guid><description>&lt;p&gt;You can deploy multiple instances of the middleware, where each instance can be configured to delegate to another middleware as its backend. This enables the construction of a multi-layered, hierarchical topology, where data access requests can propagate through multiple layers of the middleware.&lt;/p&gt;
+&lt;p&gt;Initialize your primary middleware instance to act as the entry point for Kubernetes by launching it with the following configuration. This instance will serve as the top-level interface for Kubernetes API server requests, abstracting the underlying data storage layer while maintaining full compatibility with the etcd API.&lt;/p&gt;</description></item><item><title>High-Performance Data Management</title><link>https://harikube.info/features/performance/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/performance/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "High-Performance Data Management",
- "description": "HariKube delivers exceptional performance through data distribution and optimized database routing. By offloading resource-intensive workloads from ETCD, it ensures consistent responsiveness and operational efficiency at scale.",
+ "description": "Explore HariKube performance benchmarks and database routing, and see how distributing Kubernetes storage workloads changes throughput and latency.",
  "url": "https://harikube.info\/features\/performance\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -5795,13 +5829,8 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  }
 }
 &lt;/script&gt;
-&lt;p&gt;Kubernetes has become the de facto standard for orchestrating containerized applications due to its flexibility, extensibility, and ability to automate deployment, scaling, and operations. It enables teams to adopt microservices architectures, build scalable cloud-native platforms, and maintain service reliability even under dynamic workloads.&lt;/p&gt;</description></item><item><title>Is Infrastructure Code Slowing and Fragmenting Your Development?</title><link>/details/arhitecture/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/details/arhitecture/</guid><description>&lt;p&gt;We know this sounds ambitious, so let&amp;rsquo;s architecture talks for itself.&lt;/p&gt;
-&lt;div style="text-align: center"&gt;
- &lt;a href="/images/harikube-architecture-overview.png" target="_blank"&gt;&lt;img src="/images/harikube-architecture-overview.png" alt="Harikube Architecture Overview" /&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;h3 id="the-pain-point-microservice-sprawl--state-fragmentation"&gt;The Pain Point: Microservice Sprawl &amp;amp; State Fragmentation&lt;/h3&gt;
-&lt;p&gt;Traditional microservice architectures force applications to manage distributed state, complex network calls, and heavy infrastructure boilerplate (Custom Resources, persistent volumes, connection pools). Adding AI workloads makes this worse - models require low-latency, petabyte-scale state access that microservices split across fragile, high-overhead networks. Developers waste time wrestling with distributed system complexity rather than building core business logic and intelligent features.&lt;/p&gt;</description></item><item><title>Join Our Team</title><link>/careers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/careers/</guid><description>&lt;p&gt;At inspirNation, we believe in empowering our team members to do their best work. We foster an environment of innovation, collaboration, and continuous learning. Our culture is built on trust, transparency, and a shared commitment to excellence.&lt;/p&gt;
-&lt;p&gt;We&amp;rsquo;re looking for passionate individuals who want to make a difference and grow with us. If you&amp;rsquo;re excited about building the future of PaaS and working with cutting-edge technology, we&amp;rsquo;d love to hear from you.&lt;/p&gt;</description></item><item><title>Kubernetes Assessments</title><link>/kubernetes-assessments/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/kubernetes-assessments/</guid><description>&lt;style type="text/css"&gt;
+&lt;p&gt;Kubernetes has become the de facto standard for orchestrating containerized applications due to its flexibility, extensibility, and ability to automate deployment, scaling, and operations. It enables teams to adopt microservices architectures, build scalable cloud-native platforms, and maintain service reliability even under dynamic workloads.&lt;/p&gt;</description></item><item><title>Join Our Team</title><link>https://harikube.info/careers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/careers/</guid><description>&lt;p&gt;At inspirNation, we believe in empowering our team members to do their best work. We foster an environment of innovation, collaboration, and continuous learning. Our culture is built on trust, transparency, and a shared commitment to excellence.&lt;/p&gt;
+&lt;p&gt;We&amp;rsquo;re looking for passionate individuals who want to make a difference and grow with us. If you&amp;rsquo;re excited about building the future of PaaS and working with cutting-edge technology, we&amp;rsquo;d love to hear from you.&lt;/p&gt;</description></item><item><title>Kubernetes Assessments</title><link>https://harikube.info/kubernetes-assessments/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/kubernetes-assessments/</guid><description>&lt;style type="text/css"&gt;
  .shortcode-container {
  display: flex;
  gap: 2rem; 
@@ -5824,8 +5853,9 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  
  
  &lt;div&gt;
- &lt;h2 id="see-how-your-kubernetes-platform-is-performing"&gt;See how your Kubernetes platform is performing&lt;/h2&gt;
-&lt;p&gt;Your Kubernetes environment is only as strong as its ability to scale, recover, and keep workloads stable under real-world demand. This quick assessment gives you a clear snapshot of current platform health, performance bottlenecks, and readiness for growth.&lt;/p&gt;</description></item><item><title>Kubernetes Helm Install</title><link>/docs/details/install-helm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/install-helm/</guid><description>&lt;p&gt;The recommended, most effective, and simple architectural approach for deploying services within a HariKube environment is by leveraging virtual clusters. This strategy uses tools like &lt;a href="https://www.vcluster.com"&gt;vCluster&lt;/a&gt; to create lightweight, isolated Kubernetes environments that operate inside a larger, physical host cluster.&lt;/p&gt;
+ &lt;p&gt;Before starting, explore our &lt;a href="https://harikube.info/topics/kubernetes-scaling/"&gt;Kubernetes scaling guide&lt;/a&gt; for benchmark methodology, common bottlenecks, and deployment documentation.&lt;/p&gt;
+&lt;h2 id="see-how-your-kubernetes-platform-is-performing"&gt;See how your Kubernetes platform is performing&lt;/h2&gt;
+&lt;p&gt;Your Kubernetes environment is only as strong as its ability to scale, recover, and keep workloads stable under real-world demand. This quick assessment gives you a clear snapshot of current platform health, performance bottlenecks, and readiness for growth.&lt;/p&gt;</description></item><item><title>Kubernetes Helm Install</title><link>https://harikube.info/docs/details/install-helm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/install-helm/</guid><description>&lt;p&gt;The recommended, most effective, and simple architectural approach for deploying services within a HariKube environment is by leveraging virtual clusters. This strategy uses tools like &lt;a href="https://www.vcluster.com"&gt;vCluster&lt;/a&gt; to create lightweight, isolated Kubernetes environments that operate inside a larger, physical host cluster.&lt;/p&gt;
 &lt;p&gt;This model provides clear separation between services and the underlying infrastructure orchestration, delivering significant operational and security benefits.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Works Seamlessly on Cloud and Bare-metal&lt;/li&gt;
@@ -5834,7 +5864,7 @@ HariKube meets this challenge with a flexible, composable architecture that inte
 &lt;li&gt;Independent Scaling and Configuration&lt;/li&gt;
 &lt;li&gt;Fine-Grained Resource Synchronization between host and virtual clusters&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Start by bringing your favorite Kubernetes deployment.&lt;/p&gt;</description></item><item><title>Kubernetes Self Hosted Install</title><link>/docs/details/install-kubeadm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/install-kubeadm/</guid><description>&lt;p&gt;Kubernetes is compatible with &lt;code&gt;HariKube&lt;/code&gt; by default. However, due to architectural constraints in ETCD-its underlying storage system-it is not optimized for handling very large datasets. To enable support for high-volume data workloads, modifications to specific Kubernetes components (such as the API server) are required and shipped.&lt;/p&gt;
+&lt;p&gt;Start by bringing your favorite Kubernetes deployment.&lt;/p&gt;</description></item><item><title>Kubernetes Self Hosted Install</title><link>https://harikube.info/docs/details/install-kubeadm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/install-kubeadm/</guid><description>&lt;p&gt;Kubernetes is compatible with &lt;code&gt;HariKube&lt;/code&gt; by default. However, due to architectural constraints in ETCD-its underlying storage system-it is not optimized for handling very large datasets. To enable support for high-volume data workloads, modifications to specific Kubernetes components (such as the API server) are required and shipped.&lt;/p&gt;
 &lt;h2 id="-setup-and-start-kubernetes"&gt;🚀 Setup and start Kubernetes&lt;/h2&gt;
 &lt;h3 id="kubernetes-configuration"&gt;Kubernetes Configuration&lt;/h3&gt;
 &lt;p&gt;HariKube requires specific Kubernetes configuration to enable custom resource routing and external data store integration.&lt;/p&gt;
@@ -5910,7 +5940,7 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;Supported versions are:&lt;/p&gt;</description></item><item><title>Legal Information</title><link>/legal/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/legal/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;Supported versions are:&lt;/p&gt;</description></item><item><title>Legal Information</title><link>https://harikube.info/legal/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/legal/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "WebPage",
@@ -5966,7 +5996,7 @@ HariKube meets this challenge with a flexible, composable architecture that inte
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;All commercial, legal, and contractual relationships are conducted through the legal entity listed above.&lt;/p&gt;</description></item><item><title>License</title><link>/license/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/license/</guid><description>&lt;h2 id="attribution-40-international"&gt;Attribution 4.0 International&lt;/h2&gt;
+&lt;p&gt;All commercial, legal, and contractual relationships are conducted through the legal entity listed above.&lt;/p&gt;</description></item><item><title>License</title><link>https://harikube.info/license/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/license/</guid><description>&lt;h2 id="attribution-40-international"&gt;Attribution 4.0 International&lt;/h2&gt;
 &lt;p&gt;=======================================================================&lt;/p&gt;
 &lt;p&gt;Creative Commons Corporation (&amp;ldquo;Creative Commons&amp;rdquo;) is not a law firm and
 does not provide legal services or legal advice. Distribution of
@@ -5976,7 +6006,7 @@ information available on an &amp;ldquo;as-is&amp;rdquo; basis. Creative Commons 
 warranties regarding its licenses, any material licensed under their
 terms and conditions, or any related information. Creative Commons
 disclaims all liability for damages resulting from their use to the
-fullest extent possible.&lt;/p&gt;</description></item><item><title>Monitoring &amp; Health Checks</title><link>/docs/monitoring/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/monitoring/</guid><description>&lt;script type="application/ld+json"&gt;
+fullest extent possible.&lt;/p&gt;</description></item><item><title>Monitoring &amp; Health Checks</title><link>https://harikube.info/docs/monitoring/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/monitoring/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -5998,17 +6028,9 @@ fullest extent possible.&lt;/p&gt;</description></item><item><title>Monitoring &
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/automation/"&gt;&amp;lt;-- Automation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-metrics-exposure"&gt;📡 Metrics Exposure&lt;/a&gt;&lt;/li&gt;
@@ -6019,21 +6041,19 @@ fullest extent possible.&lt;/p&gt;</description></item><item><title>Monitoring &
  &lt;li&gt;&lt;a href="#-liveness-and-readiness-probes"&gt;🩺 Liveness and Readiness Probes&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/future-plans/"&gt;Future Plans --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-metrics-exposure"&gt;📡 Metrics Exposure&lt;/h2&gt;
-&lt;p&gt;HariKube exposes operational insights and health indicators through its middleware, enabling platform teams to track performance, detect issues early, and integrate seamlessly with existing monitoring stacks.&lt;/p&gt;</description></item><item><title>No vendor locking</title><link>/docs/details/no-vendor-locking/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/no-vendor-locking/</guid><description>&lt;ul&gt;
+&lt;p&gt;HariKube exposes operational insights and health indicators through its middleware, enabling platform teams to track performance, detect issues early, and integrate seamlessly with existing monitoring stacks.&lt;/p&gt;</description></item><item><title>No vendor locking</title><link>https://harikube.info/docs/details/no-vendor-locking/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/no-vendor-locking/</guid><description>&lt;ul&gt;
 &lt;li&gt;It offers a clear, open infrastructure that provides full visibility into your deployment processes, eliminating &amp;ldquo;black box&amp;rdquo; complexities&lt;/li&gt;
 &lt;li&gt;Designed for maximum flexibility, it ensures you retain complete control over your stack and can migrate between providers without being tied to a specific vendor&amp;rsquo;s ecosystem&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Overview</title><link>/docs/overview/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/overview/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;/ul&gt;</description></item><item><title>Overview</title><link>https://harikube.info/docs/overview/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/overview/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "Overview",
- "description": "Explore HariKube’s mission, leadership, and the vision driving our Kubernetes-native platform.",
+ "description": "Understand HariKube\u0027s architecture, supported databases, deployment model, limitations, and Kubernetes-native application use cases.",
  "url": "https://harikube.info\/docs\/overview\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -6050,15 +6070,9 @@ fullest extent possible.&lt;/p&gt;</description></item><item><title>Monitoring &
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-overview"&gt;📖 Overview&lt;/a&gt;&lt;/li&gt;
@@ -6066,21 +6080,19 @@ fullest extent possible.&lt;/p&gt;</description></item><item><title>Monitoring &
  &lt;li&gt;&lt;a href="#-benefits-of-harikube-architecture"&gt;🌐 Benefits of HariKube Architecture&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-limitations"&gt;⚠️ Limitations&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-supported-databases"&gt;🛢️ Supported Databases&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#-common-use-cases"&gt;💼 Common Use Cases&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-common-use-cases"&gt;💼 What Teams Can Build&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#-how-harikube-works"&gt;🧠 How HariKube Works&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/installation/"&gt;Installation --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-overview"&gt;📖 Overview&lt;/h2&gt;
 &lt;p&gt;HariKube is an advanced Kubernetes-native platform that enhances how
 microservices and custom resources are managed by distributing data
 across multiple databases. It addresses ETCD&amp;rsquo;s limitations by introducing
 a powerful multi-layer and vendor database topology. Bringing a cloud-native
-development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</description></item><item><title>Privacy Policy</title><link>/privacy-policy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/privacy-policy/</guid><description>&lt;script type="application/ld+json"&gt;
+development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</description></item><item><title>Privacy Policy</title><link>https://harikube.info/privacy-policy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/privacy-policy/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "WebPage",
@@ -6094,30 +6106,71 @@ development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</descr
  }
 }
 &lt;/script&gt;
-&lt;p&gt;&lt;a href="/docs/7.5.1-a1-r0-privacy-policy-260202.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
-&lt;iframe src="/docs/7.5.1-a1-r0-privacy-policy-260202.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>Rancher Install</title><link>/docs/details/install-rancher/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/install-rancher/</guid><description>&lt;p&gt;You have two options. If you would like to let Rancher itself uses HariKube.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/docs/7.5.1-a1-r0-privacy-policy-260202.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;iframe src="https://harikube.info/docs/7.5.1-a1-r0-privacy-policy-260202.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>Quick Start: Create, Watch, and Update Shared State</title><link>https://harikube.info/docs/quick-start/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/quick-start/</guid><description>&lt;script type="application/ld+json"&gt;
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Quick Start: Create, Watch, and Update Shared State",
+ "description": "Deploy a disposable HariKube evaluation, create a custom resource, observe updates with Kubernetes watches, and clean up safely.",
+ "url": "https://harikube.info\/docs\/quick-start\/",
+ "dateModified": "2025-04-04",
+ "author": {
+ "@type": "Organization",
+ "name": "HariKube"
+ },
+ "publisher": {
+ "@type": "Organization",
+ "name": "HariKube",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "https://harikube.info/images/harikube-logo.png"
+ }
+ }
+}
+&lt;/script&gt;
+
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#choose-a-pattern"&gt;🧭 1. Choose a starting pattern&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-before-you-begin"&gt;✅ Before you begin&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#deploy-an-evaluation"&gt;🚀 2. Deploy a disposable evaluation&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#create-application-state"&gt;👕 3. Create and read application state&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#observe-a-change"&gt;👀 4. Observe a change&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-if-something-does-not-work"&gt;🛠️ If something does not work&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#clean-up"&gt;🧹 5. Clean up the evaluation&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-where-to-go-next"&gt;📚 Where to go next&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/details&gt;
+
+
+&lt;h2 id="choose-a-pattern"&gt;🧭 1. Choose a starting pattern&lt;/h2&gt;
+&lt;p&gt;Start with &lt;strong&gt;shared application state&lt;/strong&gt;: create a Shirt resource, read it through the Kubernetes API, and observe an update through a watch. The same resource-and-watch model can support services, controllers, and AI agents.&lt;/p&gt;</description></item><item><title>Rancher Install</title><link>https://harikube.info/docs/details/install-rancher/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/install-rancher/</guid><description>&lt;p&gt;You have two options. If you would like to let Rancher itself uses HariKube.&lt;/p&gt;
 &lt;h3 id="standalone-install"&gt;Standalone install&lt;/h3&gt;
 &lt;p&gt;In this setup you get a fully featured Rancher with HariKube control-plane to scale workloads but enjoying Rancher experience.&lt;/p&gt;
 &lt;p&gt;First run your HariKube instance:&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;⚠️ A valid license is required to proceed - at least free Starter Edition. We invite you to explore our various licensing tiers on our &lt;a href="/editions/"&gt;Editions&lt;/a&gt; page.&lt;/p&gt;
+&lt;p&gt;⚠️ A valid license is required to proceed - at least free Starter Edition. We invite you to explore our various licensing tiers on our &lt;a href="https://harikube.info/editions/"&gt;Editions&lt;/a&gt; page.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;Start by authenticating your local Docker client with the private registry at &lt;code&gt;registry.harikube.info&lt;/code&gt;. This step is essential for pulling images from the registry.&lt;/p&gt;</description></item><item><title>Ratelimiter</title><link>/docs/details/ratelimiter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/ratelimiter/</guid><description>&lt;p&gt;The built-in ratelimiter provides an adaptive rate limiter designed to protect database backends from overload. It dynamically scales allowed throughput (requests per second) based on observed query execution latencies using an Exponentially Weighted Moving Average (EWMA).&lt;/p&gt;
-&lt;p&gt;When latencies are low, the limiter allows operations up to a configured maximum rate. If observed latencies rise due to backend stress, the limiter dynamically throttles incoming traffic down to a minimum rate to allow the database to recover.&lt;/p&gt;</description></item><item><title>Reliability</title><link>/docs/details/reliability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/reliability/</guid><description>&lt;ul&gt;
+&lt;p&gt;Start by authenticating your local Docker client with the private registry at &lt;code&gt;registry.harikube.info&lt;/code&gt;. This step is essential for pulling images from the registry.&lt;/p&gt;</description></item><item><title>Ratelimiter</title><link>https://harikube.info/docs/details/ratelimiter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/ratelimiter/</guid><description>&lt;p&gt;The built-in ratelimiter provides an adaptive rate limiter designed to protect database backends from overload. It dynamically scales allowed throughput (requests per second) based on observed query execution latencies using an Exponentially Weighted Moving Average (EWMA).&lt;/p&gt;
+&lt;p&gt;When latencies are low, the limiter allows operations up to a configured maximum rate. If observed latencies rise due to backend stress, the limiter dynamically throttles incoming traffic down to a minimum rate to allow the database to recover.&lt;/p&gt;</description></item><item><title>Reliability</title><link>https://harikube.info/docs/details/reliability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/reliability/</guid><description>&lt;ul&gt;
 &lt;li&gt;Each data type is isolated to avoid cascading failures&lt;/li&gt;
 &lt;li&gt;ETCD is protected from misuse as a general-purpose data store&lt;/li&gt;
 &lt;li&gt;Minimizes downtime by allowing independent database maintenance and updates per service&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Scalability</title><link>/docs/details/scalability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/scalability/</guid><description>&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Scalability</title><link>https://harikube.info/docs/details/scalability/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/scalability/</guid><description>&lt;ul&gt;
 &lt;li&gt;It allows both horizontal and vertical scaling of databases&lt;/li&gt;
 &lt;li&gt;Data can be sharded across multiple databases for throughput gains&lt;/li&gt;
 &lt;li&gt;Improves responsiveness under load by spreading database operations across multiple backends&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Separation of Concerns</title><link>/docs/details/separation-of-concerns/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/separation-of-concerns/</guid><description>&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Separation of Concerns</title><link>https://harikube.info/docs/details/separation-of-concerns/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/separation-of-concerns/</guid><description>&lt;ul&gt;
 &lt;li&gt;Configuration data can be stored in ETCD or any supported database&lt;/li&gt;
 &lt;li&gt;Microservice-related data is routed to databases that are best suited to the specific workload characteristics&lt;/li&gt;
 &lt;li&gt;Optimizes performance and reduces risk of ETCD overload&lt;/li&gt;
 &lt;li&gt;Achieves strong data isolation by enabling the use of dedicated databases per resource type, service, or namespace&lt;/li&gt;
 &lt;li&gt;It enhances data security, access control, and fault containment across workloads&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Service Level Agreement</title><link>/sla/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/sla/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;/ul&gt;</description></item><item><title>Service Level Agreement</title><link>https://harikube.info/sla/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/sla/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "WebPage",
@@ -6131,8 +6184,8 @@ development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</descr
  }
 }
 &lt;/script&gt;
-&lt;p&gt;&lt;a href="/docs/8.2.1-a1-r0c-sla.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
-&lt;iframe src="/docs/8.2.1-a1-r0c-sla.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>Step-by-Step Installation</title><link>/docs/installation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/installation/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/docs/8.2.1-a1-r0c-sla.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;iframe src="https://harikube.info/docs/8.2.1-a1-r0c-sla.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>Step-by-Step Installation</title><link>https://harikube.info/docs/installation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/installation/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
@@ -6154,17 +6207,9 @@ development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</descr
  }
 }
 &lt;/script&gt;
-&lt;style&gt;
- html {
- scroll-padding-top: 100px;
- }
-&lt;/style&gt;
 
-&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
- &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/overview/"&gt;&amp;lt;-- Overview&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#-create-database-topology-config-file"&gt;🗂️ Create database topology config file&lt;/a&gt;&lt;/li&gt;
@@ -6173,20 +6218,17 @@ development experience and turning Kubernetes into a true PaaS.&lt;/p&gt;</descr
  &lt;li&gt;&lt;a href="#-database-configuration"&gt;📈 Database Configuration&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;
- 
- &lt;ul&gt;&lt;li&gt;&lt;a href="/docs/custom-resource/"&gt;Custom Resource --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
- 
-&lt;/div&gt;
+&lt;/details&gt;
+
 
 &lt;h2 id="-create-database-topology-config-file"&gt;🗂️ Create database topology config file&lt;/h2&gt;
 &lt;p&gt;HariKube determines data locality using the object key structure and applies routing based on configurable policies,
-such as matching by resource type, namespace, key prefix, or custom resource definition.&lt;/p&gt;</description></item><item><title>Streamlined Cloud-Native Development</title><link>/features/developer-experience/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/developer-experience/</guid><description>&lt;p&gt;Kubernetes has become the backbone of modern cloud-native development, offering a consistent and declarative way to manage infrastructure and application lifecycles. But as platforms evolve and microservices scale, infrastructure complexity often seeps into the developer workflow-slowing teams down and introducing friction.&lt;/p&gt;
-&lt;p&gt;While Kubernetes has enabled a powerful cloud-native development workflow, it remains fundamentally limited when it comes to handling data-intensive applications. This is because the underlying data store-ETCD-is optimized for configuration and state management, not high-throughput or large-scale operational data. As a result, cloud-native workflows are often confined to infrastructure automation, while application-level data handling must rely on external systems, breaking the end-to-end cloud-native paradigm.&lt;/p&gt;</description></item><item><title>Strict Consistency &amp; Direct Storage Architecture</title><link>/features/consistency/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/features/consistency/</guid><description>&lt;script type="application/ld+json"&gt;
+such as matching by resource type, namespace, key prefix, or custom resource definition.&lt;/p&gt;</description></item><item><title>Storage Access, Caching and Consistency</title><link>https://harikube.info/features/consistency/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/consistency/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
- "headline": "Strict Consistency \u0026 Direct Storage Architecture",
- "description": "Eliminating the \u0027Stale Read\u0027 problem. HariKube bypasses the traditional watch cache to deliver real-time data accuracy through high-performance storage-level filtering.",
+ "headline": "Storage Access, Caching and Consistency",
+ "description": "Understand HariKube\u0027s storage-side filtering, cache tradeoffs, and consistency considerations for controllers, database replicas, and event streams.",
  "url": "https://harikube.info\/features\/consistency\/",
  "dateModified": "2025-04-04",
  "author": {
@@ -6203,7 +6245,8 @@ such as matching by resource type, namespace, key prefix, or custom resource def
  }
 }
 &lt;/script&gt;
-&lt;p&gt;Traditional Kubernetes architecture makes a trade-off: it uses an in-memory Watch Cache to protect the database, but this introduces eventual consistency. In high-traffic clusters, this leads to &amp;ldquo;ghost&amp;rdquo; resources, stale list views, and race conditions that plague platform engineers and developers alike.&lt;/p&gt;</description></item><item><title>Terms and Conditions</title><link>/terms-conditions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/terms-conditions/</guid><description>&lt;script type="application/ld+json"&gt;
+&lt;p&gt;HariKube routes supported Kubernetes resources to database backends and can push selection logic into storage. This architecture can reduce cache-related memory pressure, but cache configuration and consistency guarantees are separate concerns.&lt;/p&gt;</description></item><item><title>Streamlined Cloud-Native Development</title><link>https://harikube.info/features/developer-experience/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/features/developer-experience/</guid><description>&lt;p&gt;Kubernetes has become the backbone of modern cloud-native development, offering a consistent and declarative way to manage infrastructure and application lifecycles. But as platforms evolve and microservices scale, infrastructure complexity often seeps into the developer workflow-slowing teams down and introducing friction.&lt;/p&gt;
+&lt;p&gt;While Kubernetes has enabled a powerful cloud-native development workflow, it remains fundamentally limited when it comes to handling data-intensive applications. This is because the underlying data store-ETCD-is optimized for configuration and state management, not high-throughput or large-scale operational data. As a result, cloud-native workflows are often confined to infrastructure automation, while application-level data handling must rely on external systems, breaking the end-to-end cloud-native paradigm.&lt;/p&gt;</description></item><item><title>Terms and Conditions</title><link>https://harikube.info/terms-conditions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/terms-conditions/</guid><description>&lt;script type="application/ld+json"&gt;
 {
  "@context": "https://schema.org",
  "@type": "WebPage",
@@ -6217,12 +6260,8 @@ such as matching by resource type, namespace, key prefix, or custom resource def
  }
 }
 &lt;/script&gt;
-&lt;p&gt;&lt;a href="/docs/8.5.4-a4-r0-terms-and-conditions-newsletter.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
-&lt;iframe src="/docs/8.5.4-a4-r0-terms-and-conditions-newsletter.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>The Kubernetes Performance Challenge</title><link>/details/kubernetes-performance-challenge/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/details/kubernetes-performance-challenge/</guid><description>&lt;h1 id="the-kubernetes-performance-challenge-join-to-the-contest"&gt;The Kubernetes Performance Challenge, Join to the contest!&lt;/h1&gt;
-&lt;p&gt;We were interested in how far we can go with Kubernetes. While it can scale up applications to the space (beyond the clouds 😜), Kubernetes itself fails to scale gracefully. Or maybe not?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Think your cluster is fast? Beat or cluster!&lt;/strong&gt;&lt;/p&gt;
-&lt;h2 id="-the-challenge"&gt;🚀 The Challenge&lt;/h2&gt;
-&lt;p&gt;Participants are invited to execute standardized performance tests against the Kubernetes to measure latency, throughput, and system stability.&lt;/p&gt;</description></item><item><title>TLS Configuration Per Routing</title><link>/docs/details/tls-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/details/tls-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/docs/8.5.4-a4-r0-terms-and-conditions-newsletter.pdf"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;iframe src="https://harikube.info/docs/8.5.4-a4-r0-terms-and-conditions-newsletter.pdf" style="width: 100%; height:768px;"&gt;&lt;/iframe&gt;</description></item><item><title>TLS Configuration Per Routing</title><link>https://harikube.info/docs/details/tls-config/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/details/tls-config/</guid><description>&lt;div class="not-prose my-8 overflow-hidden rounded-lg bg-gray-900 shadow-lg" style="max-width: 800px; border-radius: 0.5rem;"&gt;
  &lt;div class="flex items-center justify-between px-4 py-2 bg-gray-800 border-b border-gray-700"&gt;
  &lt;div class="text-sm text-gray-200 font-mono"&gt;
  
@@ -6230,7 +6269,7 @@ such as matching by resource type, namespace, key prefix, or custom resource def
  
  &lt;/div&gt;
  &lt;div class="flex space-x-2"&gt;
- &lt;button onclick="copyContentToClipboard('c2245717d1c25ab9fbbd04cb8c1a8343')" class="text-sm text-gray-200 font-mono"&gt;copy&lt;/button&gt;
+ &lt;button type="button" onclick="copyContentToClipboard('c2245717d1c25ab9fbbd04cb8c1a8343')" class="hk-button hk-button-inverse hk-button-small"&gt;Copy&lt;/button&gt;
  &lt;textarea id="code-c2245717d1c25ab9fbbd04cb8c1a8343" style="display: none;"&gt;backends:
 - name: kube-system
  endpoint: https://172.17.0.1:2579
@@ -6280,7 +6319,7 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Transforming Kubernetes from Infrastructure to Application Platform</title><link>/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</guid><description>&lt;div id="download-form"&gt;
+&lt;/script&gt;</description></item><item><title>Transforming Kubernetes from Infrastructure to Application Platform</title><link>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</guid><description>&lt;div id="download-form"&gt;
 &lt;style type="text/css"&gt;
  .shortcode-container {
  display: flex;
