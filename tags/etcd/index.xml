@@ -1,4 +1,27 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Etcd on HariKube</title><link>https://harikube.info/tags/etcd/</link><description>Recent content in Etcd on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 27 Nov 2026 22:14:36 +0100</lastBuildDate><atom:link href="https://harikube.info/tags/etcd/index.xml" rel="self" type="application/rss+xml"/><item><title>The Kubernetes etcd Bottleneck Is Now an AI Infrastructure Problem</title><link>https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/</link><pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/</guid><description>&lt;p&gt;The &lt;strong&gt;Kubernetes etcd bottleneck&lt;/strong&gt; has always existed. For most clusters, it stayed quiet. AI training workloads changed that. When Amazon announced in July 2025 that EKS now supports 100,000 nodes in a single cluster, they buried a critical detail three paragraphs in: to make it work, they had to &lt;strong&gt;rebuild the etcd storage layer from scratch&lt;/strong&gt;. That is not a tuning decision. It is an admission that standard Kubernetes was not ready for AI at scale &amp;ndash; and that AWS had to fix it in private.&lt;/p&gt;</description></item><item><title>HariKube vs. Vanilla Kubernetes: A Deep Dive into Performance and Correctness</title><link>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</link><pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</guid><description>&lt;style&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Etcd on HariKube</title><link>https://harikube.info/tags/etcd/</link><description>Recent content in Etcd on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 13:26:45 +0100</lastBuildDate><atom:link href="https://harikube.info/tags/etcd/index.xml" rel="self" type="application/rss+xml"/><item><title>The Cluster Multiplication Trap: Why 'Just Create Another Cluster' Is the Most Expensive Sentence in Kubernetes</title><link>https://harikube.info/blog/the-cluster-multiplication-trap/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-cluster-multiplication-trap/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-the-reflex-cant-fit-it-split-it"&gt;🔎 The reflex: can&amp;rsquo;t fit it? Split it.&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-science-why-the-x-objects-rule-exists-at-all"&gt;🧠 The science: why the &amp;lsquo;X objects&amp;rsquo; rule exists at all&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-multiplication-math"&gt;🧮 The multiplication math&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-alternative-fix-the-state-layer-not-the-cluster-count"&gt;🧭 The alternative: fix the state layer, not the cluster count&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-what-this-means-for-platform-teams"&gt;🎯 What this means for platform teams&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-trap-is-optional"&gt;🏁 The trap is optional&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;p&gt;&lt;strong&gt;If you are interested in HariKube&amp;rsquo;s technical details, follow the link.&lt;/strong&gt; &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;</description></item><item><title>The Kubernetes etcd Bottleneck Is Now an AI Infrastructure Problem</title><link>https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/</link><pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/</guid><description>&lt;p&gt;The &lt;strong&gt;Kubernetes etcd bottleneck&lt;/strong&gt; has always existed. For most clusters, it stayed quiet. AI training workloads changed that. When Amazon announced in July 2025 that EKS now supports 100,000 nodes in a single cluster, they buried a critical detail three paragraphs in: to make it work, they had to &lt;strong&gt;rebuild the etcd storage layer from scratch&lt;/strong&gt;. That is not a tuning decision. It is an admission that standard Kubernetes was not ready for AI at scale &amp;ndash; and that AWS had to fix it in private.&lt;/p&gt;</description></item><item><title>HariKube vs. Vanilla Kubernetes: A Deep Dive into Performance and Correctness</title><link>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</link><pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/harikube-vs-vanilla-kubernetes/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }

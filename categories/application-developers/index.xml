@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Application Developers on HariKube</title><link>https://harikube.info/categories/application-developers/</link><description>Recent content in Application Developers on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 13:26:45 +0100</lastBuildDate><atom:link href="https://harikube.info/categories/application-developers/index.xml" rel="self" type="application/rss+xml"/><item><title>From Weeks to Days: Building Your Service Without Glue Code</title><link>https://harikube.info/blog/building-your-service-without-glue-code/</link><pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/building-your-service-without-glue-code/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-why-development-is-slow-in-traditional-platforms"&gt;🚀 Why Development Is Slow in Traditional Platforms&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-harikubes-simplicity-model-one-fabric-for-everything"&gt;⚡ HariKube’s Simplicity Model: One Fabric for Everything&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-flexibility-by-design-choose-the-right-service-model-reuse-everything"&gt;🧩 Flexibility by Design: Choose the Right Service Model, Reuse Everything&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-transformed-everything-by-changing-almost-nothing"&gt;🔁 Transformed Everything by Changing Almost Nothing&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-faster-ai-assisted-delivery-without-a-separate-ai-stack"&gt;🤖 Faster AI-Assisted Delivery, Without a Separate AI Stack&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-developer-experience-focus-on-product-logic"&gt;🧠 Developer Experience: Focus on Product Logic&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-business-impact-of-simpler-engineering"&gt;💼 Business Impact of Simpler Engineering&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-final-thought"&gt;🏁 Final Thought&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;blockquote&gt;
+&lt;p&gt;💡 New here? HariKube gives applications shared, versioned resource state through Kubernetes APIs, with &lt;a href="https://harikube.info/features/event-streaming/"&gt;Kafka integration&lt;/a&gt; for asynchronous streams. Its four application patterns are Kubernetes scaling, application platforms, event-driven AI agents, and shared state with event streams. Read the &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;technical architecture article&lt;/a&gt; and &lt;a href="https://harikube.info/docs/overview/"&gt;current limitations&lt;/a&gt; before evaluating the fit.&lt;/p&gt;</description></item><item><title>Turn any of your APIs into a Kubernetes-native citizen</title><link>https://harikube.info/blog/turn-any-of-your-apis-into-a-kubernetes-native-citizen/</link><pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/turn-any-of-your-apis-into-a-kubernetes-native-citizen/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-transforming-apis-into-kubernetes-native-citizens"&gt;⚡ Transforming APIs into Kubernetes-Native Citizens&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-what-the-kubernetes-aggregation-layer-gives-you"&gt;❓ What the Kubernetes Aggregation Layer Gives You&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-difficulty-of-developing-an-api-server-without-frameworks"&gt;🤹 The Difficulty of Developing an API Server Without Frameworks&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-how-this-framework-simplifies-the-process"&gt;💡 How This Framework Simplifies the Process&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-how-to-use-it"&gt;🔌 How to Use It&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-final-thoughts"&gt;🧠 Final Thoughts&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-share-feedback-and-report-issues"&gt;🙏 Share Feedback and Report Issues&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;h2 id="-transforming-apis-into-kubernetes-native-citizens"&gt;⚡ Transforming APIs into Kubernetes-Native Citizens&lt;/h2&gt;
+&lt;p&gt;The power of Kubernetes lies in its unified control plane and its resource model. But what if you could make any of your existing APIs or services behave like a native Kubernetes resource-complete with &lt;code&gt;kubectl&lt;/code&gt; compatibility, cluster-level governance, and seamless integration?&lt;/p&gt;</description></item><item><title>Introducing Serverless Kube Watch Trigger: Declarative Event Triggers for Kubernetes</title><link>https://harikube.info/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</link><pubDate>Sat, 18 Oct 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/introducing-serverless-kube-watch-trigger-declarative-event-triggers-for-kubernetes/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-why-we-built-it"&gt;❓ Why We Built It&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-what-it-does"&gt;🔌 What It Does&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-how-it-fits-into-harikube"&gt;⚡ How It Fits Into HariKube&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-final-thoughts"&gt;🧠 Final Thoughts&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-share-feedback-and-report-issues"&gt;🙏 Share Feedback and Report Issues&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;p&gt;Today we’re releasing something small, simple, open-source, and surprisingly powerful: &lt;a href="https://github.com/HariKube/serverless-kube-watch-trigger"&gt;serverless-kube-watch-trigger&lt;/a&gt;, a Kubernetes Custom Resource Definition that turns cluster events into HTTP calls - directly and declaratively.&lt;/p&gt;
+&lt;p&gt;No glue scripts. No extra brokers. No complex controllers. Just YAML.&lt;/p&gt;</description></item><item><title>Build Custom Kubernetes Aggregation APIs - Part 4</title><link>https://harikube.info/blog/create-microservice-with-operator-4/</link><pubDate>Fri, 05 Sep 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-4/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;Part 3: Full-text search with API aggregation&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
+&lt;hr&gt;
+
+&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;&amp;lt;-- Part 3&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-implement-a-fully-customized-api"&gt;🧑‍🏭 Implement a Fully Customized API&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-extending-built-in-resources-with-aggregated-endpoints"&gt;➕ Extending Built-in Resources with Aggregated Endpoints&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;p&gt;In the previous parts of this series, we built the foundation for a Kubernetes operator, explored how to expose and manage custom resources and implememnted a custom search API. Now, let’s take the next step: &lt;strong&gt;implementing fully custom APIs inside Kubernetes&lt;/strong&gt;. This allows you to present complex, aggregated, or domain-specific custom logic directly through the Kubernetes API.&lt;/p&gt;</description></item><item><title>Kubernetes API Aggregation: Full-Text Search - Part 3</title><link>https://harikube.info/blog/create-microservice-with-operator-3/</link><pubDate>Thu, 28 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-3/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator-2/"&gt;Part 2: Build an operator controller&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
+&lt;hr&gt;
+
+&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-2/"&gt;&amp;lt;-- Part 2&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-the-challenge-with-kubernetes-data"&gt;📈 The Challenge with Kubernetes Data&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-finding-a-solution"&gt;💡 Finding a Solution&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-prepare-server-manifests"&gt;🪢 Prepare Server Manifests&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-implement-aggregation-server"&gt;🧑‍🏭 Implement Aggregation Server&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-4/"&gt;Part 4 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;h2 id="-the-challenge-with-kubernetes-data"&gt;📈 The Challenge with Kubernetes Data&lt;/h2&gt;
+&lt;p&gt;Kubernetes is an incredibly powerful container orchestration platform, but it has some limitations you should be aware of. One key challenge is its &lt;strong&gt;limited data filtering capabilities&lt;/strong&gt;. While it excels at managing and scaling workloads, the platform doesn&amp;rsquo;t include an advanced query engine out of the box. This means you can&amp;rsquo;t easily perform complex, fine-grained searches or data manipulation directly within Kubernetes, which can be a roadblock when you need to find records based on &lt;strong&gt;full text search&lt;/strong&gt; for example.&lt;/p&gt;</description></item><item><title>Build a Kubernetes Operator Controller - Part 2</title><link>https://harikube.info/blog/create-microservice-with-operator-2/</link><pubDate>Tue, 19 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator-2/</guid><description>&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Before diving in, complete &lt;a href="https://harikube.info/blog/create-microservice-with-operator/"&gt;Part 1: Kubernetes custom resources&lt;/a&gt;.&lt;/strong&gt; See the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;full operator learning path&lt;/a&gt; for all four tutorials.&lt;/p&gt;
+&lt;hr&gt;
+
+&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator/"&gt;&amp;lt;-- Part 1&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-implement-your-business-logic-the-controller"&gt;🎛️ Implement Your Business Logic: The Controller&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-custom-validation-of-resources-via-webhook"&gt;🪝 Custom Validation of Resources via Webhook&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-mutating-resources-via-webhook"&gt;🎨 Mutating Resources via Webhook&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-deploying-webhooks"&gt;🚀 Deploying Webhooks&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-3/"&gt;Part 3 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;h2 id="-implement-your-business-logic-the-controller"&gt;🎛️ Implement Your Business Logic: The Controller&lt;/h2&gt;
+&lt;p&gt;Now that you&amp;rsquo;ve completed the first part of this series, you&amp;rsquo;re ready to implement your core business logic within the controller. Your &lt;code&gt;kubebuilder&lt;/code&gt; command has already generated a controller stub for you; all you need to do is edit the &lt;code&gt;internal/controller/task_controller.go&lt;/code&gt; file. In this section, you&amp;rsquo;ll learn how to react to different events within your cluster and create new events in Kubernetes to signal important state changes.&lt;/p&gt;</description></item><item><title>Kubernetes Operators: Custom Resources - Part 1</title><link>https://harikube.info/blog/create-microservice-with-operator/</link><pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/create-microservice-with-operator/</guid><description>&lt;p&gt;Start with the &lt;a href="https://harikube.info/topics/kubernetes-operators/"&gt;Kubernetes operators and custom APIs learning path&lt;/a&gt; to see the prerequisites and all four tutorials.&lt;/p&gt;
+
+&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-what-is-kubernetes-and-why-its-so-popular"&gt;❓ What is Kubernetes and Why It&amp;rsquo;s So Popular&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-desired-state-and-controller-design-pattern"&gt;🪢 The Desired State and Controller Design Pattern&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-custom-resources-and-operators"&gt;🍮 Custom Resources and Operators&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-features-kubernetes-gives-to-run-operators"&gt;✨ Features Kubernetes Gives to Run Operators&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-downside-of-kubernetes-operators"&gt;⁉️ The Downside of Kubernetes Operators&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-turn-kubernetes-into-a-real-platform-as-a-service"&gt;🃏 Turn Kubernetes into a Real Platform-as-a-Service&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-craft-your-first-operator-based-microservice"&gt;🧑‍🏭 Craft Your First Operator Based Microservice&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+ &lt;ul&gt;&lt;li&gt;&lt;a href="https://harikube.info/blog/create-microservice-with-operator-2/"&gt;Part 2 --&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;h2 id="-what-is-kubernetes-and-why-its-so-popular"&gt;❓ What is Kubernetes and Why It&amp;rsquo;s So Popular&lt;/h2&gt;
+&lt;p&gt;Kubernetes is an open-source platform for &lt;strong&gt;automating the deployment, scaling, and management of containerized applications&lt;/strong&gt;. It groups containers that make up an application into logical units for easy management and discovery. The popularity of Kubernetes stems from its ability to solve many of the challenges associated with managing modern, distributed applications. It provides a standardized way to handle container orchestration, ensuring applications are resilient, scalable, and portable across different cloud and on-premise environments. By abstracting the underlying infrastructure, Kubernetes allows developers to focus on writing code rather than worrying about operational complexities.&lt;/p&gt;</description></item></channel></rss>
