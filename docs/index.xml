@@ -5312,4 +5312,38 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item></channel></rss>
+&lt;/script&gt;</description></item><item><title>White Papers</title><link>https://harikube.info/docs/white-papers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/white-papers/</guid><description>&lt;script type="application/ld+json"&gt;
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "White Papers",
+ "description": "Access in-depth technical HariKube white papers with direct, ungated downloads and no signup required.",
+ "url": "https://harikube.info\/docs\/white-papers\/",
+ "dateModified": "2025-04-04",
+ "author": {
+ "@type": "Organization",
+ "name": "HariKube"
+ },
+ "publisher": {
+ "@type": "Organization",
+ "name": "HariKube",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "https://harikube.info/images/harikube-logo.png"
+ }
+ }
+}
+&lt;/script&gt;
+
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#transforming-kubernetes-from-infrastructure-to-application-platform"&gt;Transforming Kubernetes from Infrastructure to Application Platform&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#toward-record-scale-data-ingestion-at-200-gbps-enterprise-edition"&gt;Toward Record-Scale Data Ingestion at 200 Gbps (Enterprise Edition)&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/details&gt;
+
+
+&lt;p&gt;Explore HariKube&amp;rsquo;s in-depth technical white papers below; all downloads are free and direct with no signup required.&lt;/p&gt;</description></item></channel></rss>

@@ -4,7 +4,31 @@
 &lt;h2 id="before-you-start"&gt;Before You Start&lt;/h2&gt;
 &lt;p&gt;You should be comfortable with Go, container images, and basic Kubernetes resources. The tutorials use Kubebuilder and include manifests and commands for a development environment. Read the setup instructions in Part 1 before running later examples; the search example is a demonstration, not a production-ready search service.&lt;/p&gt;</description></item><item><title>AI Infrastructure on Kubernetes Guide</title><link>https://harikube.info/topics/ai-infrastructure/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/topics/ai-infrastructure/</guid><description>&lt;p&gt;AI infrastructure includes more than accelerators. When an application creates many short-lived workloads or coordinates agents through Kubernetes objects, API traffic and state-management choices become part of the design. This path focuses on those concerns rather than model training techniques or GPU tuning.&lt;/p&gt;
 &lt;h2 id="understand-the-workload-pattern"&gt;Understand the Workload Pattern&lt;/h2&gt;
-&lt;p&gt;Read &lt;a href="https://harikube.info/blog/the_hidden_infrastructure_challenge_behind_ai_agents/"&gt;The Hidden Infrastructure Challenge Behind AI Agents&lt;/a&gt; for the coordination problem, then &lt;a href="https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/"&gt;the Kubernetes etcd bottleneck and AI training&lt;/a&gt; for a discussion of control-plane constraints.&lt;/p&gt;</description></item><item><title>The Cluster Multiplication Trap: Why 'Just Create Another Cluster' Is the Most Expensive Sentence in Kubernetes</title><link>https://harikube.info/blog/the-cluster-multiplication-trap/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-cluster-multiplication-trap/</guid><description>&lt;style&gt;
+&lt;p&gt;Read &lt;a href="https://harikube.info/blog/the_hidden_infrastructure_challenge_behind_ai_agents/"&gt;The Hidden Infrastructure Challenge Behind AI Agents&lt;/a&gt; for the coordination problem, then &lt;a href="https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/"&gt;the Kubernetes etcd bottleneck and AI training&lt;/a&gt; for a discussion of control-plane constraints.&lt;/p&gt;</description></item><item><title>A New Cluster Every 27 Seconds: Why We Rebuilt the Write Path for 200 Gbps</title><link>https://harikube.info/blog/a-new-cluster-every-27-seconds/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/a-new-cluster-every-27-seconds/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-what-200-gbps-actually-looks-like"&gt;🚀 What 200 Gbps actually looks like&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-what-it-takes-the-shopping-list"&gt;🧩 What it takes: the shopping list&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-competition-cluster-manufacturing-at-scale"&gt;🏭 The competition: cluster manufacturing at scale&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-one-hour-of-data-measured-in-databases"&gt;💾 One hour of data, measured in databases&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-why-this-matters-to-the-business"&gt;💼 Why this matters to the business&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-realistic-paper-honest-numbers"&gt;🧪 Realistic paper, honest numbers&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-read-the-full-study"&gt;🏁 Read the full study&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;p&gt;&lt;strong&gt;If you are interested in HariKube&amp;rsquo;s technical details, follow the link.&lt;/strong&gt; &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;</description></item><item><title>The Cluster Multiplication Trap: Why 'Just Create Another Cluster' Is the Most Expensive Sentence in Kubernetes</title><link>https://harikube.info/blog/the-cluster-multiplication-trap/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-cluster-multiplication-trap/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
@@ -6342,31 +6366,74 @@ function copyContentToClipboard(id) {
  const code = document.querySelector('#code-' + id);
  navigator.clipboard.writeText(code.value);
 }
-&lt;/script&gt;</description></item><item><title>Transforming Kubernetes from Infrastructure to Application Platform</title><link>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</guid><description>&lt;div id="download-form"&gt;
-&lt;style type="text/css"&gt;
- .shortcode-container {
- display: flex;
- gap: 2rem; 
- flex-wrap: wrap; 
- }
-
- .shortcode-container &gt; div {
- flex: 1; 
- min-width: 0; 
- }
-
- @media (max-width: 1248px) {
- .shortcode-container {
- flex-direction: column; 
- }
- }
-&lt;/style&gt;
-
-&lt;div class="shortcode-container"&gt;
- 
- 
- &lt;div&gt;
- &lt;h2 id="kubernetes-won-the-orchestration-war-application-development-is-still-losing"&gt;Kubernetes won the orchestration war. Application development is still losing.&lt;/h2&gt;
+&lt;/script&gt;</description></item><item><title>Toward Record-Scale Data Ingestion at 200 Gbps</title><link>https://harikube.info/whitepapers/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/whitepapers/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition/</guid><description>&lt;h2 id="hit-200-gbps-ingestion-without-breaking-kubernetes-semantics"&gt;Hit 200 Gbps Ingestion Without Breaking Kubernetes Semantics&lt;/h2&gt;
+&lt;p&gt;Get the full technical study on a practical path to record-scale ingestion performance-built for enterprise operators who need line-rate throughput, measurable rigor, and API conformance.&lt;/p&gt;
+&lt;h3 id="what-youll-learn"&gt;What you’ll learn&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Line-rate outcomes:&lt;/strong&gt; 200 Gbps network rate and &lt;strong&gt;20.0 GB/s usable payload&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Write-rate profile by object size:&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;3 KB:&lt;/strong&gt; 6,666,667 writes/sec&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;512 KB:&lt;/strong&gt; 39,063 writes/sec&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;16 MB:&lt;/strong&gt; 1,250 writes/sec&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reference architecture:&lt;/strong&gt; &lt;strong&gt;3-6 HariKube proxies&lt;/strong&gt; + &lt;strong&gt;1 central metadata snapshotter (M)&lt;/strong&gt; as the sole revision-map writer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scale-out data plane:&lt;/strong&gt; &lt;strong&gt;36 TiDB targets&lt;/strong&gt;, &lt;strong&gt;36 NVMe drives&lt;/strong&gt;, and &lt;strong&gt;384 bbolt shards&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Commodity footprint:&lt;/strong&gt; designed around &lt;strong&gt;7-10 commodity hosts&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;etcd-equivalent impact framing:&lt;/strong&gt; 500k-record clusters replaced every &lt;strong&gt;27.78s (low end)&lt;/strong&gt; to &lt;strong&gt;10.42s (high end)&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fleet-level implication:&lt;/strong&gt; up to &lt;strong&gt;17,280 replacements/hour&lt;/strong&gt; for 10k clusters.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Evidence discipline:&lt;/strong&gt; explicit &lt;strong&gt;[MEASURED] / [ASSUMED] / [DERIVED]&lt;/strong&gt; tags, Assumption Register, Claim Strength Matrix, and a five-gate empirical validation plan.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Platform safety:&lt;/strong&gt; Kubernetes API conformance is preserved.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;img alt="Toward Record-Scale Data Ingestion at 200 Gbps" src="https://harikube.info/images/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition.jpeg" /&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/whitepapers/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition.pdf"&gt;Download the full whitepaper (PDF)&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Transforming Kubernetes from Infrastructure to Application Platform</title><link>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</guid><description>&lt;h2 id="kubernetes-won-the-orchestration-war-application-development-is-still-losing"&gt;Kubernetes won the orchestration war. Application development is still losing.&lt;/h2&gt;
 &lt;p&gt;Kubernetes is everywhere - yet most &amp;ldquo;cloud-native&amp;rdquo; teams still spend ~50% of engineering time on infrastructure glue: APIs, databases, messaging, RBAC, and internal platform abstractions that every team rebuilds differently.&lt;/p&gt;
 &lt;h3 id="harikubes-approach-is-that-this-isnt-a-tooling-problem-its-an-architectural-ceiling"&gt;HariKube&amp;rsquo;s approach is that this isn’t a tooling problem. It’s an architectural ceiling.&lt;/h3&gt;
-&lt;p&gt;Read our whitepaper to understand:&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Read our whitepaper to understand:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Why most microservices are &amp;ldquo;cloud-native in the name only&amp;rdquo;?&lt;/li&gt;
+&lt;li&gt;How CRD-driven architectures eliminate authz, queues, and glue code?&lt;/li&gt;
+&lt;li&gt;How storage-level routing enables real multi-tenancy and scale?&lt;/li&gt;
+&lt;li&gt;Where eventual consistency fits - and where it doesn’t?&lt;/li&gt;
+&lt;li&gt;Why HariKube&amp;rsquo;s approach differs fundamentally from existing solutions?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="no-frameworks"&gt;No frameworks.&lt;/h4&gt;
+&lt;h4 id="no-new-apis"&gt;No new APIs.&lt;/h4&gt;
+&lt;h4 id="no-vendor-lock-in"&gt;No vendor lock-in.&lt;/h4&gt;
+&lt;h3 id="just-kubernetes---used-as-an-application-platform-with-harikube"&gt;Just Kubernetes - used as an application platform, with HariKube.&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1.pdf"&gt;Download the full whitepaper (PDF)&lt;/a&gt;&lt;/p&gt;</description></item><item><title>White Papers</title><link>https://harikube.info/docs/white-papers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/docs/white-papers/</guid><description>&lt;script type="application/ld+json"&gt;
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "White Papers",
+ "description": "Access in-depth technical HariKube white papers with direct, ungated downloads and no signup required.",
+ "url": "https://harikube.info\/docs\/white-papers\/",
+ "dateModified": "2025-04-04",
+ "author": {
+ "@type": "Organization",
+ "name": "HariKube"
+ },
+ "publisher": {
+ "@type": "Organization",
+ "name": "HariKube",
+ "logo": {
+ "@type": "ImageObject",
+ "url": "https://harikube.info/images/harikube-logo.png"
+ }
+ }
+}
+&lt;/script&gt;
+
+&lt;details class="hk-doc-toc"&gt;
+ &lt;summary&gt;On this page&lt;/summary&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#transforming-kubernetes-from-infrastructure-to-application-platform"&gt;Transforming Kubernetes from Infrastructure to Application Platform&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#toward-record-scale-data-ingestion-at-200-gbps-enterprise-edition"&gt;Toward Record-Scale Data Ingestion at 200 Gbps (Enterprise Edition)&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/details&gt;
+
+
+&lt;p&gt;Explore HariKube&amp;rsquo;s in-depth technical white papers below; all downloads are free and direct with no signup required.&lt;/p&gt;</description></item></channel></rss>

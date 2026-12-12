@@ -1,4 +1,28 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kubernetes on HariKube</title><link>https://harikube.info/tags/kubernetes/</link><description>Recent content in Kubernetes on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 13:26:45 +0100</lastBuildDate><atom:link href="https://harikube.info/tags/kubernetes/index.xml" rel="self" type="application/rss+xml"/><item><title>The Cluster Multiplication Trap: Why 'Just Create Another Cluster' Is the Most Expensive Sentence in Kubernetes</title><link>https://harikube.info/blog/the-cluster-multiplication-trap/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-cluster-multiplication-trap/</guid><description>&lt;style&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kubernetes on HariKube</title><link>https://harikube.info/tags/kubernetes/</link><description>Recent content in Kubernetes on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 12 Dec 2026 12:15:21 +0100</lastBuildDate><atom:link href="https://harikube.info/tags/kubernetes/index.xml" rel="self" type="application/rss+xml"/><item><title>A New Cluster Every 27 Seconds: Why We Rebuilt the Write Path for 200 Gbps</title><link>https://harikube.info/blog/a-new-cluster-every-27-seconds/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/a-new-cluster-every-27-seconds/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#-what-200-gbps-actually-looks-like"&gt;🚀 What 200 Gbps actually looks like&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-what-it-takes-the-shopping-list"&gt;🧩 What it takes: the shopping list&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-the-competition-cluster-manufacturing-at-scale"&gt;🏭 The competition: cluster manufacturing at scale&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-one-hour-of-data-measured-in-databases"&gt;💾 One hour of data, measured in databases&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-why-this-matters-to-the-business"&gt;💼 Why this matters to the business&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-realistic-paper-honest-numbers"&gt;🧪 Realistic paper, honest numbers&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#-read-the-full-study"&gt;🏁 Read the full study&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;p&gt;&lt;strong&gt;If you are interested in HariKube&amp;rsquo;s technical details, follow the link.&lt;/strong&gt; &lt;a href="https://harikube.info/blog/kubernetes-is-harikubes-query-language-control-protocol-and-application-interface-for-managing-data-streams/"&gt;[→]&lt;/a&gt;&lt;/p&gt;</description></item><item><title>The Cluster Multiplication Trap: Why 'Just Create Another Cluster' Is the Most Expensive Sentence in Kubernetes</title><link>https://harikube.info/blog/the-cluster-multiplication-trap/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/the-cluster-multiplication-trap/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }

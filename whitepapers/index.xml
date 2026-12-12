@@ -1,28 +1,37 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Whitepapers on HariKube</title><link>https://harikube.info/whitepapers/</link><description>Recent content in Whitepapers on HariKube</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://harikube.info/whitepapers/index.xml" rel="self" type="application/rss+xml"/><item><title>Transforming Kubernetes from Infrastructure to Application Platform</title><link>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</guid><description>&lt;div id="download-form"&gt;
-&lt;style type="text/css"&gt;
- .shortcode-container {
- display: flex;
- gap: 2rem; 
- flex-wrap: wrap; 
- }
-
- .shortcode-container &gt; div {
- flex: 1; 
- min-width: 0; 
- }
-
- @media (max-width: 1248px) {
- .shortcode-container {
- flex-direction: column; 
- }
- }
-&lt;/style&gt;
-
-&lt;div class="shortcode-container"&gt;
- 
- 
- &lt;div&gt;
- &lt;h2 id="kubernetes-won-the-orchestration-war-application-development-is-still-losing"&gt;Kubernetes won the orchestration war. Application development is still losing.&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Whitepapers on HariKube</title><link>https://harikube.info/whitepapers/</link><description>Recent content in Whitepapers on HariKube</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://harikube.info/whitepapers/index.xml" rel="self" type="application/rss+xml"/><item><title>Toward Record-Scale Data Ingestion at 200 Gbps</title><link>https://harikube.info/whitepapers/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/whitepapers/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition/</guid><description>&lt;h2 id="hit-200-gbps-ingestion-without-breaking-kubernetes-semantics"&gt;Hit 200 Gbps Ingestion Without Breaking Kubernetes Semantics&lt;/h2&gt;
+&lt;p&gt;Get the full technical study on a practical path to record-scale ingestion performance-built for enterprise operators who need line-rate throughput, measurable rigor, and API conformance.&lt;/p&gt;
+&lt;h3 id="what-youll-learn"&gt;What you’ll learn&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Line-rate outcomes:&lt;/strong&gt; 200 Gbps network rate and &lt;strong&gt;20.0 GB/s usable payload&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Write-rate profile by object size:&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;3 KB:&lt;/strong&gt; 6,666,667 writes/sec&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;512 KB:&lt;/strong&gt; 39,063 writes/sec&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;16 MB:&lt;/strong&gt; 1,250 writes/sec&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reference architecture:&lt;/strong&gt; &lt;strong&gt;3-6 HariKube proxies&lt;/strong&gt; + &lt;strong&gt;1 central metadata snapshotter (M)&lt;/strong&gt; as the sole revision-map writer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scale-out data plane:&lt;/strong&gt; &lt;strong&gt;36 TiDB targets&lt;/strong&gt;, &lt;strong&gt;36 NVMe drives&lt;/strong&gt;, and &lt;strong&gt;384 bbolt shards&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Commodity footprint:&lt;/strong&gt; designed around &lt;strong&gt;7-10 commodity hosts&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;etcd-equivalent impact framing:&lt;/strong&gt; 500k-record clusters replaced every &lt;strong&gt;27.78s (low end)&lt;/strong&gt; to &lt;strong&gt;10.42s (high end)&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fleet-level implication:&lt;/strong&gt; up to &lt;strong&gt;17,280 replacements/hour&lt;/strong&gt; for 10k clusters.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Evidence discipline:&lt;/strong&gt; explicit &lt;strong&gt;[MEASURED] / [ASSUMED] / [DERIVED]&lt;/strong&gt; tags, Assumption Register, Claim Strength Matrix, and a five-gate empirical validation plan.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Platform safety:&lt;/strong&gt; Kubernetes API conformance is preserved.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;img alt="Toward Record-Scale Data Ingestion at 200 Gbps" src="https://harikube.info/images/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition.jpeg" /&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/whitepapers/toward_record-scale_data_ingestion_at_200_gbps_enterprise_edition.pdf"&gt;Download the full whitepaper (PDF)&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Transforming Kubernetes from Infrastructure to Application Platform</title><link>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1/</guid><description>&lt;h2 id="kubernetes-won-the-orchestration-war-application-development-is-still-losing"&gt;Kubernetes won the orchestration war. Application development is still losing.&lt;/h2&gt;
 &lt;p&gt;Kubernetes is everywhere - yet most &amp;ldquo;cloud-native&amp;rdquo; teams still spend ~50% of engineering time on infrastructure glue: APIs, databases, messaging, RBAC, and internal platform abstractions that every team rebuilds differently.&lt;/p&gt;
 &lt;h3 id="harikubes-approach-is-that-this-isnt-a-tooling-problem-its-an-architectural-ceiling"&gt;HariKube&amp;rsquo;s approach is that this isn’t a tooling problem. It’s an architectural ceiling.&lt;/h3&gt;
-&lt;p&gt;Read our whitepaper to understand:&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Read our whitepaper to understand:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Why most microservices are &amp;ldquo;cloud-native in the name only&amp;rdquo;?&lt;/li&gt;
+&lt;li&gt;How CRD-driven architectures eliminate authz, queues, and glue code?&lt;/li&gt;
+&lt;li&gt;How storage-level routing enables real multi-tenancy and scale?&lt;/li&gt;
+&lt;li&gt;Where eventual consistency fits - and where it doesn’t?&lt;/li&gt;
+&lt;li&gt;Why HariKube&amp;rsquo;s approach differs fundamentally from existing solutions?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="no-frameworks"&gt;No frameworks.&lt;/h4&gt;
+&lt;h4 id="no-new-apis"&gt;No new APIs.&lt;/h4&gt;
+&lt;h4 id="no-vendor-lock-in"&gt;No vendor lock-in.&lt;/h4&gt;
+&lt;h3 id="just-kubernetes---used-as-an-application-platform-with-harikube"&gt;Just Kubernetes - used as an application platform, with HariKube.&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://harikube.info/whitepapers/transforming_kubernetes_from_infrastructure_to_application_platform_v1.pdf"&gt;Download the full whitepaper (PDF)&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
