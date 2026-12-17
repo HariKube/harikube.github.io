@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cloud-Infrastructure on HariKube</title><link>https://harikube.info/tags/cloud-infrastructure/</link><description>Recent content in Cloud-Infrastructure on HariKube</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 10:48:48 +0100</lastBuildDate><atom:link href="https://harikube.info/tags/cloud-infrastructure/index.xml" rel="self" type="application/rss+xml"/><item><title>Can Your Data Center Run on One Kubernetes Cluster?</title><link>https://harikube.info/blog/single-kubernetes-cluster-data-center/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/single-kubernetes-cluster-data-center/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#1-reduce-kubernetes-infrastructure-costs-and-improve-margins"&gt;1. Reduce Kubernetes infrastructure costs and improve margins&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#2-accelerate-application-modernization-and-time-to-market"&gt;2. Accelerate application modernization and time to market&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#3-improve-data-center-efficiency-and-unlock-existing-capacity"&gt;3. Improve data center efficiency and unlock existing capacity&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#4-stop-paying-the-kubernetes-cluster-churn-tax"&gt;4. Stop paying the Kubernetes cluster-churn tax&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#5-four-architectural-advantages-with-direct-business-implications"&gt;5. Four architectural advantages with direct business implications&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#can-we-run-your-data-center-on-one-kubernetes-cluster"&gt;Can we run your data center on one Kubernetes cluster?&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;p&gt;What if the next major breakthrough in data center efficiency did not require buying more servers, but removing the software constraints that prevent existing infrastructure from reaching its full potential?&lt;/p&gt;</description></item></channel></rss>

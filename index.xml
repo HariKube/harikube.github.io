@@ -4,7 +4,30 @@
 &lt;h2 id="before-you-start"&gt;Before You Start&lt;/h2&gt;
 &lt;p&gt;You should be comfortable with Go, container images, and basic Kubernetes resources. The tutorials use Kubebuilder and include manifests and commands for a development environment. Read the setup instructions in Part 1 before running later examples; the search example is a demonstration, not a production-ready search service.&lt;/p&gt;</description></item><item><title>AI Infrastructure on Kubernetes Guide</title><link>https://harikube.info/topics/ai-infrastructure/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://harikube.info/topics/ai-infrastructure/</guid><description>&lt;p&gt;AI infrastructure includes more than accelerators. When an application creates many short-lived workloads or coordinates agents through Kubernetes objects, API traffic and state-management choices become part of the design. This path focuses on those concerns rather than model training techniques or GPU tuning.&lt;/p&gt;
 &lt;h2 id="understand-the-workload-pattern"&gt;Understand the Workload Pattern&lt;/h2&gt;
-&lt;p&gt;Read &lt;a href="https://harikube.info/blog/the_hidden_infrastructure_challenge_behind_ai_agents/"&gt;The Hidden Infrastructure Challenge Behind AI Agents&lt;/a&gt; for the coordination problem, then &lt;a href="https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/"&gt;the Kubernetes etcd bottleneck and AI training&lt;/a&gt; for a discussion of control-plane constraints.&lt;/p&gt;</description></item><item><title>A New Cluster Every 27 Seconds: Why We Rebuilt the Write Path for 200 Gbps</title><link>https://harikube.info/blog/a-new-cluster-every-27-seconds/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/a-new-cluster-every-27-seconds/</guid><description>&lt;style&gt;
+&lt;p&gt;Read &lt;a href="https://harikube.info/blog/the_hidden_infrastructure_challenge_behind_ai_agents/"&gt;The Hidden Infrastructure Challenge Behind AI Agents&lt;/a&gt; for the coordination problem, then &lt;a href="https://harikube.info/blog/kubernetes-etcd-bottleneck-ai-training/"&gt;the Kubernetes etcd bottleneck and AI training&lt;/a&gt; for a discussion of control-plane constraints.&lt;/p&gt;</description></item><item><title>Can Your Data Center Run on One Kubernetes Cluster?</title><link>https://harikube.info/blog/single-kubernetes-cluster-data-center/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/single-kubernetes-cluster-data-center/</guid><description>&lt;style&gt;
+ html {
+ scroll-padding-top: 100px;
+ }
+&lt;/style&gt;
+
+&lt;div class="bg-gray-50 p-6 rounded-lg mb-8"&gt;
+ &lt;h2 class="text-xl font-semibold mb-4"&gt;Table of Contents&lt;/h2&gt;
+ 
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#1-reduce-kubernetes-infrastructure-costs-and-improve-margins"&gt;1. Reduce Kubernetes infrastructure costs and improve margins&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#2-accelerate-application-modernization-and-time-to-market"&gt;2. Accelerate application modernization and time to market&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#3-improve-data-center-efficiency-and-unlock-existing-capacity"&gt;3. Improve data center efficiency and unlock existing capacity&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#4-stop-paying-the-kubernetes-cluster-churn-tax"&gt;4. Stop paying the Kubernetes cluster-churn tax&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#5-four-architectural-advantages-with-direct-business-implications"&gt;5. Four architectural advantages with direct business implications&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#can-we-run-your-data-center-on-one-kubernetes-cluster"&gt;Can we run your data center on one Kubernetes cluster?&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+ 
+&lt;/div&gt;
+
+
+&lt;p&gt;What if the next major breakthrough in data center efficiency did not require buying more servers, but removing the software constraints that prevent existing infrastructure from reaching its full potential?&lt;/p&gt;</description></item><item><title>A New Cluster Every 27 Seconds: Why We Rebuilt the Write Path for 200 Gbps</title><link>https://harikube.info/blog/a-new-cluster-every-27-seconds/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://harikube.info/blog/a-new-cluster-every-27-seconds/</guid><description>&lt;style&gt;
  html {
  scroll-padding-top: 100px;
  }
